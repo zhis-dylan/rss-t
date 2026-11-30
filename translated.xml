@@ -5,7 +5,7 @@
     <link>https://zhis-dylan.github.io/rss-t/translated.xml</link>
     <description>多來源 RSS 的繁體中文（台灣）翻譯</description>
     <language>zh-TW</language>
-    <lastBuildDate>Mon, 30 Nov 2026 20:13:58 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 30 Nov 2026 20:29:08 GMT</lastBuildDate>
     <item>
       <title>今年的 Black Friday 趨勢顯示人們如何購物</title>
       <link>https://blog.google/products-and-platforms/products/shopping/black-friday-trends-2026/</link>
@@ -29,6 +29,18 @@
       <media:content url="https://iprsoftwaremedia.com/219/files/202611/e8eeb14546dd8960d36b4fd87e0da377/6b0c99873d63324991f94608_israel-ai-infrastructure-buildout/israel-ai-infrastructure-buildout_thmb.jpg?v=e0c3e0ee-417a-4296-b174-4ea7cadedecd" medium="image" type="image/jpeg"/>
       <media:thumbnail url="https://iprsoftwaremedia.com/219/files/202611/e8eeb14546dd8960d36b4fd87e0da377/6b0c99873d63324991f94608_israel-ai-infrastructure-buildout/israel-ai-infrastructure-buildout_thmb.jpg?v=e0c3e0ee-417a-4296-b174-4ea7cadedecd"/>
       <content:encoded><![CDATA[<p><img src="https://iprsoftwaremedia.com/219/files/202611/e8eeb14546dd8960d36b4fd87e0da377/6b0c99873d63324991f94608_israel-ai-infrastructure-buildout/israel-ai-infrastructure-buildout_thmb.jpg?v=e0c3e0ee-417a-4296-b174-4ea7cadedecd" alt=""></p><p>NVIDIA AI 生態系招待會——NVIDIA 今天宣布在以色列展開大規模 AI 基礎設施建置，並與本地及全球合作夥伴 Crusoe、Highrise AI、Nebius 和 SDS AI 合作。</p>]]></content:encoded>
+    </item>
+    <item>
+      <title>代理如何重塑軟體工程</title>
+      <link>https://blog.google/innovation-and-ai/technology/developers-tools/google-antigravity-varun-mohan/</link>
+      <guid isPermaLink="false">https://blog.google/innovation-and-ai/technology/developers-tools/google-antigravity-varun-mohan/</guid>
+      <pubDate>Mon, 30 Nov 2026 17:00:00 GMT</pubDate>
+      <source url="https://blog.google/rss/">The Keyword</source>
+      <dc:creator>The Keyword</dc:creator>
+      <description>Google Antigravity 負責人 Varun Mohan 分享自主代理和 Gemini 4 如何重塑日常軟體工程。</description>
+      <media:content url="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Varun_Antigravity_Hero_2784x156.max-600x600.format-webp.webp" medium="image" type="image/webp" width="540" height="540"/>
+      <media:thumbnail url="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Varun_Antigravity_Hero_2784x156.max-600x600.format-webp.webp"/>
+      <content:encoded><![CDATA[<p><img src="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Varun_Antigravity_Hero_2784x156.max-600x600.format-webp.webp" alt=""></p><p>Google Antigravity 負責人 Varun Mohan 分享自主代理和 Gemini 4 如何重塑日常軟體工程。</p>]]></content:encoded>
     </item>
     <item>
       <title>Apple Podcasts 公布 2026 年度熱門節目，並推出 Replay</title>
@@ -547,28 +559,16 @@ Instagram for TV Comes to India, Introducing New Ways to Watch Reels Together �
       <content:encoded><![CDATA[<p><img src="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Tool_retrieval_hero.max-600x600.format-webp.webp" alt=""></p><p>透過 Tool Retrieval，讓你的代理程式可以存取數百種工具，同時使用更少的 token；現已在 Gemini API 中開放預覽。</p>]]></content:encoded>
     </item>
     <item>
-      <title>打造策略性的 A/B 測試，提升廣告成效。</title>
-      <link>https://blog.google/products/ads-commerce/ads-decoded-ab-testing/</link>
-      <guid isPermaLink="false">https://blog.google/products/ads-commerce/ads-decoded-ab-testing/</guid>
+      <title>Genie 4 現已可在 Gemini API 上使用。</title>
+      <link>https://blog.google/innovation-and-ai/technology/developers-tools/genie-4-in-gemini-api/</link>
+      <guid isPermaLink="false">https://blog.google/innovation-and-ai/technology/developers-tools/genie-4-in-gemini-api/</guid>
       <pubDate>Thu, 19 Nov 2026 17:00:00 GMT</pubDate>
       <source url="https://blog.google/rss/">The Keyword</source>
       <dc:creator>The Keyword</dc:creator>
-      <description>透過專家級 A/B 測試策略提升您的 Google Ads 成效。掌握 AI Max 實驗與智慧出價，閱讀我們的最新指南。立即收聽。</description>
-      <media:content url="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/S2E7_Social_Share.max-600x600.format-webp.webp" medium="image" type="image/webp" width="540" height="540"/>
-      <media:thumbnail url="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/S2E7_Social_Share.max-600x600.format-webp.webp"/>
-      <content:encoded><![CDATA[<p><img src="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/S2E7_Social_Share.max-600x600.format-webp.webp" alt=""></p><p>透過專家級 A/B 測試策略提升您的 Google Ads 成效。掌握 AI Max 實驗與智慧出價，閱讀我們的最新指南。立即收聽。</p>]]></content:encoded>
-    </item>
-    <item>
-      <title>華特・艾薩克森談 AI 時代的好奇心與創造力。</title>
-      <link>https://blog.google/innovation-and-ai/technology/ai/dialogues-walter-isaacson/</link>
-      <guid isPermaLink="false">https://blog.google/innovation-and-ai/technology/ai/dialogues-walter-isaacson/</guid>
-      <pubDate>Thu, 19 Nov 2026 17:00:00 GMT</pubDate>
-      <source url="https://blog.google/rss/">The Keyword</source>
-      <dc:creator>The Keyword</dc:creator>
-      <description>華特・艾薩克森加入 Google，討論歷史上最偉大的創新者如何在 AI 時代啟發創造力與人類判斷。觀看這一集。</description>
-      <media:content url="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Dialogues.max-600x600.format-webp.webp" medium="image" type="image/webp" width="540" height="540"/>
-      <media:thumbnail url="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Dialogues.max-600x600.format-webp.webp"/>
-      <content:encoded><![CDATA[<p><img src="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Dialogues.max-600x600.format-webp.webp" alt=""></p><p>華特・艾薩克森加入 Google，討論歷史上最偉大的創新者如何在 AI 時代啟發創造力與人類判斷。觀看這一集。</p>]]></content:encoded>
+      <description>使用 Google Gemini API 上的 Genie 4 建立互動式 720p 世界。以原生音訊和即時控制生成連貫的環境。開始使用。</description>
+      <media:content url="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Genie_4_Social_Share.max-600x600.format-webp.webp" medium="image" type="image/webp" width="540" height="540"/>
+      <media:thumbnail url="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Genie_4_Social_Share.max-600x600.format-webp.webp"/>
+      <content:encoded><![CDATA[<p><img src="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Genie_4_Social_Share.max-600x600.format-webp.webp" alt=""></p><p>使用 Google Gemini API 上的 Genie 4 建立互動式 720p 世界。以原生音訊和即時控制生成連貫的環境。開始使用。</p>]]></content:encoded>
     </item>
     <item>
       <title>Apple TV 成為 F1 ACADEMY™ 這項全女性賽車系列的新美國主場</title>
