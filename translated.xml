@@ -5,7 +5,19 @@
     <link>https://zhis-dylan.github.io/rss-t/translated.xml</link>
     <description>多來源 RSS 的繁體中文（台灣）翻譯</description>
     <language>zh-TW</language>
-    <lastBuildDate>Tue, 01 Dec 2026 17:54:07 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 01 Dec 2026 18:09:18 GMT</lastBuildDate>
+    <item>
+      <title>NVIDIA 與 AWS 在 Amazon EC2 上推出 Vera Rubin 正式可用版，推進 Agentic AI 與實體 AI</title>
+      <link>https://blogs.nvidia.com/blog/aws-vera-rubin-general-availability-amazon-ec2-agentic-physical-ai/</link>
+      <guid isPermaLink="false">https://blogs.nvidia.com/blog/aws-vera-rubin-general-availability-amazon-ec2-agentic-physical-ai/</guid>
+      <pubDate>Tue, 01 Dec 2026 18:00:22 GMT</pubDate>
+      <source url="https://nvidianews.nvidia.com/rss.xml">NVIDIA Newsroom</source>
+      <dc:creator>NVIDIA Newsroom</dc:creator>
+      <description>由 NVIDIA Vera Rubin 平台驅動的 Amazon EC2 P7 UltraServers 和執行個體，包括 Vera Rubin NVL72 系統，現已正式可用，擴大 AWS 客戶對用於模型訓練、推論和 agentic AI 的加速運算的存取。全新的 EC2 P7 UltraServers 和執行個體讓客戶可透過 AWS 服務和 […] 使用 NVIDIA 最新的基礎架構。</description>
+      <media:content url="https://iprsoftwaremedia.com/219/files/202612/bf218fbfbc5a027c5360173485b48409/6b0f0b733d6332b54edec46c_logo-lockup-press-aws-1920x1080-1-842x450/logo-lockup-press-aws-1920x1080-1-842x450_thmb.jpg?v=625d39b8-a769-4da9-a01b-e97dfaed279e" medium="image" type="image/jpeg"/>
+      <media:thumbnail url="https://iprsoftwaremedia.com/219/files/202612/bf218fbfbc5a027c5360173485b48409/6b0f0b733d6332b54edec46c_logo-lockup-press-aws-1920x1080-1-842x450/logo-lockup-press-aws-1920x1080-1-842x450_thmb.jpg?v=625d39b8-a769-4da9-a01b-e97dfaed279e"/>
+      <content:encoded><![CDATA[<p><img src="https://iprsoftwaremedia.com/219/files/202612/bf218fbfbc5a027c5360173485b48409/6b0f0b733d6332b54edec46c_logo-lockup-press-aws-1920x1080-1-842x450/logo-lockup-press-aws-1920x1080-1-842x450_thmb.jpg?v=625d39b8-a769-4da9-a01b-e97dfaed279e" alt=""></p><p>由 NVIDIA Vera Rubin 平台驅動的 Amazon EC2 P7 UltraServers 和執行個體，包括 Vera Rubin NVL72 系統，現已正式可用，擴大 AWS 客戶對用於模型訓練、推論和 agentic AI 的加速運算的存取。全新的 EC2 P7 UltraServers 和執行個體讓客戶可透過 AWS 服務和 […] 使用 NVIDIA 最新的基礎架構。</p>]]></content:encoded>
+    </item>
     <item>
       <title>Ask Family Link 讓家長監護設定管理更輕鬆</title>
       <link>https://blog.google/innovation-and-ai/technology/families/ask-family-link-parental-controls/</link>
@@ -659,15 +671,6 @@ Instagram for TV Comes to India, Introducing New Ways to Watch Reels Together �
       <media:content url="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Introducing-File-Slicing-Contro.max-600x600.format-webp.webp" medium="image" type="image/webp" width="540" height="540"/>
       <media:thumbnail url="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Introducing-File-Slicing-Contro.max-600x600.format-webp.webp"/>
       <content:encoded><![CDATA[<p><img src="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Introducing-File-Slicing-Contro.max-600x600.format-webp.webp" alt=""></p><p>Gemini API 中新的檔案切片控制與原生 Office 檔案支援，讓代理能在 Google AI Studio 和 Vertex AI 中檢查特定切片，同時只需為…付費</p>]]></content:encoded>
-    </item>
-    <item>
-      <title>NVIDIA 董事會恢復任命 Jensen Huang 擔任總裁、執行長及董事會董事</title>
-      <link>https://nvidianews.nvidia.com/news/nvidia-board-reinstates-jensen-huang-as-president-ceo-and-board-director</link>
-      <guid isPermaLink="false">https://nvidianews.nvidia.com/news/nvidia-board-reinstates-jensen-huang-as-president-ceo-and-board-director</guid>
-      <pubDate>Mon, 23 Nov 2026 13:55:00 GMT</pubDate>
-      <source url="https://nvidianews.nvidia.com/rss.xml">NVIDIA Newsroom</source>
-      <dc:creator>NVIDIA Newsroom</dc:creator>
-      <description>NVIDIA（NASDAQ: NVDA）今天宣布，自即日起，Jensen Huang 已恢復擔任總裁暨執行長，並成為董事會成員。</description>
     </item>
     <item>
       <title>給企業法務的連結式智慧</title>
