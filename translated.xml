@@ -5,7 +5,184 @@
     <link>https://zhis-dylan.github.io/rss-t/translated.xml</link>
     <description>多來源 RSS 的繁體中文（台灣）翻譯</description>
     <language>zh-TW</language>
-    <lastBuildDate>Tue, 01 Dec 2026 10:04:53 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 01 Dec 2026 10:20:20 GMT</lastBuildDate>
+    <item>
+      <title>NVIDIA 推進無線網路作為實體 AI 平台</title>
+      <link>https://blogs.nvidia.com/blog/wireless-networks-physical-ai/</link>
+      <guid isPermaLink="false">https://blogs.nvidia.com/blog/wireless-networks-physical-ai/</guid>
+      <pubDate>Tue, 01 Dec 2026 10:00:52 GMT</pubDate>
+      <source url="https://nvidianews.nvidia.com/rss.xml">NVIDIA Newsroom</source>
+      <dc:creator>NVIDIA Newsroom</dc:creator>
+      <description>無線網路是為了連接裝置而建立，但同樣的訊號也能幫助它們理解物理世界。NVIDIA Aerial Sense 是今天宣布的一個新的開源產品組合，可從 5G 以及未來的 6G 訊號中擷取資訊，在不需要專用雷達硬體的情況下偵測、追蹤和定位物體。Aerial Sense 包含軟體、開發工具、資料集 […]</description>
+      <media:content url="https://iprsoftwaremedia.com/219/files/202612/e1193c8c77964fd21c5f23a9d031dc89/6b0e9aeb3d63328a880270d5_telco-6g-announcement-pr-gtc-dc-2026-social-1920x1080-5956307-842x450/telco-6g-announcement-pr-gtc-dc-2026-social-1920x1080-5956307-842x450_thmb.jpg?v=f94cb3d6-d176-4196-a924-b85619532a9c" medium="image" type="image/jpeg"/>
+      <media:thumbnail url="https://iprsoftwaremedia.com/219/files/202612/e1193c8c77964fd21c5f23a9d031dc89/6b0e9aeb3d63328a880270d5_telco-6g-announcement-pr-gtc-dc-2026-social-1920x1080-5956307-842x450/telco-6g-announcement-pr-gtc-dc-2026-social-1920x1080-5956307-842x450_thmb.jpg?v=f94cb3d6-d176-4196-a924-b85619532a9c"/>
+      <content:encoded><![CDATA[<p><img src="https://iprsoftwaremedia.com/219/files/202612/e1193c8c77964fd21c5f23a9d031dc89/6b0e9aeb3d63328a880270d5_telco-6g-announcement-pr-gtc-dc-2026-social-1920x1080-5956307-842x450/telco-6g-announcement-pr-gtc-dc-2026-social-1920x1080-5956307-842x450_thmb.jpg?v=f94cb3d6-d176-4196-a924-b85619532a9c" alt=""></p><p>無線網路是為了連接裝置而建立，但同樣的訊號也能幫助它們理解物理世界。NVIDIA Aerial Sense 是今天宣布的一個新的開源產品組合，可從 5G 以及未來的 6G 訊號中擷取資訊，在不需要專用雷達硬體的情況下偵測、追蹤和定位物體。Aerial Sense 包含軟體、開發工具、資料集 […]</p>]]></content:encoded>
+    </item>
+    <item>
+      <title>NVIDIA GeoNeMo 協助開發者打造代理，將地理空間情報從地球到軌道加速產出</title>
+      <link>https://blogs.nvidia.com/blog/geonemo-open-toolkit/</link>
+      <guid isPermaLink="false">https://blogs.nvidia.com/blog/geonemo-open-toolkit/</guid>
+      <pubDate>Tue, 01 Dec 2026 10:00:47 GMT</pubDate>
+      <source url="https://nvidianews.nvidia.com/rss.xml">NVIDIA Newsroom</source>
+      <dc:creator>NVIDIA Newsroom</dc:creator>
+      <description>衛星資料可協助社區偵測野火、監測作物並因應災害，但將觀測轉化為可行動的洞察可能需要數小時或數天，延誤回應，甚至可能讓人命面臨風險。NVIDIA GeoNeMo 是一個新的開源工具組，可協助開發者打造地理空間基礎模型與代理，加速地面與軌道之間的衛星資料分析。</description>
+      <media:content url="https://iprsoftwaremedia.com/219/files/202612/1122c1d3808510d4c4784ec52811f7da/6b0e9af03d63328a880270dc_gtc-dc-geonemo-842x450/gtc-dc-geonemo-842x450_thmb.jpg?v=6cf824d9-4cc5-47da-b0de-e17dc3994587" medium="image" type="image/jpeg"/>
+      <media:thumbnail url="https://iprsoftwaremedia.com/219/files/202612/1122c1d3808510d4c4784ec52811f7da/6b0e9af03d63328a880270dc_gtc-dc-geonemo-842x450/gtc-dc-geonemo-842x450_thmb.jpg?v=6cf824d9-4cc5-47da-b0de-e17dc3994587"/>
+      <content:encoded><![CDATA[<p><img src="https://iprsoftwaremedia.com/219/files/202612/1122c1d3808510d4c4784ec52811f7da/6b0e9af03d63328a880270dc_gtc-dc-geonemo-842x450/gtc-dc-geonemo-842x450_thmb.jpg?v=6cf824d9-4cc5-47da-b0de-e17dc3994587" alt=""></p><p>衛星資料可協助社區偵測野火、監測作物並因應災害，但將觀測轉化為可行動的洞察可能需要數小時或數天，延誤回應，甚至可能讓人命面臨風險。NVIDIA GeoNeMo 是一個新的開源工具組，可協助開發者打造地理空間基礎模型與代理，加速地面與軌道之間的衛星資料分析。</p>]]></content:encoded>
+    </item>
+    <item>
+      <title>NVIDIA 擴大 Genesis Mission 工作，導入新的聚變技術以推動新能源來源的發現</title>
+      <link>https://blogs.nvidia.com/blog/genesis-mission-fusion-research/</link>
+      <guid isPermaLink="false">https://blogs.nvidia.com/blog/genesis-mission-fusion-research/</guid>
+      <pubDate>Tue, 01 Dec 2026 10:00:31 GMT</pubDate>
+      <source url="https://nvidianews.nvidia.com/rss.xml">NVIDIA Newsroom</source>
+      <dc:creator>NVIDIA Newsroom</dc:creator>
+      <description>聚變有可能成為一種豐沛能源的新來源，但要駕馭它，科學家必須理解並控制地球上某些最極端的條件。為了加速聚變研究背後的計算，NVIDIA 正推出 cuPlasma，這是一個新的 NVIDIA CUDA-X 程式庫，用來模擬電漿如何對磁場與輻射做出反應。它正在開發中 […]</description>
+      <media:content url="https://iprsoftwaremedia.com/219/files/202612/ce13f4a5ba881303f47f8c84298e9185/6b0e9af43d63328a880270e3_ai-for-science-blog-fusion-corp-blog-1920x1080-6002173-842x450/ai-for-science-blog-fusion-corp-blog-1920x1080-6002173-842x450_thmb.jpg?v=f8f402ac-6ab0-4285-814a-6b70a8e790fe" medium="image" type="image/jpeg"/>
+      <media:thumbnail url="https://iprsoftwaremedia.com/219/files/202612/ce13f4a5ba881303f47f8c84298e9185/6b0e9af43d63328a880270e3_ai-for-science-blog-fusion-corp-blog-1920x1080-6002173-842x450/ai-for-science-blog-fusion-corp-blog-1920x1080-6002173-842x450_thmb.jpg?v=f8f402ac-6ab0-4285-814a-6b70a8e790fe"/>
+      <content:encoded><![CDATA[<p><img src="https://iprsoftwaremedia.com/219/files/202612/ce13f4a5ba881303f47f8c84298e9185/6b0e9af43d63328a880270e3_ai-for-science-blog-fusion-corp-blog-1920x1080-6002173-842x450/ai-for-science-blog-fusion-corp-blog-1920x1080-6002173-842x450_thmb.jpg?v=f8f402ac-6ab0-4285-814a-6b70a8e790fe" alt=""></p><p>聚變有可能成為一種豐沛能源的新來源，但要駕馭它，科學家必須理解並控制地球上某些最極端的條件。為了加速聚變研究背後的計算，NVIDIA 正推出 cuPlasma，這是一個新的 NVIDIA CUDA-X 程式庫，用來模擬電漿如何對磁場與輻射做出反應。它正在開發中 […]</p>]]></content:encoded>
+    </item>
+    <item>
+      <title>隨著 NVIDIA 與醫療領袖加速研究，患者更接近更好的治療</title>
+      <link>https://blogs.nvidia.com/blog/healthcare-leaders-patients-better-treatments-speed-research/</link>
+      <guid isPermaLink="false">https://blogs.nvidia.com/blog/healthcare-leaders-patients-better-treatments-speed-research/</guid>
+      <pubDate>Tue, 01 Dec 2026 10:00:26 GMT</pubDate>
+      <source url="https://nvidianews.nvidia.com/rss.xml">NVIDIA Newsroom</source>
+      <dc:creator>NVIDIA Newsroom</dc:creator>
+      <description>NVIDIA 與美國生命科學領袖正運用 AI 推進生物醫學研究、開發潛在治療方式，並讓專門照護更接近患者。這些專案在華盛頓特區 GTC 展出，連結生物資料、科學推理與實驗室實驗，並將實體 AI 延伸到醫療機器人。讓專門的中風照護更接近患者 對於某個人來說 […]</description>
+      <media:content url="https://iprsoftwaremedia.com/219/files/202612/e4f0b0ab3efa787753aeaa1c03e3e432/6b0e9af83d63328a880270ea_jarmoluk-laboratory-2815641-1-842x450/jarmoluk-laboratory-2815641-1-842x450_thmb.jpg?v=8d87a34b-f759-4a3c-b27e-112610b4154b" medium="image" type="image/jpeg"/>
+      <media:thumbnail url="https://iprsoftwaremedia.com/219/files/202612/e4f0b0ab3efa787753aeaa1c03e3e432/6b0e9af83d63328a880270ea_jarmoluk-laboratory-2815641-1-842x450/jarmoluk-laboratory-2815641-1-842x450_thmb.jpg?v=8d87a34b-f759-4a3c-b27e-112610b4154b"/>
+      <content:encoded><![CDATA[<p><img src="https://iprsoftwaremedia.com/219/files/202612/e4f0b0ab3efa787753aeaa1c03e3e432/6b0e9af83d63328a880270ea_jarmoluk-laboratory-2815641-1-842x450/jarmoluk-laboratory-2815641-1-842x450_thmb.jpg?v=8d87a34b-f759-4a3c-b27e-112610b4154b" alt=""></p><p>NVIDIA 與美國生命科學領袖正運用 AI 推進生物醫學研究、開發潛在治療方式，並讓專門照護更接近患者。這些專案在華盛頓特區 GTC 展出，連結生物資料、科學推理與實驗室實驗，並將實體 AI 延伸到醫療機器人。讓專門的中風照護更接近患者 對於某個人來說 […]</p>]]></content:encoded>
+    </item>
+    <item>
+      <title>從工廠地板到農田，機器人運用 NVIDIA 技術承擔重勞動</title>
+      <link>https://blogs.nvidia.com/blog/america-safer-robots-grow-build-produce/</link>
+      <guid isPermaLink="false">https://blogs.nvidia.com/blog/america-safer-robots-grow-build-produce/</guid>
+      <pubDate>Tue, 01 Dec 2026 10:00:08 GMT</pubDate>
+      <source url="https://nvidianews.nvidia.com/rss.xml">NVIDIA Newsroom</source>
+      <dc:creator>NVIDIA Newsroom</dc:creator>
+      <description>機器人正因實體 AI 的進展而擴展美國勞工能完成的工作範圍，而對每一層都經過安全工程設計的重視，也幫助這些機器承擔高要求工作並卸下危險任務。對於打造機器人的開發者而言，NVIDIA Halos 是唯一的實體 AI 全堆疊安全平台，結合 NVIDIA IGX Thor […]</description>
+      <media:content url="https://iprsoftwaremedia.com/219/files/202612/2f3ad57eafd886666fca4f49742b9a89/6b0e9afd3d63328a880270f1_26gtcdc-robotics-corp-blog-1920x1080-1-842x450/26gtcdc-robotics-corp-blog-1920x1080-1-842x450_thmb.jpg?v=3eee679c-4ea0-4fad-9d60-623164dbdcfb" medium="image" type="image/jpeg"/>
+      <media:thumbnail url="https://iprsoftwaremedia.com/219/files/202612/2f3ad57eafd886666fca4f49742b9a89/6b0e9afd3d63328a880270f1_26gtcdc-robotics-corp-blog-1920x1080-1-842x450/26gtcdc-robotics-corp-blog-1920x1080-1-842x450_thmb.jpg?v=3eee679c-4ea0-4fad-9d60-623164dbdcfb"/>
+      <content:encoded><![CDATA[<p><img src="https://iprsoftwaremedia.com/219/files/202612/2f3ad57eafd886666fca4f49742b9a89/6b0e9afd3d63328a880270f1_26gtcdc-robotics-corp-blog-1920x1080-1-842x450/26gtcdc-robotics-corp-blog-1920x1080-1-842x450_thmb.jpg?v=3eee679c-4ea0-4fad-9d60-623164dbdcfb" alt=""></p><p>機器人正因實體 AI 的進展而擴展美國勞工能完成的工作範圍，而對每一層都經過安全工程設計的重視，也幫助這些機器承擔高要求工作並卸下危險任務。對於打造機器人的開發者而言，NVIDIA Halos 是唯一的實體 AI 全堆疊安全平台，結合 NVIDIA IGX Thor […]</p>]]></content:encoded>
+    </item>
+    <item>
+      <title>NVIDIA 與合作夥伴加速美國工業擴張，支援晶片生產、就業與在地供應商</title>
+      <link>https://blogs.nvidia.com/blog/america-industrial-expansion-chip-production-jobs-local-suppliers/</link>
+      <guid isPermaLink="false">https://blogs.nvidia.com/blog/america-industrial-expansion-chip-production-jobs-local-suppliers/</guid>
+      <pubDate>Tue, 01 Dec 2026 10:00:05 GMT</pubDate>
+      <source url="https://nvidianews.nvidia.com/rss.xml">NVIDIA Newsroom</source>
+      <dc:creator>NVIDIA Newsroom</dc:creator>
+      <description>在美國各地，NVIDIA 與其合作夥伴正擴大製造產能，以滿足加速運算的需求。此外，NVIDIA 也正與工業軟體合作夥伴合作，協助重塑美國製造業——從工程師如何設計產品與工廠，到勞工如何改善生產、品質與安全。這些投資正在為各類技術職缺創造就業機會，[…]</description>
+      <media:content url="https://iprsoftwaremedia.com/219/files/202612/4b020ffac0a699361b3957810da0896b/6b0e9b013d63328a880270f8_reindustrializing-america-blog-842x450/reindustrializing-america-blog-842x450_thmb.jpg?v=2d530c01-49ff-4dd7-baa9-176b82d18b67" medium="image" type="image/jpeg"/>
+      <media:thumbnail url="https://iprsoftwaremedia.com/219/files/202612/4b020ffac0a699361b3957810da0896b/6b0e9b013d63328a880270f8_reindustrializing-america-blog-842x450/reindustrializing-america-blog-842x450_thmb.jpg?v=2d530c01-49ff-4dd7-baa9-176b82d18b67"/>
+      <content:encoded><![CDATA[<p><img src="https://iprsoftwaremedia.com/219/files/202612/4b020ffac0a699361b3957810da0896b/6b0e9b013d63328a880270f8_reindustrializing-america-blog-842x450/reindustrializing-america-blog-842x450_thmb.jpg?v=2d530c01-49ff-4dd7-baa9-176b82d18b67" alt=""></p><p>在美國各地，NVIDIA 與其合作夥伴正擴大製造產能，以滿足加速運算的需求。此外，NVIDIA 也正與工業軟體合作夥伴合作，協助重塑美國製造業——從工程師如何設計產品與工廠，到勞工如何改善生產、品質與安全。這些投資正在為各類技術職缺創造就業機會，[…]</p>]]></content:encoded>
+    </item>
+    <item>
+      <title>NVIDIA 宣布 Model Risk Bench，協助識別並降低安全風險</title>
+      <link>https://blogs.nvidia.com/blog/open-model-risk-management-framework/</link>
+      <guid isPermaLink="false">https://blogs.nvidia.com/blog/open-model-risk-management-framework/</guid>
+      <pubDate>Tue, 01 Dec 2026 10:00:04 GMT</pubDate>
+      <source url="https://nvidianews.nvidia.com/rss.xml">NVIDIA Newsroom</source>
+      <dc:creator>NVIDIA Newsroom</dc:creator>
+      <description>NVIDIA 正推出 Model Risk Bench，一套建立在與 Microsoft 的聯合風險管理與評估工作，以及更廣泛生態系貢獻之上的套件，協助開發者與企業評估模型風險並評估潛在的緩解措施。透過與 Open Secure AI Alliance 及更廣泛生態系的合作，Model Risk Bench 彙整共享 […]</description>
+    </item>
+    <item>
+      <title>NVIDIA 以 Groq 3 LPX 在量子糾錯上取得突破，強化美國量子領導地位</title>
+      <link>https://blogs.nvidia.com/blog/us-quantum-groq-3-lpx-error-correction/</link>
+      <guid isPermaLink="false">https://blogs.nvidia.com/blog/us-quantum-groq-3-lpx-error-correction/</guid>
+      <pubDate>Tue, 01 Dec 2026 10:00:02 GMT</pubDate>
+      <source url="https://nvidianews.nvidia.com/rss.xml">NVIDIA Newsroom</source>
+      <dc:creator>NVIDIA Newsroom</dc:creator>
+      <description>這種首創的量子糾錯方法使用 NVIDIA Groq 3 LPX 系統，在執行建構有用量子超級電腦所需的關鍵量子糾錯解碼演算法時，可帶來高達 5 倍的準確度提升，效能幾乎快 14 倍。LPX 最初是為推論而設計，但在量子運算的解碼上已帶來突破，NVIDIA 研究顯示 […]</description>
+      <media:content url="https://iprsoftwaremedia.com/219/files/202612/be6ff7136129cc5e68ca779ef33abfae/6b0e9b083d63328a88027105_quantum-computing-groq-3-lpx-842x450/quantum-computing-groq-3-lpx-842x450_thmb.jpg?v=e817b50e-3b0d-4157-a086-eab9f9ba4366" medium="image" type="image/jpeg"/>
+      <media:thumbnail url="https://iprsoftwaremedia.com/219/files/202612/be6ff7136129cc5e68ca779ef33abfae/6b0e9b083d63328a88027105_quantum-computing-groq-3-lpx-842x450/quantum-computing-groq-3-lpx-842x450_thmb.jpg?v=e817b50e-3b0d-4157-a086-eab9f9ba4366"/>
+      <content:encoded><![CDATA[<p><img src="https://iprsoftwaremedia.com/219/files/202612/be6ff7136129cc5e68ca779ef33abfae/6b0e9b083d63328a88027105_quantum-computing-groq-3-lpx-842x450/quantum-computing-groq-3-lpx-842x450_thmb.jpg?v=e817b50e-3b0d-4157-a086-eab9f9ba4366" alt=""></p><p>這種首創的量子糾錯方法使用 NVIDIA Groq 3 LPX 系統，在執行建構有用量子超級電腦所需的關鍵量子糾錯解碼演算法時，可帶來高達 5 倍的準確度提升，效能幾乎快 14 倍。LPX 最初是為推論而設計，但在量子運算的解碼上已帶來突破，NVIDIA 研究顯示 […]</p>]]></content:encoded>
+    </item>
+    <item>
+      <title>NVIDIA 本地 AI 系統讓美國可私密且安全地存取在裝置上執行的開源模型、代理與作業系統</title>
+      <link>https://blogs.nvidia.com/blog/local-ai-openshell-rtx-spark-gtc-dc/</link>
+      <guid isPermaLink="false">https://blogs.nvidia.com/blog/local-ai-openshell-rtx-spark-gtc-dc/</guid>
+      <pubDate>Tue, 01 Dec 2026 10:00:02 GMT</pubDate>
+      <source url="https://nvidianews.nvidia.com/rss.xml">NVIDIA Newsroom</source>
+      <dc:creator>NVIDIA Newsroom</dc:creator>
+      <description>隨著代理開始代表使用者行動，開源技術讓使用者能控制自己執行哪些模型，以及在何處、以何種方式執行它們——包括在本機硬體上——有助於讓技術進展更普及、更可負擔也更安全。最新的本地 AI 硬體——包括 NVIDIA RTX Spark、[…]</description>
+      <media:content url="https://iprsoftwaremedia.com/219/files/202612/aca112541677bbcb0161d99298c62bb5/6b0e9b0d3d63328a8802710c_nvidia-dgx-spark-station-nv-blog-1280x680-1-842x450/nvidia-dgx-spark-station-nv-blog-1280x680-1-842x450_thmb.jpg?v=0319a1bf-d9eb-4f4b-97db-6192dd29ced1" medium="image" type="image/jpeg"/>
+      <media:thumbnail url="https://iprsoftwaremedia.com/219/files/202612/aca112541677bbcb0161d99298c62bb5/6b0e9b0d3d63328a8802710c_nvidia-dgx-spark-station-nv-blog-1280x680-1-842x450/nvidia-dgx-spark-station-nv-blog-1280x680-1-842x450_thmb.jpg?v=0319a1bf-d9eb-4f4b-97db-6192dd29ced1"/>
+      <content:encoded><![CDATA[<p><img src="https://iprsoftwaremedia.com/219/files/202612/aca112541677bbcb0161d99298c62bb5/6b0e9b0d3d63328a8802710c_nvidia-dgx-spark-station-nv-blog-1280x680-1-842x450/nvidia-dgx-spark-station-nv-blog-1280x680-1-842x450_thmb.jpg?v=0319a1bf-d9eb-4f4b-97db-6192dd29ced1" alt=""></p><p>隨著代理開始代表使用者行動，開源技術讓使用者能控制自己執行哪些模型，以及在何處、以何種方式執行它們——包括在本機硬體上——有助於讓技術進展更普及、更可負擔也更安全。最新的本地 AI 硬體——包括 NVIDIA RTX Spark、[…]</p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Cerebras 與 NVIDIA 合作加速代理式推論</title>
+      <link>https://nvidianews.nvidia.com/news/cerebras-and-nvidia-collaborate-to-accelerate-agentic-inference</link>
+      <guid isPermaLink="false">https://nvidianews.nvidia.com/news/cerebras-and-nvidia-collaborate-to-accelerate-agentic-inference</guid>
+      <pubDate>Tue, 01 Dec 2026 10:00:00 GMT</pubDate>
+      <source url="https://nvidianews.nvidia.com/rss.xml">NVIDIA Newsroom</source>
+      <dc:creator>NVIDIA Newsroom</dc:creator>
+      <description>Cerebras 與 NVIDIA 今日宣布一項為期多年的策略合作，將 NVIDIA 加速運算與 Dynamo 推論軟體結合 Cerebras 的超高速 Wafer Scale Engine，以分離式推論加速 AI 代理。</description>
+      <media:content url="https://iprsoftwaremedia.com/219/files/202612/e28af0e41ba5bb77eaddc721f3f69a95/6b0e4bcf3d63329a6fd60bb2_nvidia-and-cerebras/nvidia-and-cerebras_thmb.png?v=627c4ab4-6712-4f30-9d0f-b1783499d9da" medium="image" type="image/png"/>
+      <media:thumbnail url="https://iprsoftwaremedia.com/219/files/202612/e28af0e41ba5bb77eaddc721f3f69a95/6b0e4bcf3d63329a6fd60bb2_nvidia-and-cerebras/nvidia-and-cerebras_thmb.png?v=627c4ab4-6712-4f30-9d0f-b1783499d9da"/>
+      <content:encoded><![CDATA[<p><img src="https://iprsoftwaremedia.com/219/files/202612/e28af0e41ba5bb77eaddc721f3f69a95/6b0e4bcf3d63329a6fd60bb2_nvidia-and-cerebras/nvidia-and-cerebras_thmb.png?v=627c4ab4-6712-4f30-9d0f-b1783499d9da" alt=""></p><p>Cerebras 與 NVIDIA 今日宣布一項為期多年的策略合作，將 NVIDIA 加速運算與 Dynamo 推論軟體結合 Cerebras 的超高速 Wafer Scale Engine，以分離式推論加速 AI 代理。</p>]]></content:encoded>
+    </item>
+    <item>
+      <title>NVIDIA 透過涵蓋能源、機器人、醫療與量子研究的基礎設施，加速美國領導地位</title>
+      <link>https://nvidianews.nvidia.com/news/nvidia-accelerates-us-leadership-with-infrastructure-across-energy-robotics-healthcare-and-quantum-research</link>
+      <guid isPermaLink="false">https://nvidianews.nvidia.com/news/nvidia-accelerates-us-leadership-with-infrastructure-across-energy-robotics-healthcare-and-quantum-research</guid>
+      <pubDate>Tue, 01 Dec 2026 10:00:00 GMT</pubDate>
+      <source url="https://nvidianews.nvidia.com/rss.xml">NVIDIA Newsroom</source>
+      <dc:creator>NVIDIA Newsroom</dc:creator>
+      <description>新聞摘要：NVIDIA 與能源領袖運用 NVIDIA DSX AI Factory Platform 推進電網彈性，協助 AI 工廠依電網條件調整用電需求，同時新的 NVIDIA 軟體 ...</description>
+      <media:content url="https://iprsoftwaremedia.com/219/files/202612/262fd466b8485e1baa8eeeba2a42a8ff/6b0e5f743d6332d4ffd60cd8_nvidia-infra-across-industries/nvidia-infra-across-industries_thmb.jpg?v=ad979ad6-2f5d-42c7-8069-42a7a0628261" medium="image" type="image/jpeg"/>
+      <media:thumbnail url="https://iprsoftwaremedia.com/219/files/202612/262fd466b8485e1baa8eeeba2a42a8ff/6b0e5f743d6332d4ffd60cd8_nvidia-infra-across-industries/nvidia-infra-across-industries_thmb.jpg?v=ad979ad6-2f5d-42c7-8069-42a7a0628261"/>
+      <content:encoded><![CDATA[<p><img src="https://iprsoftwaremedia.com/219/files/202612/262fd466b8485e1baa8eeeba2a42a8ff/6b0e5f743d6332d4ffd60cd8_nvidia-infra-across-industries/nvidia-infra-across-industries_thmb.jpg?v=ad979ad6-2f5d-42c7-8069-42a7a0628261" alt=""></p><p>新聞摘要：NVIDIA 與能源領袖運用 NVIDIA DSX AI Factory Platform 推進電網彈性，協助 AI 工廠依電網條件調整用電需求，同時新的 NVIDIA 軟體 ...</p>]]></content:encoded>
+    </item>
+    <item>
+      <title>NVIDIA 開放模型推進企業與產業的前沿</title>
+      <link>https://nvidianews.nvidia.com/news/nvidia-open-models-advance-frontier-for-enterprises-and-industries</link>
+      <guid isPermaLink="false">https://nvidianews.nvidia.com/news/nvidia-open-models-advance-frontier-for-enterprises-and-industries</guid>
+      <pubDate>Tue, 01 Dec 2026 10:00:00 GMT</pubDate>
+      <source url="https://nvidianews.nvidia.com/rss.xml">NVIDIA Newsroom</source>
+      <dc:creator>NVIDIA Newsroom</dc:creator>
+      <description>新聞摘要：NVIDIA 今日宣布新的開放模型與工具，以推動美國在幾乎每個領域的技術領導地位，包括企業平台、金融服務、機器人、自駕車與醫療保健。</description>
+      <media:content url="https://iprsoftwaremedia.com/219/files/202612/4675fc555fffcc7bf49f870141a3d4ba/6b0e50c13d6332c539d60ca4_NVIDIA%20Open%20Models%20Advance%20Frontier/NVIDIA%20Open%20Models%20Advance%20Frontier_thmb.png?v=1dca3b34-ef04-401b-9c1d-1c06b4f4ae50" medium="image" type="image/png"/>
+      <media:thumbnail url="https://iprsoftwaremedia.com/219/files/202612/4675fc555fffcc7bf49f870141a3d4ba/6b0e50c13d6332c539d60ca4_NVIDIA%20Open%20Models%20Advance%20Frontier/NVIDIA%20Open%20Models%20Advance%20Frontier_thmb.png?v=1dca3b34-ef04-401b-9c1d-1c06b4f4ae50"/>
+      <content:encoded><![CDATA[<p><img src="https://iprsoftwaremedia.com/219/files/202612/4675fc555fffcc7bf49f870141a3d4ba/6b0e50c13d6332c539d60ca4_NVIDIA%20Open%20Models%20Advance%20Frontier/NVIDIA%20Open%20Models%20Advance%20Frontier_thmb.png?v=1dca3b34-ef04-401b-9c1d-1c06b4f4ae50" alt=""></p><p>新聞摘要：NVIDIA 今日宣布新的開放模型與工具，以推動美國在幾乎每個領域的技術領導地位，包括企業平台、金融服務、機器人、自駕車與醫療保健。</p>]]></content:encoded>
+    </item>
+    <item>
+      <title>NVIDIA 與 SpaceX 合作推出 Vera Rubin NVL72 太空運算平台</title>
+      <link>https://nvidianews.nvidia.com/news/nvidia-launches-vera-rubin-nvl72-space-computing-platform-in-partnership-with-spacex</link>
+      <guid isPermaLink="false">https://nvidianews.nvidia.com/news/nvidia-launches-vera-rubin-nvl72-space-computing-platform-in-partnership-with-spacex</guid>
+      <pubDate>Tue, 01 Dec 2026 10:00:00 GMT</pubDate>
+      <source url="https://nvidianews.nvidia.com/rss.xml">NVIDIA Newsroom</source>
+      <dc:creator>NVIDIA Newsroom</dc:creator>
+      <description>NVIDIA 今日宣布 NVIDIA Space Computing，這是一個全堆疊加速運算平台，搭載 NVIDIA Kyber Galaxy AI 基礎設施，用於軌道資料中心。</description>
+      <media:content url="https://iprsoftwaremedia.com/219/files/202612/bd05cc4e817ccfe056c19e5fff2b369d/6b0e5be53d6332aeb6d60bf9_nvidia-space-computing-1600x900/nvidia-space-computing-1600x900_thmb.jpg?v=f38c28f4-b922-4adf-b4e0-832b17c2ffcf" medium="image" type="image/jpeg"/>
+      <media:thumbnail url="https://iprsoftwaremedia.com/219/files/202612/bd05cc4e817ccfe056c19e5fff2b369d/6b0e5be53d6332aeb6d60bf9_nvidia-space-computing-1600x900/nvidia-space-computing-1600x900_thmb.jpg?v=f38c28f4-b922-4adf-b4e0-832b17c2ffcf"/>
+      <content:encoded><![CDATA[<p><img src="https://iprsoftwaremedia.com/219/files/202612/bd05cc4e817ccfe056c19e5fff2b369d/6b0e5be53d6332aeb6d60bf9_nvidia-space-computing-1600x900/nvidia-space-computing-1600x900_thmb.jpg?v=f38c28f4-b922-4adf-b4e0-832b17c2ffcf" alt=""></p><p>NVIDIA 今日宣布 NVIDIA Space Computing，這是一個全堆疊加速運算平台，搭載 NVIDIA Kyber Galaxy AI 基礎設施，用於軌道資料中心。</p>]]></content:encoded>
+    </item>
+    <item>
+      <title>NVIDIA 與合作夥伴擴大美國製造，創造就業並投資美國勞工</title>
+      <link>https://nvidianews.nvidia.com/news/nvidia-and-partners-expand-us-manufacturing-create-jobs-and-invest-in-american-workers</link>
+      <guid isPermaLink="false">https://nvidianews.nvidia.com/news/nvidia-and-partners-expand-us-manufacturing-create-jobs-and-invest-in-american-workers</guid>
+      <pubDate>Tue, 01 Dec 2026 10:00:00 GMT</pubDate>
+      <source url="https://nvidianews.nvidia.com/rss.xml">NVIDIA Newsroom</source>
+      <dc:creator>NVIDIA Newsroom</dc:creator>
+      <description>NVIDIA 今日宣布，將與供應鏈合作夥伴合作擴大美國的運算系統與元件生產，創造新的製造業工作機會。</description>
+      <media:content url="https://iprsoftwaremedia.com/219/files/202612/2a3a80df249f9f1aa8f42b91a0242330/6b0e4ae13d6332c51dd60b9b_gtc-dc-us-manufacturing-jobs/gtc-dc-us-manufacturing-jobs_thmb.jpg?v=75723614-4a51-448e-8da1-607a24af5c65" medium="image" type="image/jpeg"/>
+      <media:thumbnail url="https://iprsoftwaremedia.com/219/files/202612/2a3a80df249f9f1aa8f42b91a0242330/6b0e4ae13d6332c51dd60b9b_gtc-dc-us-manufacturing-jobs/gtc-dc-us-manufacturing-jobs_thmb.jpg?v=75723614-4a51-448e-8da1-607a24af5c65"/>
+      <content:encoded><![CDATA[<p><img src="https://iprsoftwaremedia.com/219/files/202612/2a3a80df249f9f1aa8f42b91a0242330/6b0e4ae13d6332c51dd60b9b_gtc-dc-us-manufacturing-jobs/gtc-dc-us-manufacturing-jobs_thmb.jpg?v=75723614-4a51-448e-8da1-607a24af5c65" alt=""></p><p>NVIDIA 今日宣布，將與供應鏈合作夥伴合作擴大美國的運算系統與元件生產，創造新的製造業工作機會。</p>]]></content:encoded>
+    </item>
+    <item>
+      <title>NVIDIA 與美國科技領袖讓代理更快也更安全</title>
+      <link>https://nvidianews.nvidia.com/news/nvidia-and-us-technology-leaders-make-agents-faster-and-safer</link>
+      <guid isPermaLink="false">https://nvidianews.nvidia.com/news/nvidia-and-us-technology-leaders-make-agents-faster-and-safer</guid>
+      <pubDate>Tue, 01 Dec 2026 10:00:00 GMT</pubDate>
+      <source url="https://nvidianews.nvidia.com/rss.xml">NVIDIA Newsroom</source>
+      <dc:creator>NVIDIA Newsroom</dc:creator>
+      <description>新聞摘要：NVIDIA 驗證的代理技能教代理如何使用像 NVIDIA CUDA-X 程式庫這類專用工具，幫助它們以高出 60% 的準確度完成任務。NVIDIA Vera RTX PRO...</description>
+      <media:content url="https://iprsoftwaremedia.com/219/files/202612/5c7fd728bf95ef9b3169443b5ea340e9/6b0e576a3d6332d0ccd60bb1_NVIDIA%20and%20US%20Technology%20Leaders%20Make%20Agents%20Faster%20and%20Safer/NVIDIA%20and%20US%20Technology%20Leaders%20Make%20Agents%20Faster%20and%20Safer_thmb.png?v=95997ad4-31fe-4aab-aa2b-6b006c046e4d" medium="image" type="image/png"/>
+      <media:thumbnail url="https://iprsoftwaremedia.com/219/files/202612/5c7fd728bf95ef9b3169443b5ea340e9/6b0e576a3d6332d0ccd60bb1_NVIDIA%20and%20US%20Technology%20Leaders%20Make%20Agents%20Faster%20and%20Safer/NVIDIA%20and%20US%20Technology%20Leaders%20Make%20Agents%20Faster%20and%20Safer_thmb.png?v=95997ad4-31fe-4aab-aa2b-6b006c046e4d"/>
+      <content:encoded><![CDATA[<p><img src="https://iprsoftwaremedia.com/219/files/202612/5c7fd728bf95ef9b3169443b5ea340e9/6b0e576a3d6332d0ccd60bb1_NVIDIA%20and%20US%20Technology%20Leaders%20Make%20Agents%20Faster%20and%20Safer/NVIDIA%20and%20US%20Technology%20Leaders%20Make%20Agents%20Faster%20and%20Safer_thmb.png?v=95997ad4-31fe-4aab-aa2b-6b006c046e4d" alt=""></p><p>新聞摘要：NVIDIA 驗證的代理技能教代理如何使用像 NVIDIA CUDA-X 程式庫這類專用工具，幫助它們以高出 60% 的準確度完成任務。NVIDIA Vera RTX PRO...</p>]]></content:encoded>
+    </item>
     <item>
       <title>今年的 Black Friday 趨勢顯示人們如何購物</title>
       <link>https://blog.google/products-and-platforms/products/shopping/black-friday-trends-2026/</link>
@@ -502,15 +679,6 @@ Instagram for TV Comes to India, Introducing New Ways to Watch Reels Together �
       <description>MedChemBench 評估 AI 模型在解讀分子結構、根據實驗證據推理，以及在早期藥物發現中選擇化合物的能力。</description>
     </item>
     <item>
-      <title>NVIDIA 宣布即將舉行的財經社群活動</title>
-      <link>https://nvidianews.nvidia.com/news/nvidia-announces-upcoming-event-for-financial-community-6929322</link>
-      <guid isPermaLink="false">https://nvidianews.nvidia.com/news/nvidia-announces-upcoming-event-for-financial-community-6929322</guid>
-      <pubDate>Thu, 19 Nov 2026 22:00:00 GMT</pubDate>
-      <source url="https://nvidianews.nvidia.com/rss.xml">NVIDIA Newsroom</source>
-      <dc:creator>NVIDIA Newsroom</dc:creator>
-      <description>NVIDIA 將在以下財經社群活動中進行簡報</description>
-    </item>
-    <item>
       <title>ICYMI：將你在其他 AI 應用程式中的歷史紀錄轉移到 Gemini。</title>
       <link>https://blog.google/innovation-and-ai/products/gemini-app/switch-ai-assistants-transfer-history/</link>
       <guid isPermaLink="false">https://blog.google/innovation-and-ai/products/gemini-app/switch-ai-assistants-transfer-history/</guid>
@@ -521,18 +689,6 @@ Instagram for TV Comes to India, Introducing New Ways to Watch Reels Together �
       <media:content url="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Transfer_socialshare.max-600x600.format-webp.webp" medium="image" type="image/webp" width="540" height="540"/>
       <media:thumbnail url="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Transfer_socialshare.max-600x600.format-webp.webp"/>
       <content:encoded><![CDATA[<p><img src="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Transfer_socialshare.max-600x600.format-webp.webp" alt=""></p><p>將你的聊天紀錄轉移到 Gemini。匯入你的 ZIP 檔和 AI 摘要，無縫延續對話。了解詳情。</p>]]></content:encoded>
-    </item>
-    <item>
-      <title>NVIDIA 與 Microsoft 將加速運算從 Azure 擴展到 Windows PC</title>
-      <link>https://blogs.nvidia.com/blog/microsoft-ignite-accelerated-computing-azure-windows-pcs/</link>
-      <guid isPermaLink="false">https://blogs.nvidia.com/blog/microsoft-ignite-accelerated-computing-azure-windows-pcs/</guid>
-      <pubDate>Thu, 19 Nov 2026 20:00:15 GMT</pubDate>
-      <source url="https://nvidianews.nvidia.com/rss.xml">NVIDIA Newsroom</source>
-      <dc:creator>NVIDIA Newsroom</dc:creator>
-      <description>NVIDIA 與 Microsoft 正在擴大雙方的全堆疊合作，協助組織建置、客製化並部署智慧應用程式——從 Azure 上的下一代基礎架構，到工業系統與 Windows PC。 在 Microsoft Ignite 期間，兩家公司正在擴大對由 NVIDIA Vera Rubin NVL72 系統驅動的 Azure 虛擬機器的存取，並新增客戶可用性到 […]</description>
-      <media:content url="https://iprsoftwaremedia.com/219/files/202611/a6297761eae528f1a18e87707b33e918/6aff58ca3d63323c3f3a4de8_nvidia-microsoft-842x450/nvidia-microsoft-842x450_thmb.jpg?v=be49bde6-39b2-4035-bd54-25b3ee2894a7" medium="image" type="image/png"/>
-      <media:thumbnail url="https://iprsoftwaremedia.com/219/files/202611/a6297761eae528f1a18e87707b33e918/6aff58ca3d63323c3f3a4de8_nvidia-microsoft-842x450/nvidia-microsoft-842x450_thmb.jpg?v=be49bde6-39b2-4035-bd54-25b3ee2894a7"/>
-      <content:encoded><![CDATA[<p><img src="https://iprsoftwaremedia.com/219/files/202611/a6297761eae528f1a18e87707b33e918/6aff58ca3d63323c3f3a4de8_nvidia-microsoft-842x450/nvidia-microsoft-842x450_thmb.jpg?v=be49bde6-39b2-4035-bd54-25b3ee2894a7" alt=""></p><p>NVIDIA 與 Microsoft 正在擴大雙方的全堆疊合作，協助組織建置、客製化並部署智慧應用程式——從 Azure 上的下一代基礎架構，到工業系統與 Windows PC。 在 Microsoft Ignite 期間，兩家公司正在擴大對由 NVIDIA Vera Rubin NVL72 系統驅動的 Azure 虛擬機器的存取，並新增客戶可用性到 […]</p>]]></content:encoded>
     </item>
     <item>
       <title>我們如何在大規模下檢驗量子力學最深層的特性之一。</title>
@@ -578,18 +734,6 @@ Instagram for TV Comes to India, Introducing New Ways to Watch Reels Together �
       <source url="https://www.apple.com/newsroom/rss-feed.rss">Apple Newsroom</source>
       <dc:creator>Apple Newsroom</dc:creator>
       <description>Apple 與 F1 ACADEMY™ 今天宣布，這項全女性賽車系列將自 2027 年起在美國的 Apple TV 上串流播放。</description>
-    </item>
-    <item>
-      <title>佳節串流與省荷包：GeForce NOW Black Friday 優惠登場</title>
-      <link>https://blogs.nvidia.com/blog/geforce-now-thursday-black-friday-2026/</link>
-      <guid isPermaLink="false">https://blogs.nvidia.com/blog/geforce-now-thursday-black-friday-2026/</guid>
-      <pubDate>Thu, 19 Nov 2026 14:00:12 GMT</pubDate>
-      <source url="https://nvidianews.nvidia.com/rss.xml">NVIDIA Newsroom</source>
-      <dc:creator>NVIDIA Newsroom</dc:creator>
-      <description>GeForce NOW 正式迎接 Black Friday，讓你更有理由撥出時間來玩遊戲。六個月會員方案限時回歸。Performance 或 Ultimate 會員方案的第一個六個月期間可享 7 折優惠。大計畫，大折扣。持續享受節慶優惠：看看更多 NVIDIA 為玩家準備的節日優惠，[…]</description>
-      <media:content url="https://iprsoftwaremedia.com/219/files/202611/26f24efb07ab4c2e546bd3ee49568965/6aff01413d63328b52a584e9_GFN_Thursday_November_19-842x450/GFN_Thursday_November_19-842x450_thmb.jpg?v=1805d358-7c79-43f0-8191-5ddb191e0f78" medium="image" type="image/jpeg"/>
-      <media:thumbnail url="https://iprsoftwaremedia.com/219/files/202611/26f24efb07ab4c2e546bd3ee49568965/6aff01413d63328b52a584e9_GFN_Thursday_November_19-842x450/GFN_Thursday_November_19-842x450_thmb.jpg?v=1805d358-7c79-43f0-8191-5ddb191e0f78"/>
-      <content:encoded><![CDATA[<p><img src="https://iprsoftwaremedia.com/219/files/202611/26f24efb07ab4c2e546bd3ee49568965/6aff01413d63328b52a584e9_GFN_Thursday_November_19-842x450/GFN_Thursday_November_19-842x450_thmb.jpg?v=1805d358-7c79-43f0-8191-5ddb191e0f78" alt=""></p><p>GeForce NOW 正式迎接 Black Friday，讓你更有理由撥出時間來玩遊戲。六個月會員方案限時回歸。Performance 或 Ultimate 會員方案的第一個六個月期間可享 7 折優惠。大計畫，大折扣。持續享受節慶優惠：看看更多 NVIDIA 為玩家準備的節日優惠，[…]</p>]]></content:encoded>
     </item>
     <item>
       <title>Meta 發表印度首個由政府主導的防詐騙微短劇系列</title>
@@ -695,18 +839,6 @@ Instagram for TV Comes to India, Introducing New Ways to Watch Reels Together �
       <content:encoded><![CDATA[<p><img src="https://about.fb.com/wp-content/uploads/2026/11/ad846cce-d851-423a-a491-374201cd55ba.png?fit=2064%2C1161" alt=""></p><p>從今天起，Loblaw 將作為合作夥伴連接器，把其型錄帶進 Muse，成為首家這麼做的加拿大零售商。連接器是 Muse 能做到這麼多事的一大原因。加拿大使用者可以把他們的 Muse 連接到已經在使用的應用程式，包括 Gmail、Google 日曆和 Instagram，讓它協助管理電子郵件、協調行程，並運用已儲存的內容處理日常任務。透過參與的 Loblaw 品牌，加拿大購物者現在可以請 Muse 協助規劃餐點、建立購物籃並結帳，全部都在 Muse 中完成。Muse 能記住品牌偏好和食物過敏等資訊，讓下週的規劃更輕鬆。要讓這項技術對所有人都能運作，需要謹慎的設計與工程，才能更安全地運作。Muse 運行於 Muse Secure VM，一台雲端中的專用電腦，會安全儲存你連接的服務資料與憑證，同時讓密碼和付款方式不會暴露在代理人的視野中。你可以決定 Muse 能存取什麼，而且在傳送電子郵件或進行購買等敏感操作之前，它會先向你確認。若要進一步了解我們如何將安全機制建入 Muse，這篇文章會詳細說明我們的方法。與 Muse 一起談一談：語音功能現已在加拿大推出 在 Connect 2026，我們預覽了與 Muse 的即時對話。兩週前，我們推出了語音功能，現在也已在加拿大推出，支援手機、網頁與 Mac 上的 Muse 應用程式——只要點擊右上角的電話圖示就能開始說話。有時候，直接說出口比較容易思考。使用語音功能，你可以和 Muse 一起把想法說清楚，讓它逐步成形，不必擔心提示詞一定要寫得多精準。當 Muse 開口說話時，虛擬化身會用細微的表情和手勢對應對話的語氣。你在說話時，它也會即時回應，讓你知道它有在跟著聽。你也可以選擇它出現的方式：只用語音、虛擬化身陪你對話，或在你想面對面交談時使用全螢幕。打造專屬於你的 Muse 應用程式 我們最近也推出了 spaces，一種更個人化打造 Muse 的互動方式。space 是你在 Muse 裡透過描述想法所建立的自訂體驗，例如節慶送禮追蹤器、每日單字遊戲，或是下一個 DIY 專案的規劃板。它會依照你的日常、目標與興趣來呈現，而且可以實用，也可以有趣，隨你決定。你建立的每個 space 都會成為 Muse 的一部分，所以你可以把它放在想要的位置，並在任何時候回來使用。你的 spaces 從一開始就屬於你個人。連接你平常使用的應用程式後，spaces 會在背景中自動保持更新，因此新的演唱會日期、價格變動或存款進度都會在你不必開口詢問的情況下出現。你可以直接在 space 裡勾選完成事項、新增備註並進行編輯，等你回來時一切都還會在。你可以選擇 spaces 在 Muse 中的顯示位置。把它們加入側邊欄、移到主分頁、隱藏目前不需要的項目，並安排它們何時出現。例如，在工作週把每週行事曆放在最前面，然後在週六換成週末計畫。Meta 歡迎 Loblaw 成為 Muse 的首家加拿大零售合作夥伴 這篇文章最早刊登於 Meta Newsroom。</p>]]></content:encoded>
     </item>
     <item>
-      <title>NVIDIA RTX Spark 精巧桌上型電腦現已上市</title>
-      <link>https://blogs.nvidia.com/blog/rtx-spark-desktop-local-ai-available-now/</link>
-      <guid isPermaLink="false">https://blogs.nvidia.com/blog/rtx-spark-desktop-local-ai-available-now/</guid>
-      <pubDate>Wed, 18 Nov 2026 14:00:31 GMT</pubDate>
-      <source url="https://nvidianews.nvidia.com/rss.xml">NVIDIA Newsroom</source>
-      <dc:creator>NVIDIA Newsroom</dc:creator>
-      <description>來自 ASUS、Dell 和 MSI 的全新 NVIDIA RTX Spark 精巧桌上型電腦今日上市，將本地 AI 代理、影像與影片生成，以及模型微調帶到專用的 Windows PC。這些系統最高配備 128GB 統一記憶體與 NVIDIA 的 AI 軟體堆疊，能在 RTX 加速的創作與開發工作之外，為更大型的本地模型提供空間 […]</description>
-      <media:content url="https://iprsoftwaremedia.com/219/files/202610/d5d970c8ada6138ba8e80b3e6498e1ef/6ae20f433d63324a259dfd4e_nv-blog-1280x680-2-1-842x450/nv-blog-1280x680-2-1-842x450_thmb.jpg?v=97dd4b9c-2cd4-42e5-918d-32260cb77bcb" medium="image" type="image/jpeg"/>
-      <media:thumbnail url="https://iprsoftwaremedia.com/219/files/202610/d5d970c8ada6138ba8e80b3e6498e1ef/6ae20f433d63324a259dfd4e_nv-blog-1280x680-2-1-842x450/nv-blog-1280x680-2-1-842x450_thmb.jpg?v=97dd4b9c-2cd4-42e5-918d-32260cb77bcb"/>
-      <content:encoded><![CDATA[<p><img src="https://iprsoftwaremedia.com/219/files/202610/d5d970c8ada6138ba8e80b3e6498e1ef/6ae20f433d63324a259dfd4e_nv-blog-1280x680-2-1-842x450/nv-blog-1280x680-2-1-842x450_thmb.jpg?v=97dd4b9c-2cd4-42e5-918d-32260cb77bcb" alt=""></p><p>來自 ASUS、Dell 和 MSI 的全新 NVIDIA RTX Spark 精巧桌上型電腦今日上市，將本地 AI 代理、影像與影片生成，以及模型微調帶到專用的 Windows PC。這些系統最高配備 128GB 統一記憶體與 NVIDIA 的 AI 軟體堆疊，能在 RTX 加速的創作與開發工作之外，為更大型的本地模型提供空間 […]</p>]]></content:encoded>
-    </item>
-    <item>
       <title>認識 2026 App Store Awards 入圍名單</title>
       <link>https://www.apple.com/newsroom/2026/11/meet-the-2026-app-store-award-finalists/</link>
       <guid isPermaLink="false">https://www.apple.com/newsroom/2026/11/meet-the-2026-app-store-award-finalists/</guid>
@@ -777,30 +909,6 @@ Instagram for TV Comes to India, Introducing New Ways to Watch Reels Together �
       <source url="https://openai.com/news/rss.xml">OpenAI News</source>
       <dc:creator>OpenAI News</dc:creator>
       <description>OpenAI 模型最佳化了 Jalapeño 矽晶片中使用的電路，並改良了 RISC‑V 核心設計，展示了以 GPT‑6 Astra 進行 AI 輔助晶片設計的進展。</description>
-    </item>
-    <item>
-      <title>NVIDIA 擴大與供應鏈夥伴的承諾，以支援 AI 基礎設施建設</title>
-      <link>https://nvidianews.nvidia.com/news/nvidia-expands-commitments-with-supply-chain-partners-to-support-ai-infrastructure-buildout</link>
-      <guid isPermaLink="false">https://nvidianews.nvidia.com/news/nvidia-expands-commitments-with-supply-chain-partners-to-support-ai-infrastructure-buildout</guid>
-      <pubDate>Tue, 17 Nov 2026 22:18:00 GMT</pubDate>
-      <source url="https://nvidianews.nvidia.com/rss.xml">NVIDIA Newsroom</source>
-      <dc:creator>NVIDIA Newsroom</dc:creator>
-      <description>新聞摘要：與 Kinsus 及三星電機（Samsung Electro-Mechanics）達成的新協議，將支援額外的基板產能，以及現有工廠擴充生產能力。NVIDIA 的工作與...</description>
-      <media:content url="https://iprsoftwaremedia.com/219/files/202611/84535693a1e9e3e78bc4527fb059d368/6afcc4ea3d6332640221300a_nvidia-supply-chain-partners/nvidia-supply-chain-partners_thmb.jpg?v=0254b9a9-6c2c-455b-9cfa-df7b2323fa95" medium="image" type="image/jpeg"/>
-      <media:thumbnail url="https://iprsoftwaremedia.com/219/files/202611/84535693a1e9e3e78bc4527fb059d368/6afcc4ea3d6332640221300a_nvidia-supply-chain-partners/nvidia-supply-chain-partners_thmb.jpg?v=0254b9a9-6c2c-455b-9cfa-df7b2323fa95"/>
-      <content:encoded><![CDATA[<p><img src="https://iprsoftwaremedia.com/219/files/202611/84535693a1e9e3e78bc4527fb059d368/6afcc4ea3d6332640221300a_nvidia-supply-chain-partners/nvidia-supply-chain-partners_thmb.jpg?v=0254b9a9-6c2c-455b-9cfa-df7b2323fa95" alt=""></p><p>新聞摘要：與 Kinsus 及三星電機（Samsung Electro-Mechanics）達成的新協議，將支援額外的基板產能，以及現有工廠擴充生產能力。NVIDIA 的工作與...</p>]]></content:encoded>
-    </item>
-    <item>
-      <title>NVIDIA 公布 2027 會計年度第三季財務結果</title>
-      <link>https://nvidianews.nvidia.com/news/nvidia-announces-financial-results-for-third-quarter-fiscal-2027</link>
-      <guid isPermaLink="false">https://nvidianews.nvidia.com/news/nvidia-announces-financial-results-for-third-quarter-fiscal-2027</guid>
-      <pubDate>Tue, 17 Nov 2026 21:20:00 GMT</pubDate>
-      <source url="https://nvidianews.nvidia.com/rss.xml">NVIDIA Newsroom</source>
-      <dc:creator>NVIDIA Newsroom</dc:creator>
-      <description>營收達 1,158 億美元，較去年同期成長 103% 資料中心營收達 1,076 億美元，較去年同期成長 110% Vera Rubin NVL72，有史以來最具多功能且最先進的運算平台 ...</description>
-      <media:content url="https://iprsoftwaremedia.com/219/files/20224/628c2a47b3aed32797213f6c_voyager-exterior-sign-2/voyager-exterior-sign-2_thmb.jpg?v=1829ac3c-85ac-4929-8c67-5994c15c70c9" medium="image" type="image/jpeg"/>
-      <media:thumbnail url="https://iprsoftwaremedia.com/219/files/20224/628c2a47b3aed32797213f6c_voyager-exterior-sign-2/voyager-exterior-sign-2_thmb.jpg?v=1829ac3c-85ac-4929-8c67-5994c15c70c9"/>
-      <content:encoded><![CDATA[<p><img src="https://iprsoftwaremedia.com/219/files/20224/628c2a47b3aed32797213f6c_voyager-exterior-sign-2/voyager-exterior-sign-2_thmb.jpg?v=1829ac3c-85ac-4929-8c67-5994c15c70c9" alt=""></p><p>營收達 1,158 億美元，較去年同期成長 103% 資料中心營收達 1,076 億美元，較去年同期成長 110% Vera Rubin NVL72，有史以來最具多功能且最先進的運算平台 ...</p>]]></content:encoded>
     </item>
     <item>
       <title>Ignite 2026：打造前沿生態系統</title>
@@ -915,18 +1023,6 @@ Instagram for TV Comes to India, Introducing New Ways to Watch Reels Together �
       <description>該公司表示，這個新的常設委員會將提供對國家安全政策、出口管制合規，以及全球貿易風險的董事會層級監督。</description>
     </item>
     <item>
-      <title>Ian Buck 為 NVIDIA 於 SC26 的活動揭幕，科學邁入代理時代</title>
-      <link>https://blogs.nvidia.com/blog/ian-buck-sc26/</link>
-      <guid isPermaLink="false">https://blogs.nvidia.com/blog/ian-buck-sc26/</guid>
-      <pubDate>Tue, 17 Nov 2026 14:00:10 GMT</pubDate>
-      <source url="https://nvidianews.nvidia.com/rss.xml">NVIDIA Newsroom</source>
-      <dc:creator>NVIDIA Newsroom</dc:creator>
-      <description>NVIDIA 的 Ian Buck 於週一在芝加哥舉行的 SC26 會議上揭開公司本週活動序幕，並推出供 AI 代理使用的新工具，這些軟體可在研究人員自己的系統上規劃實驗、執行程式碼並檢查結果。在 NVIDIA 的特別演說中，Buck 宣布了用於科學的 Nemotron、Rubin HPC GPU，以及擴充的 Vera CPU 平台，用於高效能 […]</description>
-      <media:content url="https://iprsoftwaremedia.com/219/files/202611/5b8e1f6fca8cc84a486aa1046ce7b649/6afc7d673d633236f42c73b0_Buck-Talk-SC26-842x450/Buck-Talk-SC26-842x450_thmb.jpg?v=3f0914d2-0379-4fef-8287-0a2e0dddcfb7" medium="image" type="image/jpeg"/>
-      <media:thumbnail url="https://iprsoftwaremedia.com/219/files/202611/5b8e1f6fca8cc84a486aa1046ce7b649/6afc7d673d633236f42c73b0_Buck-Talk-SC26-842x450/Buck-Talk-SC26-842x450_thmb.jpg?v=3f0914d2-0379-4fef-8287-0a2e0dddcfb7"/>
-      <content:encoded><![CDATA[<p><img src="https://iprsoftwaremedia.com/219/files/202611/5b8e1f6fca8cc84a486aa1046ce7b649/6afc7d673d633236f42c73b0_Buck-Talk-SC26-842x450/Buck-Talk-SC26-842x450_thmb.jpg?v=3f0914d2-0379-4fef-8287-0a2e0dddcfb7" alt=""></p><p>NVIDIA 的 Ian Buck 於週一在芝加哥舉行的 SC26 會議上揭開公司本週活動序幕，並推出供 AI 代理使用的新工具，這些軟體可在研究人員自己的系統上規劃實驗、執行程式碼並檢查結果。在 NVIDIA 的特別演說中，Buck 宣布了用於科學的 Nemotron、Rubin HPC GPU，以及擴充的 Vera CPU 平台，用於高效能 […]</p>]]></content:encoded>
-    </item>
-    <item>
       <title>Spotify 的新工具旨在阻止 deepfake 被歸因到真實藝人身上</title>
       <link>https://techcrunch.com/2026/11/17/spotifys-new-tool-aims-to-stop-deepfakes-from-being-attributed-to-real-artists/</link>
       <guid isPermaLink="false">https://techcrunch.com/?p=3189147</guid>
@@ -970,18 +1066,6 @@ Instagram for TV Comes to India, Introducing New Ways to Watch Reels Together �
       <source url="https://www.apple.com/newsroom/rss-feed.rss">Apple Newsroom</source>
       <dc:creator>Apple Newsroom</dc:creator>
       <description>Apple Podcasts 將《Baby, this is Keke Palmer》評為 2026 年度節目，表彰這檔 Podcast 的卓越品質與文化影響力。</description>
-    </item>
-    <item>
-      <title>NVIDIA 董事會成立國家安全與出口管制監督委員會</title>
-      <link>https://nvidianews.nvidia.com/news/nvidia-board-of-directors-establishes-national-security-and-export-control-oversight-committee</link>
-      <guid isPermaLink="false">https://nvidianews.nvidia.com/news/nvidia-board-of-directors-establishes-national-security-and-export-control-oversight-committee</guid>
-      <pubDate>Tue, 17 Nov 2026 10:00:00 GMT</pubDate>
-      <source url="https://nvidianews.nvidia.com/rss.xml">NVIDIA Newsroom</source>
-      <dc:creator>NVIDIA Newsroom</dc:creator>
-      <description>NVIDIA（NASDAQ：NVDA）今天宣布，董事會已成立國家安全與出口管制監督委員會，這是一個新的常設委員會，負責由董事會層級監督公司的國家安全政策、出口管制合規與全球貿易風險管理。</description>
-      <media:content url="https://iprsoftwaremedia.com/219/files/20263/1672a5edc9337862c37728b0ad98a2db/69f276273d63321cbbd1a559_nvidia-logo/nvidia-logo_thmb.jpg?v=fdf310fe-5ee3-4e1e-b5dd-edfe71ecd038" medium="image" type="image/jpeg"/>
-      <media:thumbnail url="https://iprsoftwaremedia.com/219/files/20263/1672a5edc9337862c37728b0ad98a2db/69f276273d63321cbbd1a559_nvidia-logo/nvidia-logo_thmb.jpg?v=fdf310fe-5ee3-4e1e-b5dd-edfe71ecd038"/>
-      <content:encoded><![CDATA[<p><img src="https://iprsoftwaremedia.com/219/files/20263/1672a5edc9337862c37728b0ad98a2db/69f276273d63321cbbd1a559_nvidia-logo/nvidia-logo_thmb.jpg?v=fdf310fe-5ee3-4e1e-b5dd-edfe71ecd038" alt=""></p><p>NVIDIA（NASDAQ：NVDA）今天宣布，董事會已成立國家安全與出口管制監督委員會，這是一個新的常設委員會，負責由董事會層級監督公司的國家安全政策、出口管制合規與全球貿易風險管理。</p>]]></content:encoded>
     </item>
     <item>
       <title>推出 ChatGPT for Sales</title>
@@ -1029,18 +1113,6 @@ Instagram for TV Comes to India, Introducing New Ways to Watch Reels Together �
       <description>自推出產品以來三個月，AI 資安新創 Corba 已在 NEA 領投下完成 1.25 億美元 A 輪融資，估值達 10 億美元。</description>
     </item>
     <item>
-      <title>NVIDIA DGX Spark 開發套件把書桌變成超級運算實驗室</title>
-      <link>https://blogs.nvidia.com/blog/dgx-spark-hpc-developer-kit-sc26/</link>
-      <guid isPermaLink="false">https://blogs.nvidia.com/blog/dgx-spark-hpc-developer-kit-sc26/</guid>
-      <pubDate>Mon, 16 Nov 2026 23:00:05 GMT</pubDate>
-      <source url="https://nvidianews.nvidia.com/rss.xml">NVIDIA Newsroom</source>
-      <dc:creator>NVIDIA Newsroom</dc:creator>
-      <description>在今年於芝加哥舉行的年度超級運算會議 SC26 上，NVIDIA 正式推出 DGX Spark HPC 開發套件，提供研究人員、學者與開發者使用。這套套件是一個由四個節點組成的 NVIDIA DGX Spark 系統叢集，每個節點都以環狀架構直接連接到另外兩個鄰居，並附帶一份 NVIDIA HPC SDK 安裝操作指南，內容將從……</description>
-      <media:content url="https://iprsoftwaremedia.com/219/files/202611/605255c85d8350f63ab2fd828ac080dd/6afb8b903d6332997cbeb04c_SC-Local-AI-DGX-Spark-Clusters-Blog-Header-842x450/SC-Local-AI-DGX-Spark-Clusters-Blog-Header-842x450_thmb.jpg?v=058dcd92-b6ba-41e3-8667-966e6b50606a" medium="image" type="image/jpeg"/>
-      <media:thumbnail url="https://iprsoftwaremedia.com/219/files/202611/605255c85d8350f63ab2fd828ac080dd/6afb8b903d6332997cbeb04c_SC-Local-AI-DGX-Spark-Clusters-Blog-Header-842x450/SC-Local-AI-DGX-Spark-Clusters-Blog-Header-842x450_thmb.jpg?v=058dcd92-b6ba-41e3-8667-966e6b50606a"/>
-      <content:encoded><![CDATA[<p><img src="https://iprsoftwaremedia.com/219/files/202611/605255c85d8350f63ab2fd828ac080dd/6afb8b903d6332997cbeb04c_SC-Local-AI-DGX-Spark-Clusters-Blog-Header-842x450/SC-Local-AI-DGX-Spark-Clusters-Blog-Header-842x450_thmb.jpg?v=058dcd92-b6ba-41e3-8667-966e6b50606a" alt=""></p><p>在今年於芝加哥舉行的年度超級運算會議 SC26 上，NVIDIA 正式推出 DGX Spark HPC 開發套件，提供研究人員、學者與開發者使用。這套套件是一個由四個節點組成的 NVIDIA DGX Spark 系統叢集，每個節點都以環狀架構直接連接到另外兩個鄰居，並附帶一份 NVIDIA HPC SDK 安裝操作指南，內容將從……</p>]]></content:encoded>
-    </item>
-    <item>
       <title>資安巨頭 Infoblox 證實遭遇資安事件，駭客取得「公司資訊」</title>
       <link>https://techcrunch.com/2026/11/16/cyber-giant-infoblox-confirms-security-incident-after-hackers-access-company-information/</link>
       <guid isPermaLink="false">https://techcrunch.com/?p=3189270</guid>
@@ -1077,18 +1149,6 @@ Instagram for TV Comes to India, Introducing New Ways to Watch Reels Together �
       <description>加州這起訴訟，代表著首次嘗試之一，試圖就失控代理人事件追究 AI 實驗室的法律責任</description>
     </item>
     <item>
-      <title>全球最先進的 AI 基礎設施供應鏈如何發明未來</title>
-      <link>https://blogs.nvidia.com/blog/ai-infrastructure-supply-chain/</link>
-      <guid isPermaLink="false">https://blogs.nvidia.com/blog/ai-infrastructure-supply-chain/</guid>
-      <pubDate>Mon, 16 Nov 2026 20:00:37 GMT</pubDate>
-      <source url="https://nvidianews.nvidia.com/rss.xml">NVIDIA Newsroom</source>
-      <dc:creator>NVIDIA Newsroom</dc:creator>
-      <description>Deb Shoquist 負責 NVIDIA 的營運，監督支撐其 AI 平台的供應鏈與製造。這樣的描述概括了她的工作，但還不足以涵蓋 Shoquist 數十年來所促成的一切。Shoquist、她的團隊以及其全球製造夥伴網絡，讓 NVIDIA 得以全年推出全球領先的技術。許多……</description>
-      <media:content url="https://iprsoftwaremedia.com/219/files/202611/e70fe99dd0851d7a72d32513653816ef/6afb61043d6332c39bac9ed1_IMG_9825-1-842x450/IMG_9825-1-842x450_thmb.jpg?v=ac76e83d-8708-4732-accd-c17f33cdb0ea" medium="image" type="image/jpeg"/>
-      <media:thumbnail url="https://iprsoftwaremedia.com/219/files/202611/e70fe99dd0851d7a72d32513653816ef/6afb61043d6332c39bac9ed1_IMG_9825-1-842x450/IMG_9825-1-842x450_thmb.jpg?v=ac76e83d-8708-4732-accd-c17f33cdb0ea"/>
-      <content:encoded><![CDATA[<p><img src="https://iprsoftwaremedia.com/219/files/202611/e70fe99dd0851d7a72d32513653816ef/6afb61043d6332c39bac9ed1_IMG_9825-1-842x450/IMG_9825-1-842x450_thmb.jpg?v=ac76e83d-8708-4732-accd-c17f33cdb0ea" alt=""></p><p>Deb Shoquist 負責 NVIDIA 的營運，監督支撐其 AI 平台的供應鏈與製造。這樣的描述概括了她的工作，但還不足以涵蓋 Shoquist 數十年來所促成的一切。Shoquist、她的團隊以及其全球製造夥伴網絡，讓 NVIDIA 得以全年推出全球領先的技術。許多……</p>]]></content:encoded>
-    </item>
-    <item>
       <title>Uber 表示，駭客在資料外洩事件中竊取了將近 150,000 份駕照資訊</title>
       <link>https://techcrunch.com/2026/11/16/uber-confirms-hackers-stole-thousands-of-drivers-license-information-in-data-breach/</link>
       <guid isPermaLink="false">https://techcrunch.com/?p=3188333</guid>
@@ -1123,66 +1183,6 @@ Instagram for TV Comes to India, Introducing New Ways to Watch Reels Together �
       <source url="https://openai.com/news/rss.xml">OpenAI News</source>
       <dc:creator>OpenAI News</dc:creator>
       <description>新的工具、實用指引與合作夥伴關係，將有助於預防、偵測並因應網路兒童性剝削與虐待。</description>
-    </item>
-    <item>
-      <title>Lambda 透過 NVIDIA 光子技術提升 AI 工廠的韌性與效率</title>
-      <link>https://blogs.nvidia.com/blog/lambda-photonics/</link>
-      <guid isPermaLink="false">https://blogs.nvidia.com/blog/lambda-photonics/</guid>
-      <pubDate>Mon, 16 Nov 2026 16:00:51 GMT</pubDate>
-      <source url="https://nvidianews.nvidia.com/rss.xml">NVIDIA Newsroom</source>
-      <dc:creator>NVIDIA Newsroom</dc:creator>
-      <description>為了訓練 AI 模型，成千上萬顆 GPU 必須協同運作，因此需要一個快速、高效且具韌性的網路。Lambda 正透過 NVIDIA Photonics 的共同封裝光學（CPO）交換器來處理這個網路難題。這家雲端服務供應商正使用這些交換器，將搭載超過 10,000 顆 GPU 的 NVIDIA GB300 NVL72 機櫃連接起來，提供 […]</description>
-      <media:content url="https://iprsoftwaremedia.com/219/files/202611/befca5dee11864ed333ed687e0a46764/6afb28c13d633273ede86c3f_ethernet-lambda-blog-1920x1080-1-842x450/ethernet-lambda-blog-1920x1080-1-842x450_thmb.jpg?v=2285facb-c724-4d79-b673-7e85e0712054" medium="image" type="image/jpeg"/>
-      <media:thumbnail url="https://iprsoftwaremedia.com/219/files/202611/befca5dee11864ed333ed687e0a46764/6afb28c13d633273ede86c3f_ethernet-lambda-blog-1920x1080-1-842x450/ethernet-lambda-blog-1920x1080-1-842x450_thmb.jpg?v=2285facb-c724-4d79-b673-7e85e0712054"/>
-      <content:encoded><![CDATA[<p><img src="https://iprsoftwaremedia.com/219/files/202611/befca5dee11864ed333ed687e0a46764/6afb28c13d633273ede86c3f_ethernet-lambda-blog-1920x1080-1-842x450/ethernet-lambda-blog-1920x1080-1-842x450_thmb.jpg?v=2285facb-c724-4d79-b673-7e85e0712054" alt=""></p><p>為了訓練 AI 模型，成千上萬顆 GPU 必須協同運作，因此需要一個快速、高效且具韌性的網路。Lambda 正透過 NVIDIA Photonics 的共同封裝光學（CPO）交換器來處理這個網路難題。這家雲端服務供應商正使用這些交換器，將搭載超過 10,000 顆 GPU 的 NVIDIA GB300 NVL72 機櫃連接起來，提供 […]</p>]]></content:encoded>
-    </item>
-    <item>
-      <title>NVIDIA 擴充 Slurm，將量子運算帶入超級運算</title>
-      <link>https://blogs.nvidia.com/blog/slurm-quantum-computing-supercomputing/</link>
-      <guid isPermaLink="false">https://blogs.nvidia.com/blog/slurm-quantum-computing-supercomputing/</guid>
-      <pubDate>Mon, 16 Nov 2026 16:00:47 GMT</pubDate>
-      <source url="https://nvidianews.nvidia.com/rss.xml">NVIDIA Newsroom</source>
-      <dc:creator>NVIDIA Newsroom</dc:creator>
-      <description>過去五年來，超級電腦中心部署的量子處理器數量成長了將近七倍，目前全球接近 30 座超級電腦中心正著手部署超過 50 顆量子處理器。許多這些中心使用 Slurm 來執行科學超級運算工作負載，因此擴充其對量子處理器的支援，是建立在熟悉的工作流程之上 […]</description>
-      <media:content url="https://iprsoftwaremedia.com/219/files/202611/8b747eead1b8ef6c1dfc3d55377be2b1/6afb28c63d633273ede86c46_quantum-computing-blog-slurm-kv-sc26-1920x1080-5942487-842x450/quantum-computing-blog-slurm-kv-sc26-1920x1080-5942487-842x450_thmb.jpg?v=e31159fd-be06-4464-ab88-7ac22611f8c6" medium="image" type="image/png"/>
-      <media:thumbnail url="https://iprsoftwaremedia.com/219/files/202611/8b747eead1b8ef6c1dfc3d55377be2b1/6afb28c63d633273ede86c46_quantum-computing-blog-slurm-kv-sc26-1920x1080-5942487-842x450/quantum-computing-blog-slurm-kv-sc26-1920x1080-5942487-842x450_thmb.jpg?v=e31159fd-be06-4464-ab88-7ac22611f8c6"/>
-      <content:encoded><![CDATA[<p><img src="https://iprsoftwaremedia.com/219/files/202611/8b747eead1b8ef6c1dfc3d55377be2b1/6afb28c63d633273ede86c46_quantum-computing-blog-slurm-kv-sc26-1920x1080-5942487-842x450/quantum-computing-blog-slurm-kv-sc26-1920x1080-5942487-842x450_thmb.jpg?v=e31159fd-be06-4464-ab88-7ac22611f8c6" alt=""></p><p>過去五年來，超級電腦中心部署的量子處理器數量成長了將近七倍，目前全球接近 30 座超級電腦中心正著手部署超過 50 顆量子處理器。許多這些中心使用 Slurm 來執行科學超級運算工作負載，因此擴充其對量子處理器的支援，是建立在熟悉的工作流程之上 […]</p>]]></content:encoded>
-    </item>
-    <item>
-      <title>NVIDIA 在 MLPerf Training 與 Endpoints 奪下全勝，Vera Rubin 首度登場即展現領先效能</title>
-      <link>https://blogs.nvidia.com/blog/mlperf-training-endpoints-vera-rubin/</link>
-      <guid isPermaLink="false">https://blogs.nvidia.com/blog/mlperf-training-endpoints-vera-rubin/</guid>
-      <pubDate>Mon, 16 Nov 2026 16:00:25 GMT</pubDate>
-      <source url="https://nvidianews.nvidia.com/rss.xml">NVIDIA Newsroom</source>
-      <dc:creator>NVIDIA Newsroom</dc:creator>
-      <description>在其首次參與 MLPerf 基準測試並於今日公布結果時，NVIDIA Vera Rubin 平台在訓練、後訓練與 agentic 推論方面展現領先效能。NVIDIA 一舉包辦所有 MLPerf Training v6.1 基準測試，並在首次提交 MLPerf Endpoints 時，為 agentic AI 帶來每瓦吞吐量超過 10 倍的世代提升——衡量 agentic […]</description>
-      <media:content url="https://iprsoftwaremedia.com/219/files/202611/837cf2a3d20c56631e114bcba0d8f6ff/6afb28cc3d633273ede86c4d_vera-rubin-mlperf-training-endpoints-842x450/vera-rubin-mlperf-training-endpoints-842x450_thmb.jpg?v=90f38449-e20b-49e5-9b95-dfa1a86d6b98" medium="image" type="image/png"/>
-      <media:thumbnail url="https://iprsoftwaremedia.com/219/files/202611/837cf2a3d20c56631e114bcba0d8f6ff/6afb28cc3d633273ede86c4d_vera-rubin-mlperf-training-endpoints-842x450/vera-rubin-mlperf-training-endpoints-842x450_thmb.jpg?v=90f38449-e20b-49e5-9b95-dfa1a86d6b98"/>
-      <content:encoded><![CDATA[<p><img src="https://iprsoftwaremedia.com/219/files/202611/837cf2a3d20c56631e114bcba0d8f6ff/6afb28cc3d633273ede86c4d_vera-rubin-mlperf-training-endpoints-842x450/vera-rubin-mlperf-training-endpoints-842x450_thmb.jpg?v=90f38449-e20b-49e5-9b95-dfa1a86d6b98" alt=""></p><p>在其首次參與 MLPerf 基準測試並於今日公布結果時，NVIDIA Vera Rubin 平台在訓練、後訓練與 agentic 推論方面展現領先效能。NVIDIA 一舉包辦所有 MLPerf Training v6.1 基準測試，並在首次提交 MLPerf Endpoints 時，為 agentic AI 帶來每瓦吞吐量超過 10 倍的世代提升——衡量 agentic […]</p>]]></content:encoded>
-    </item>
-    <item>
-      <title>NVIDIA CUDA-X 程式庫為 Agents 提供加速科學發現的工具</title>
-      <link>https://blogs.nvidia.com/blog/cuda-x-libraries-agents-accelerate-scientific-discovery/</link>
-      <guid isPermaLink="false">https://blogs.nvidia.com/blog/cuda-x-libraries-agents-accelerate-scientific-discovery/</guid>
-      <pubDate>Mon, 16 Nov 2026 16:00:16 GMT</pubDate>
-      <source url="https://nvidianews.nvidia.com/rss.xml">NVIDIA Newsroom</source>
-      <dc:creator>NVIDIA Newsroom</dc:creator>
-      <description>透過擴充的 NVIDIA CUDA-X 程式庫，包括 cuPhoton、cuPotential 和 cuSpa，研究人員能篩選海量資料，加速研究，從天文物理與材料科學到單細胞生物學皆然。這些加速成果正幫助科學家分析更大型的資料集，並為更複雜的系統建模。這些新程式庫讓 AI agents 擁有工具，協助研究人員取得發現 […]</description>
-      <media:content url="https://iprsoftwaremedia.com/219/files/202611/db6e2d286ac92cbf1879180c97d91f05/6afb28d23d633273ede86c54_hpc-for-dev-tech-blog-cuda-x-sc26-1920x1080-5818376-842x450/hpc-for-dev-tech-blog-cuda-x-sc26-1920x1080-5818376-842x450_thmb.jpg?v=706e42b3-e3a2-4c54-a3ea-db5e60cb72b9" medium="image" type="image/jpeg"/>
-      <media:thumbnail url="https://iprsoftwaremedia.com/219/files/202611/db6e2d286ac92cbf1879180c97d91f05/6afb28d23d633273ede86c54_hpc-for-dev-tech-blog-cuda-x-sc26-1920x1080-5818376-842x450/hpc-for-dev-tech-blog-cuda-x-sc26-1920x1080-5818376-842x450_thmb.jpg?v=706e42b3-e3a2-4c54-a3ea-db5e60cb72b9"/>
-      <content:encoded><![CDATA[<p><img src="https://iprsoftwaremedia.com/219/files/202611/db6e2d286ac92cbf1879180c97d91f05/6afb28d23d633273ede86c54_hpc-for-dev-tech-blog-cuda-x-sc26-1920x1080-5818376-842x450/hpc-for-dev-tech-blog-cuda-x-sc26-1920x1080-5818376-842x450_thmb.jpg?v=706e42b3-e3a2-4c54-a3ea-db5e60cb72b9" alt=""></p><p>透過擴充的 NVIDIA CUDA-X 程式庫，包括 cuPhoton、cuPotential 和 cuSpa，研究人員能篩選海量資料，加速研究，從天文物理與材料科學到單細胞生物學皆然。這些加速成果正幫助科學家分析更大型的資料集，並為更複雜的系統建模。這些新程式庫讓 AI agents 擁有工具，協助研究人員取得發現 […]</p>]]></content:encoded>
-    </item>
-    <item>
-      <title>CUDA 20 週年：這個平台如何改變科學運算</title>
-      <link>https://blogs.nvidia.com/blog/20-years-cuda/</link>
-      <guid isPermaLink="false">https://blogs.nvidia.com/blog/20-years-cuda/</guid>
-      <pubDate>Mon, 16 Nov 2026 16:00:11 GMT</pubDate>
-      <source url="https://nvidianews.nvidia.com/rss.xml">NVIDIA Newsroom</source>
-      <dc:creator>NVIDIA Newsroom</dc:creator>
-      <description>本週在 SC26，NVIDIA 正以表彰那些促成 GPU 運算成為現代科學與 AI 基礎的研究人員、開發者與工程師，來紀念 CUDA 20 年。CUDA 的 20 週年，提供了一個橫跨不同運算世代回顧的契機，從撰寫第一批 CUDA 程式的人，到 AI 開發者 […]</description>
-      <media:content url="https://iprsoftwaremedia.com/219/files/202611/76b07a236e06a6f71fd2b0ae6c9d248b/6afb28d83d633273ede86c5b_cuda-at-20-1920x1080-1-842x450/cuda-at-20-1920x1080-1-842x450_thmb.jpg?v=24ed7d9e-cbfe-4305-a75a-23742d10d575" medium="image" type="image/jpeg"/>
-      <media:thumbnail url="https://iprsoftwaremedia.com/219/files/202611/76b07a236e06a6f71fd2b0ae6c9d248b/6afb28d83d633273ede86c5b_cuda-at-20-1920x1080-1-842x450/cuda-at-20-1920x1080-1-842x450_thmb.jpg?v=24ed7d9e-cbfe-4305-a75a-23742d10d575"/>
-      <content:encoded><![CDATA[<p><img src="https://iprsoftwaremedia.com/219/files/202611/76b07a236e06a6f71fd2b0ae6c9d248b/6afb28d83d633273ede86c5b_cuda-at-20-1920x1080-1-842x450/cuda-at-20-1920x1080-1-842x450_thmb.jpg?v=24ed7d9e-cbfe-4305-a75a-23742d10d575" alt=""></p><p>本週在 SC26，NVIDIA 正以表彰那些促成 GPU 運算成為現代科學與 AI 基礎的研究人員、開發者與工程師，來紀念 CUDA 20 年。CUDA 的 20 週年，提供了一個橫跨不同運算世代回顧的契機，從撰寫第一批 CUDA 程式的人，到 AI 開發者 […]</p>]]></content:encoded>
     </item>
     <item>
       <title>前沿科學：科學家如何使用 ChatGPT</title>
