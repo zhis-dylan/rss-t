@@ -5,7 +5,19 @@
     <link>https://zhis-dylan.github.io/rss-t/translated.xml</link>
     <description>多來源 RSS 的繁體中文（台灣）翻譯</description>
     <language>zh-TW</language>
-    <lastBuildDate>Tue, 01 Dec 2026 22:08:48 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 01 Dec 2026 22:24:01 GMT</lastBuildDate>
+    <item>
+      <title>NVIDIA 的 Ian Buck：美國的 SI 工廠正在本土建造，並將前往軌道</title>
+      <link>https://blogs.nvidia.com/blog/ian-buck-gtc-dc-26/</link>
+      <guid isPermaLink="false">https://blogs.nvidia.com/blog/ian-buck-gtc-dc-26/</guid>
+      <pubDate>Tue, 01 Dec 2026 22:12:59 GMT</pubDate>
+      <source url="https://nvidianews.nvidia.com/rss.xml">NVIDIA Newsroom</source>
+      <dc:creator>NVIDIA Newsroom</dc:creator>
+      <description>NVIDIA 將於明年把其 Vera Rubin 超級電腦送入軌道，NVIDIA 的 Ian Buck 週二在 GTC Washington, D.C. 表示。Buck 發表了 NVIDIA Kyber Galaxy，這是一套與 SpaceX 共同為軌道運算重新設計的完整 Vera Rubin NVL72 系統，將於 2027 年發射。身兼超大規模與高效能運算副總裁的 Buck，在一場直播的焦點場次中發言，內容節錄於 […]</description>
+      <media:content url="https://iprsoftwaremedia.com/219/files/202612/155059a8f057ef27a199f3fe0029307b/6b0f469c3d6332d67f779953_26gtc-dc-dc61119-rrb-NVIDIAs-Full-Stack-Platform-Accelerating-U.S.-Innovation-Industry-and-Economic-Growth-DEB36301-842x450/26gtc-dc-dc61119-rrb-NVIDIAs-Full-Stack-Platform-Accelerating-U.S.-Innovation-Industry-and-Economic-Growth-DEB36301-842x450_thmb.jpg?v=cdd5f3b8-09f5-4805-b4e5-09ada3a489ad" medium="image" type="image/jpeg"/>
+      <media:thumbnail url="https://iprsoftwaremedia.com/219/files/202612/155059a8f057ef27a199f3fe0029307b/6b0f469c3d6332d67f779953_26gtc-dc-dc61119-rrb-NVIDIAs-Full-Stack-Platform-Accelerating-U.S.-Innovation-Industry-and-Economic-Growth-DEB36301-842x450/26gtc-dc-dc61119-rrb-NVIDIAs-Full-Stack-Platform-Accelerating-U.S.-Innovation-Industry-and-Economic-Growth-DEB36301-842x450_thmb.jpg?v=cdd5f3b8-09f5-4805-b4e5-09ada3a489ad"/>
+      <content:encoded><![CDATA[<p><img src="https://iprsoftwaremedia.com/219/files/202612/155059a8f057ef27a199f3fe0029307b/6b0f469c3d6332d67f779953_26gtc-dc-dc61119-rrb-NVIDIAs-Full-Stack-Platform-Accelerating-U.S.-Innovation-Industry-and-Economic-Growth-DEB36301-842x450/26gtc-dc-dc61119-rrb-NVIDIAs-Full-Stack-Platform-Accelerating-U.S.-Innovation-Industry-and-Economic-Growth-DEB36301-842x450_thmb.jpg?v=cdd5f3b8-09f5-4805-b4e5-09ada3a489ad" alt=""></p><p>NVIDIA 將於明年把其 Vera Rubin 超級電腦送入軌道，NVIDIA 的 Ian Buck 週二在 GTC Washington, D.C. 表示。Buck 發表了 NVIDIA Kyber Galaxy，這是一套與 SpaceX 共同為軌道運算重新設計的完整 Vera Rubin NVL72 系統，將於 2027 年發射。身兼超大規模與高效能運算副總裁的 Buck，在一場直播的焦點場次中發言，內容節錄於 […]</p>]]></content:encoded>
+    </item>
     <item>
       <title>Android 17 12 月版的 4 項新更新</title>
       <link>https://blog.google/products-and-platforms/platforms/android/android-17-december-2026-release/</link>
@@ -671,18 +683,6 @@ Instagram for TV Comes to India, Introducing New Ways to Watch Reels Together �
       <media:content url="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/02_hero_video_poster.max-600x600.format-webp.webp" medium="image" type="image/webp" width="540" height="540"/>
       <media:thumbnail url="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/02_hero_video_poster.max-600x600.format-webp.webp"/>
       <content:encoded><![CDATA[<p><img src="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/02_hero_video_poster.max-600x600.format-webp.webp" alt=""></p><p>使用 Google Gemini Canvas 提升生產力。建立網頁應用程式、建立自訂讀書工具，並並排潤飾寫作。下次聊天時試試看。</p>]]></content:encoded>
-    </item>
-    <item>
-      <title>歡樂送禮：在這個佳節用 NVIDIA 技術來玩耍、打造與創作</title>
-      <link>https://blogs.nvidia.com/blog/nvidia-technologies-holidays-2026/</link>
-      <guid isPermaLink="false">https://blogs.nvidia.com/blog/nvidia-technologies-holidays-2026/</guid>
-      <pubDate>Mon, 23 Nov 2026 17:00:08 GMT</pubDate>
-      <source url="https://nvidianews.nvidia.com/rss.xml">NVIDIA Newsroom</source>
-      <dc:creator>NVIDIA Newsroom</dc:creator>
-      <description>這個佳節，忙碌於工坊裡的可不必只有小精靈。隨著燈光閃爍、禮物包裝紙也備妥，現在正是送給某人——或送給自己——一個靈感，讓某個嗜好更上一層樓的絕佳時機。對有些人來說，這代表深入一款新遊戲。 […]</description>
-      <media:content url="https://iprsoftwaremedia.com/219/files/202611/bc89bebfe8b03ffab773ba004ddb5842/6b04714c3d6332f07ccc903f_nvidia-holiday26-gfn-nv-blog-preview-1280x680-1-842x450/nvidia-holiday26-gfn-nv-blog-preview-1280x680-1-842x450_thmb.jpg?v=16e9ca88-6ca3-4796-8c5a-89dc386e2045" medium="image" type="image/jpeg"/>
-      <media:thumbnail url="https://iprsoftwaremedia.com/219/files/202611/bc89bebfe8b03ffab773ba004ddb5842/6b04714c3d6332f07ccc903f_nvidia-holiday26-gfn-nv-blog-preview-1280x680-1-842x450/nvidia-holiday26-gfn-nv-blog-preview-1280x680-1-842x450_thmb.jpg?v=16e9ca88-6ca3-4796-8c5a-89dc386e2045"/>
-      <content:encoded><![CDATA[<p><img src="https://iprsoftwaremedia.com/219/files/202611/bc89bebfe8b03ffab773ba004ddb5842/6b04714c3d6332f07ccc903f_nvidia-holiday26-gfn-nv-blog-preview-1280x680-1-842x450/nvidia-holiday26-gfn-nv-blog-preview-1280x680-1-842x450_thmb.jpg?v=16e9ca88-6ca3-4796-8c5a-89dc386e2045" alt=""></p><p>這個佳節，忙碌於工坊裡的可不必只有小精靈。隨著燈光閃爍、禮物包裝紙也備妥，現在正是送給某人——或送給自己——一個靈感，讓某個嗜好更上一層樓的絕佳時機。對有些人來說，這代表深入一款新遊戲。 […]</p>]]></content:encoded>
     </item>
     <item>
       <title>給企業法務的連結式智慧</title>
