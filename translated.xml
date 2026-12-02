@@ -5,7 +5,7 @@
     <link>https://zhis-dylan.github.io/rss-t/translated.xml</link>
     <description>多來源 RSS 的繁體中文（台灣）翻譯</description>
     <language>zh-TW</language>
-    <lastBuildDate>Wed, 02 Dec 2026 16:16:50 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 02 Dec 2026 16:31:58 GMT</lastBuildDate>
     <item>
       <title>我們宣布在喬治亞州哥倫比亞郡新增能源、基礎設施與社區投資。</title>
       <link>https://blog.google/innovation-and-ai/infrastructure-and-cloud/global-network/columbia-county-georgia/</link>
@@ -188,6 +188,18 @@
       <source url="https://openai.com/news/rss.xml">OpenAI News</source>
       <dc:creator>OpenAI News</dc:creator>
       <description>OpenAI 與 AWS 正在擴大雙方合作，以協助企業強化資安防禦，並將 AI 導入正式環境。</description>
+    </item>
+    <item>
+      <title>6 個保持網路安全並辨識現代廣告詐騙的技巧</title>
+      <link>https://blog.google/products/ads-commerce/how-to-spot-scam-ads/</link>
+      <guid isPermaLink="false">https://blog.google/products/ads-commerce/how-to-spot-scam-ads/</guid>
+      <pubDate>Tue, 01 Dec 2026 16:00:00 GMT</pubDate>
+      <source url="https://blog.google/rss/">The Keyword</source>
+      <dc:creator>The Keyword</dc:creator>
+      <description>了解如何辨識詐騙廣告、驗證廣告主身分，並透過這些來自 Google 的網路安全技巧智取不良行為者。</description>
+      <media:content url="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/thumbnail_copy.max-600x600.format-webp.webp" medium="image" type="image/webp" width="540" height="540"/>
+      <media:thumbnail url="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/thumbnail_copy.max-600x600.format-webp.webp"/>
+      <content:encoded><![CDATA[<p><img src="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/thumbnail_copy.max-600x600.format-webp.webp" alt=""></p><p>了解如何辨識詐騙廣告、驗證廣告主身分，並透過這些來自 Google 的網路安全技巧智取不良行為者。</p>]]></content:encoded>
     </item>
     <item>
       <title>在 Threads 上尋找、建立與加入社群的新方式</title>
@@ -677,18 +689,6 @@ Instagram for TV Comes to India, Introducing New Ways to Watch Reels Together �
       <media:content url="https://about.fb.com/wp-content/uploads/2027/11/Researchers-Are-Using-Metas-Open-Weight-AI-Models-to-Transform-Medicine_Header-1.jpg?fit=3840%2C2160" medium="image" type="image/jpeg"/>
       <media:thumbnail url="https://about.fb.com/wp-content/uploads/2027/11/Researchers-Are-Using-Metas-Open-Weight-AI-Models-to-Transform-Medicine_Header-1.jpg?fit=3840%2C2160"/>
       <content:encoded><![CDATA[<p><img src="https://about.fb.com/wp-content/uploads/2027/11/Researchers-Are-Using-Metas-Open-Weight-AI-Models-to-Transform-Medicine_Header-1.jpg?fit=3840%2C2160" alt=""></p><p>我們邀集研究人員參加 Open Source AI For Science Summit，他們分享了如何運用 AI 加速科學發現。<br>這篇〈Researchers Are Using Meta’s Open-Weight AI Models to Transform Medicine〉最早出現在 Meta Newsroom。</p>]]></content:encoded>
-    </item>
-    <item>
-      <title>看看 6 位創作者用 Gemini 4 Hydrogen 做了什麼</title>
-      <link>https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-hydrogen-builders/</link>
-      <guid isPermaLink="false">https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-hydrogen-builders/</guid>
-      <pubDate>Mon, 23 Nov 2026 18:00:00 GMT</pubDate>
-      <source url="https://blog.google/rss/">The Keyword</source>
-      <dc:creator>The Keyword</dc:creator>
-      <description>看看六個創作者用 Gemini 4 Hydrogen 做出的專案，從雨中的科幻天空和像素風錦鯉池，到一隻可互動的飛蛾。</description>
-      <media:content url="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/6_Builders_Hydrogen_herosocial_.max-600x600.format-webp.webp" medium="image" type="image/webp" width="540" height="540"/>
-      <media:thumbnail url="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/6_Builders_Hydrogen_herosocial_.max-600x600.format-webp.webp"/>
-      <content:encoded><![CDATA[<p><img src="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/6_Builders_Hydrogen_herosocial_.max-600x600.format-webp.webp" alt=""></p><p>看看六個創作者用 Gemini 4 Hydrogen 做出的專案，從雨中的科幻天空和像素風錦鯉池，到一隻可互動的飛蛾。</p>]]></content:encoded>
     </item>
     <item>
       <title>給企業法務的連結式智慧</title>
