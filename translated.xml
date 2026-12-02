@@ -5,7 +5,16 @@
     <link>https://zhis-dylan.github.io/rss-t/translated.xml</link>
     <description>多來源 RSS 的繁體中文（台灣）翻譯</description>
     <language>zh-TW</language>
-    <lastBuildDate>Wed, 02 Dec 2026 15:46:33 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 02 Dec 2026 16:01:43 GMT</lastBuildDate>
+    <item>
+      <title>我們宣布在喬治亞州哥倫比亞郡新增能源、基礎設施與社區投資。</title>
+      <link>https://blog.google/innovation-and-ai/infrastructure-and-cloud/global-network/columbia-county-georgia/</link>
+      <guid isPermaLink="false">https://blog.google/innovation-and-ai/infrastructure-and-cloud/global-network/columbia-county-georgia/</guid>
+      <pubDate>Wed, 02 Dec 2026 16:00:00 GMT</pubDate>
+      <source url="https://blog.google/rss/">The Keyword</source>
+      <dc:creator>The Keyword</dc:creator>
+      <description>Google 正在投資 170 億美元，在喬治亞州打造一座新的資料中心園區。了解這個專案如何創造數千個工作機會，並資助當地能源計畫。</description>
+    </item>
     <item>
       <title>NVIDIA 的 Rev Lebaredian：美國工廠回歸，讓人類與機器並肩協作</title>
       <link>https://blogs.nvidia.com/blog/gtc-washington-dc-rev-lebaredian/</link>
@@ -680,18 +689,6 @@ Instagram for TV Comes to India, Introducing New Ways to Watch Reels Together �
       <media:content url="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/6_Builders_Hydrogen_herosocial_.max-600x600.format-webp.webp" medium="image" type="image/webp" width="540" height="540"/>
       <media:thumbnail url="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/6_Builders_Hydrogen_herosocial_.max-600x600.format-webp.webp"/>
       <content:encoded><![CDATA[<p><img src="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/6_Builders_Hydrogen_herosocial_.max-600x600.format-webp.webp" alt=""></p><p>看看六個創作者用 Gemini 4 Hydrogen 做出的專案，從雨中的科幻天空和像素風錦鯉池，到一隻可互動的飛蛾。</p>]]></content:encoded>
-    </item>
-    <item>
-      <title>以下是你可能不知道可以用 Gemini Canvas 做的 4 件事。</title>
-      <link>https://blog.google/innovation-and-ai/products/gemini-app/gemini-canvas-tasks/</link>
-      <guid isPermaLink="false">https://blog.google/innovation-and-ai/products/gemini-app/gemini-canvas-tasks/</guid>
-      <pubDate>Mon, 23 Nov 2026 18:00:00 GMT</pubDate>
-      <source url="https://blog.google/rss/">The Keyword</source>
-      <dc:creator>The Keyword</dc:creator>
-      <description>使用 Google Gemini Canvas 提升生產力。建立網頁應用程式、建立自訂讀書工具，並並排潤飾寫作。下次聊天時試試看。</description>
-      <media:content url="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/02_hero_video_poster.max-600x600.format-webp.webp" medium="image" type="image/webp" width="540" height="540"/>
-      <media:thumbnail url="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/02_hero_video_poster.max-600x600.format-webp.webp"/>
-      <content:encoded><![CDATA[<p><img src="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/02_hero_video_poster.max-600x600.format-webp.webp" alt=""></p><p>使用 Google Gemini Canvas 提升生產力。建立網頁應用程式、建立自訂讀書工具，並並排潤飾寫作。下次聊天時試試看。</p>]]></content:encoded>
     </item>
     <item>
       <title>給企業法務的連結式智慧</title>
