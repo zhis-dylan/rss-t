@@ -5,7 +5,19 @@
     <link>https://zhis-dylan.github.io/rss-t/translated.xml</link>
     <description>多來源 RSS 的繁體中文（台灣）翻譯</description>
     <language>zh-TW</language>
-    <lastBuildDate>Wed, 02 Dec 2026 21:49:30 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 02 Dec 2026 22:04:40 GMT</lastBuildDate>
+    <item>
+      <title>「重點是把它做出來」：美國能源部的 Darío Gil 與 NVIDIA 的 Ian Buck 談 Genesis Mission 的第一年</title>
+      <link>https://blogs.nvidia.com/blog/doe-genesis-mission-gtc-dc-26/</link>
+      <guid isPermaLink="false">https://blogs.nvidia.com/blog/doe-genesis-mission-gtc-dc-26/</guid>
+      <pubDate>Wed, 02 Dec 2026 21:58:18 GMT</pubDate>
+      <source url="https://nvidianews.nvidia.com/rss.xml">NVIDIA Newsroom</source>
+      <dc:creator>NVIDIA Newsroom</dc:creator>
+      <description>短短一年內，美國能源部（DOE）的 Genesis Mission 已從行政命令發展成涵蓋核融合能源到關鍵礦物等數百個計畫。美國 DOE 科學次長 Darío Gil 與 NVIDIA 超大規模與高效能運算副總裁 Ian Buck，一同回顧了 Genesis […]</description>
+      <media:content url="https://iprsoftwaremedia.com/219/files/202612/953649655639f280fd2daa7abfeb10d6/6b10949d3d6332444187f903_GilBuck_featured_16x9_wide.jpg-842x450/GilBuck_featured_16x9_wide.jpg-842x450_thmb.jpg?v=a02187bd-30f7-4ebc-bed3-92aa6d4c704b" medium="image" type="image/jpeg"/>
+      <media:thumbnail url="https://iprsoftwaremedia.com/219/files/202612/953649655639f280fd2daa7abfeb10d6/6b10949d3d6332444187f903_GilBuck_featured_16x9_wide.jpg-842x450/GilBuck_featured_16x9_wide.jpg-842x450_thmb.jpg?v=a02187bd-30f7-4ebc-bed3-92aa6d4c704b"/>
+      <content:encoded><![CDATA[<p><img src="https://iprsoftwaremedia.com/219/files/202612/953649655639f280fd2daa7abfeb10d6/6b10949d3d6332444187f903_GilBuck_featured_16x9_wide.jpg-842x450/GilBuck_featured_16x9_wide.jpg-842x450_thmb.jpg?v=a02187bd-30f7-4ebc-bed3-92aa6d4c704b" alt=""></p><p>短短一年內，美國能源部（DOE）的 Genesis Mission 已從行政命令發展成涵蓋核融合能源到關鍵礦物等數百個計畫。美國 DOE 科學次長 Darío Gil 與 NVIDIA 超大規模與高效能運算副總裁 Ian Buck，一同回顧了 Genesis […]</p>]]></content:encoded>
+    </item>
     <item>
       <title>前沿智能的需求</title>
       <link>https://openai.com/index/the-demand-for-frontier-intelligence</link>
@@ -448,18 +460,6 @@
       <media:content url="https://iprsoftwaremedia.com/219/files/202612/bd05cc4e817ccfe056c19e5fff2b369d/6b0e5be53d6332aeb6d60bf9_nvidia-space-computing-1600x900/nvidia-space-computing-1600x900_thmb.jpg?v=f38c28f4-b922-4adf-b4e0-832b17c2ffcf" medium="image" type="image/jpeg"/>
       <media:thumbnail url="https://iprsoftwaremedia.com/219/files/202612/bd05cc4e817ccfe056c19e5fff2b369d/6b0e5be53d6332aeb6d60bf9_nvidia-space-computing-1600x900/nvidia-space-computing-1600x900_thmb.jpg?v=f38c28f4-b922-4adf-b4e0-832b17c2ffcf"/>
       <content:encoded><![CDATA[<p><img src="https://iprsoftwaremedia.com/219/files/202612/bd05cc4e817ccfe056c19e5fff2b369d/6b0e5be53d6332aeb6d60bf9_nvidia-space-computing-1600x900/nvidia-space-computing-1600x900_thmb.jpg?v=f38c28f4-b922-4adf-b4e0-832b17c2ffcf" alt=""></p><p>NVIDIA 今日宣布 NVIDIA Space Computing，這是一個全堆疊加速運算平台，搭載 NVIDIA Kyber Galaxy AI 基礎設施，用於軌道資料中心。</p>]]></content:encoded>
-    </item>
-    <item>
-      <title>NVIDIA 與合作夥伴擴大美國製造，創造就業並投資美國勞工</title>
-      <link>https://nvidianews.nvidia.com/news/nvidia-and-partners-expand-us-manufacturing-create-jobs-and-invest-in-american-workers</link>
-      <guid isPermaLink="false">https://nvidianews.nvidia.com/news/nvidia-and-partners-expand-us-manufacturing-create-jobs-and-invest-in-american-workers</guid>
-      <pubDate>Tue, 01 Dec 2026 10:00:00 GMT</pubDate>
-      <source url="https://nvidianews.nvidia.com/rss.xml">NVIDIA Newsroom</source>
-      <dc:creator>NVIDIA Newsroom</dc:creator>
-      <description>NVIDIA 今日宣布，將與供應鏈合作夥伴合作擴大美國的運算系統與元件生產，創造新的製造業工作機會。</description>
-      <media:content url="https://iprsoftwaremedia.com/219/files/202612/2a3a80df249f9f1aa8f42b91a0242330/6b0e4ae13d6332c51dd60b9b_gtc-dc-us-manufacturing-jobs/gtc-dc-us-manufacturing-jobs_thmb.jpg?v=75723614-4a51-448e-8da1-607a24af5c65" medium="image" type="image/jpeg"/>
-      <media:thumbnail url="https://iprsoftwaremedia.com/219/files/202612/2a3a80df249f9f1aa8f42b91a0242330/6b0e4ae13d6332c51dd60b9b_gtc-dc-us-manufacturing-jobs/gtc-dc-us-manufacturing-jobs_thmb.jpg?v=75723614-4a51-448e-8da1-607a24af5c65"/>
-      <content:encoded><![CDATA[<p><img src="https://iprsoftwaremedia.com/219/files/202612/2a3a80df249f9f1aa8f42b91a0242330/6b0e4ae13d6332c51dd60b9b_gtc-dc-us-manufacturing-jobs/gtc-dc-us-manufacturing-jobs_thmb.jpg?v=75723614-4a51-448e-8da1-607a24af5c65" alt=""></p><p>NVIDIA 今日宣布，將與供應鏈合作夥伴合作擴大美國的運算系統與元件生產，創造新的製造業工作機會。</p>]]></content:encoded>
     </item>
     <item>
       <title>今年的 Black Friday 趨勢顯示人們如何購物</title>
