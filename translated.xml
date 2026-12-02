@@ -5,7 +5,7 @@
     <link>https://zhis-dylan.github.io/rss-t/translated.xml</link>
     <description>多來源 RSS 的繁體中文（台灣）翻譯</description>
     <language>zh-TW</language>
-    <lastBuildDate>Wed, 02 Dec 2026 21:34:21 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 02 Dec 2026 21:49:30 GMT</lastBuildDate>
     <item>
       <title>前沿智能的需求</title>
       <link>https://openai.com/index/the-demand-for-frontier-intelligence</link>
@@ -87,6 +87,15 @@
       <media:content url="https://iprsoftwaremedia.com/219/files/202612/fc66c39c632a9bfaef79f2fe997210db/6b0f72273d6332aa62b871a6_GTC-DC-Lebaredian-1-1-842x450/GTC-DC-Lebaredian-1-1-842x450_thmb.jpg?v=b96da8e4-e622-4eff-8021-3d545afc050a" medium="image" type="image/jpeg"/>
       <media:thumbnail url="https://iprsoftwaremedia.com/219/files/202612/fc66c39c632a9bfaef79f2fe997210db/6b0f72273d6332aa62b871a6_GTC-DC-Lebaredian-1-1-842x450/GTC-DC-Lebaredian-1-1-842x450_thmb.jpg?v=b96da8e4-e622-4eff-8021-3d545afc050a"/>
       <content:encoded><![CDATA[<p><img src="https://iprsoftwaremedia.com/219/files/202612/fc66c39c632a9bfaef79f2fe997210db/6b0f72273d6332aa62b871a6_GTC-DC-Lebaredian-1-1-842x450/GTC-DC-Lebaredian-1-1-842x450_thmb.jpg?v=b96da8e4-e622-4eff-8021-3d545afc050a" alt=""></p><p>前幾波科技浪潮都是數位化的。NVIDIA 實體 AI 模擬副總裁 Rev Lebaredian 週二在 GTC Washington, D.C. 表示，下一波將是實體化，他並在會上宣布了人形機器人與導航的新開放模型、一款通過安全認證的機器人晶片，以及一個與 Agile Robots 合作打造的研究用人形機器人。「我們必須真的 […]</p>]]></content:encoded>
+    </item>
+    <item>
+      <title>OpenAI 與 Salesforce 擴大合作，將 Salesforce 工作流程帶到 ChatGPT 和 dots</title>
+      <link>https://openai.com/index/expanding-our-salesforce-partnership</link>
+      <guid isPermaLink="false">https://openai.com/index/expanding-our-salesforce-partnership</guid>
+      <pubDate>Wed, 02 Dec 2026 01:05:00 GMT</pubDate>
+      <source url="https://openai.com/news/rss.xml">OpenAI News</source>
+      <dc:creator>OpenAI News</dc:creator>
+      <description>OpenAI 與 Salesforce 擴大合作，透過更新後的外掛，將銷售、行銷與營收營運工作流程帶到 ChatGPT 和 dots。</description>
     </item>
     <item>
       <title>讓更多人在 ChatGPT 中使用 Dots</title>
@@ -676,15 +685,6 @@ Instagram for TV Comes to India, Introducing New Ways to Watch Reels Together �
       <description>Marina Petrova 的 dot Aria 幫忙研究網站並撰寫提案，同時主動標記訊息並解決問題。</description>
     </item>
     <item>
-      <title>iFood 如何在 15,000 個儲存庫中擴展程式碼代理</title>
-      <link>https://openai.com/business/customer-stories/ifood</link>
-      <guid isPermaLink="false">https://openai.com/business/customer-stories/ifood</guid>
-      <pubDate>Tue, 24 Nov 2026 00:00:00 GMT</pubDate>
-      <source url="https://openai.com/news/rss.xml">OpenAI News</source>
-      <dc:creator>OpenAI News</dc:creator>
-      <description/>
-    </item>
-    <item>
       <title>Clay 幫助銷售團隊運用 Codex 和 ChatGPT 拿下訂單</title>
       <link>https://openai.com/business/customer-stories/clay-plugins-openai</link>
       <guid isPermaLink="false">https://openai.com/business/customer-stories/clay-plugins-openai</guid>
@@ -692,6 +692,15 @@ Instagram for TV Comes to India, Introducing New Ways to Watch Reels Together �
       <source url="https://openai.com/news/rss.xml">OpenAI News</source>
       <dc:creator>OpenAI News</dc:creator>
       <description>ChatGPT 和 Codex 整合協助 Clay 的使用者研究交易，並將資料轉化為 go-to-market 策略，由 GPT-6 模型負責推理。</description>
+    </item>
+    <item>
+      <title>iFood 如何在 15,000 個儲存庫中擴展程式碼代理</title>
+      <link>https://openai.com/business/customer-stories/ifood</link>
+      <guid isPermaLink="false">https://openai.com/business/customer-stories/ifood</guid>
+      <pubDate>Tue, 24 Nov 2026 00:00:00 GMT</pubDate>
+      <source url="https://openai.com/news/rss.xml">OpenAI News</source>
+      <dc:creator>OpenAI News</dc:creator>
+      <description/>
     </item>
     <item>
       <title>OpenAI 與 Cisco 介紹 Shirudo</title>
@@ -827,13 +836,13 @@ Instagram for TV Comes to India, Introducing New Ways to Watch Reels Together �
       <content:encoded><![CDATA[<p><img src="https://about.fb.com/wp-content/uploads/2026/11/Forum-ID-holding-image.png?fit=2048%2C1152" alt=""></p><p>Forum 現已在印尼上線，將 Facebook Groups 整合到一款專屬 App 中，讓加入對話、尋找解答和探索興趣更容易。<br>這篇〈Forum，一款專為 Facebook Groups 設計的 App，現已在印尼推出〉最早出現在 Meta Newsroom。</p>]]></content:encoded>
     </item>
     <item>
-      <title>探索 Codex 安全外掛</title>
-      <link>https://openai.com/business/learn/codex-security-plugin-demo</link>
-      <guid isPermaLink="false">https://openai.com/business/learn/codex-security-plugin-demo</guid>
+      <title>部署 Daybreak Red</title>
+      <link>https://openai.com/business/learn/deploying-daybreak-red</link>
+      <guid isPermaLink="false">https://openai.com/business/learn/deploying-daybreak-red</guid>
       <pubDate>Thu, 19 Nov 2026 00:00:00 GMT</pubDate>
       <source url="https://openai.com/news/rss.xml">OpenAI News</source>
       <dc:creator>OpenAI News</dc:creator>
-      <description>觀看 Codex 安全外掛的示範，看看實際工作流程，從開始使用到檢視錄影中顯示的結果。</description>
+      <description>探索 Daybreak Red 的監督式安全調查參考架構，包括安全控制、設定和監控。</description>
     </item>
     <item>
       <title>實際查看 PR 掃描</title>
@@ -845,15 +854,6 @@ Instagram for TV Comes to India, Introducing New Ways to Watch Reels Together �
       <description>觀看 PR 掃描的導覽，看看簡報者如何在 pull request 工作流程中檢視掃描結果。</description>
     </item>
     <item>
-      <title>部署 Daybreak Red</title>
-      <link>https://openai.com/business/learn/deploying-daybreak-red</link>
-      <guid isPermaLink="false">https://openai.com/business/learn/deploying-daybreak-red</guid>
-      <pubDate>Thu, 19 Nov 2026 00:00:00 GMT</pubDate>
-      <source url="https://openai.com/news/rss.xml">OpenAI News</source>
-      <dc:creator>OpenAI News</dc:creator>
-      <description>探索 Daybreak Red 的監督式安全調查參考架構，包括安全控制、設定和監控。</description>
-    </item>
-    <item>
       <title>開始使用 Daybreak Blue</title>
       <link>https://openai.com/business/learn/daybreak-blue-onboarding-demo</link>
       <guid isPermaLink="false">https://openai.com/business/learn/daybreak-blue-onboarding-demo</guid>
@@ -861,6 +861,15 @@ Instagram for TV Comes to India, Introducing New Ways to Watch Reels Together �
       <source url="https://openai.com/news/rss.xml">OpenAI News</source>
       <dc:creator>OpenAI News</dc:creator>
       <description>觀看 Daybreak Blue 的入門導覽，深入了解設定體驗以及如何開始使用。</description>
+    </item>
+    <item>
+      <title>探索 Codex 安全外掛</title>
+      <link>https://openai.com/business/learn/codex-security-plugin-demo</link>
+      <guid isPermaLink="false">https://openai.com/business/learn/codex-security-plugin-demo</guid>
+      <pubDate>Thu, 19 Nov 2026 00:00:00 GMT</pubDate>
+      <source url="https://openai.com/news/rss.xml">OpenAI News</source>
+      <dc:creator>OpenAI News</dc:creator>
+      <description>觀看 Codex 安全外掛的示範，看看實際工作流程，從開始使用到檢視錄影中顯示的結果。</description>
     </item>
     <item>
       <title>認識 2026 App Store Awards 入圍名單</title>
@@ -1110,15 +1119,6 @@ Instagram for TV Comes to India, Introducing New Ways to Watch Reels Together �
       <description>OpenAI 如何與北約及盟國的網路安全機構合作，協助受信任的防禦方找出漏洞、測試修補並保護關鍵系統。</description>
     </item>
     <item>
-      <title>Astra for Law 在法律智能方面領先</title>
-      <link>https://openai.com/index/astra-law-6-2</link>
-      <guid isPermaLink="false">https://openai.com/index/astra-law-6-2</guid>
-      <pubDate>Tue, 17 Nov 2026 00:00:00 GMT</pubDate>
-      <source url="https://openai.com/news/rss.xml">OpenAI News</source>
-      <dc:creator>OpenAI News</dc:creator>
-      <description>Astra for Law 在涵蓋 24 個法律領域的發佈評測中排名第一。每位 ChatGPT Enterprise 客戶現在都可以申請存取。</description>
-    </item>
-    <item>
       <title>為智利推出 OpenAI</title>
       <link>https://openai.com/index/introducing-openai-for-chile</link>
       <guid isPermaLink="false">https://openai.com/index/introducing-openai-for-chile</guid>
@@ -1126,6 +1126,15 @@ Instagram for TV Comes to India, Introducing New Ways to Watch Reels Together �
       <source url="https://openai.com/news/rss.xml">OpenAI News</source>
       <dc:creator>OpenAI News</dc:creator>
       <description>OpenAI 與智利政府正合作，以支持負責任的 AI 採用、培養公部門技能，並協助當地新創公司開發 AI 應用程式。</description>
+    </item>
+    <item>
+      <title>Astra for Law 在法律智能方面領先</title>
+      <link>https://openai.com/index/astra-law-6-2</link>
+      <guid isPermaLink="false">https://openai.com/index/astra-law-6-2</guid>
+      <pubDate>Tue, 17 Nov 2026 00:00:00 GMT</pubDate>
+      <source url="https://openai.com/news/rss.xml">OpenAI News</source>
+      <dc:creator>OpenAI News</dc:creator>
+      <description>Astra for Law 在涵蓋 24 個法律領域的發佈評測中排名第一。每位 ChatGPT Enterprise 客戶現在都可以申請存取。</description>
     </item>
     <item>
       <title>資安 AI 新創 Corma 在約 3 個月內達到 10 億美元估值</title>
@@ -1848,15 +1857,6 @@ Instagram for TV Comes to India, Introducing New Ways to Watch Reels Together �
       <source url="https://openai.com/news/rss.xml">OpenAI News</source>
       <dc:creator>OpenAI News</dc:creator>
       <description>Ropes &amp; Gray 正與 OpenAI 合作，開發用於交易盡職調查的 AI。律師會先審閱分組文件、摘要和報告，再向客戶提供建議。</description>
-    </item>
-    <item>
-      <title>Credit Saison 在 ChatGPT Enterprise 試點中實現 954% 投資報酬率</title>
-      <link>https://openai.com/index/credit-saison</link>
-      <guid isPermaLink="false">https://openai.com/index/credit-saison</guid>
-      <pubDate>Thu, 29 Oct 2026 00:00:00 GMT</pubDate>
-      <source url="https://openai.com/news/rss.xml">OpenAI News</source>
-      <dc:creator>OpenAI News</dc:creator>
-      <description>Credit Saison 的 ChatGPT Enterprise 試點帶來了 954% 的投資報酬率。了解主管和員工如何幫助將成果推動為全公司採用。</description>
     </item>
     <item>
       <title>Apple 發表搭載 PROLED XDR 顯示器的突破性 MacBook Pro</title>
