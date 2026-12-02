@@ -5,7 +5,19 @@
     <link>https://zhis-dylan.github.io/rss-t/translated.xml</link>
     <description>多來源 RSS 的繁體中文（台灣）翻譯</description>
     <language>zh-TW</language>
-    <lastBuildDate>Wed, 02 Dec 2026 19:48:28 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 02 Dec 2026 20:03:38 GMT</lastBuildDate>
+    <item>
+      <title>黃仁勳在 GTC 華盛頓特區參與代理人安全座談</title>
+      <link>https://blogs.nvidia.com/blog/jensen-huang-agent-safety-panel-gtc-dc/</link>
+      <guid isPermaLink="false">https://blogs.nvidia.com/blog/jensen-huang-agent-safety-panel-gtc-dc/</guid>
+      <pubDate>Wed, 02 Dec 2026 19:50:45 GMT</pubDate>
+      <source url="https://nvidianews.nvidia.com/rss.xml">NVIDIA Newsroom</source>
+      <dc:creator>NVIDIA Newsroom</dc:creator>
+      <description>安全性和能力並不是取捨。NVIDIA 創辦人暨執行長黃仁勳週三在 GTC 華盛頓特區現場說明了這一點，並參與了「在代理人時代推進安全與防護」座談，與來自 NVIDIA、Hugging Face、CrowdStrike、Palantir 以及美國戰爭部的領袖一同討論。黃仁勳在掌聲中登台。「這真是太好了 […]</description>
+      <media:content url="https://iprsoftwaremedia.com/219/files/202612/3bbf4ab47ec749ff5a24ede22dc85c2f/6b10769a3d6332b22af64548_DAN16090-842x450/DAN16090-842x450_thmb.jpg?v=2e69fc26-b6fa-4f91-bba0-08b3b878be3a" medium="image" type="image/jpeg"/>
+      <media:thumbnail url="https://iprsoftwaremedia.com/219/files/202612/3bbf4ab47ec749ff5a24ede22dc85c2f/6b10769a3d6332b22af64548_DAN16090-842x450/DAN16090-842x450_thmb.jpg?v=2e69fc26-b6fa-4f91-bba0-08b3b878be3a"/>
+      <content:encoded><![CDATA[<p><img src="https://iprsoftwaremedia.com/219/files/202612/3bbf4ab47ec749ff5a24ede22dc85c2f/6b10769a3d6332b22af64548_DAN16090-842x450/DAN16090-842x450_thmb.jpg?v=2e69fc26-b6fa-4f91-bba0-08b3b878be3a" alt=""></p><p>安全性和能力並不是取捨。NVIDIA 創辦人暨執行長黃仁勳週三在 GTC 華盛頓特區現場說明了這一點，並參與了「在代理人時代推進安全與防護」座談，與來自 NVIDIA、Hugging Face、CrowdStrike、Palantir 以及美國戰爭部的領袖一同討論。黃仁勳在掌聲中登台。「這真是太好了 […]</p>]]></content:encoded>
+    </item>
     <item>
       <title>用 Instagram 建立你的 Facebook Dating 個人檔案</title>
       <link>https://about.fb.com/news/2026/12/build-your-facebook-dating-profile-with-instagram/</link>
@@ -430,18 +442,6 @@
       <media:content url="https://iprsoftwaremedia.com/219/files/202612/2a3a80df249f9f1aa8f42b91a0242330/6b0e4ae13d6332c51dd60b9b_gtc-dc-us-manufacturing-jobs/gtc-dc-us-manufacturing-jobs_thmb.jpg?v=75723614-4a51-448e-8da1-607a24af5c65" medium="image" type="image/jpeg"/>
       <media:thumbnail url="https://iprsoftwaremedia.com/219/files/202612/2a3a80df249f9f1aa8f42b91a0242330/6b0e4ae13d6332c51dd60b9b_gtc-dc-us-manufacturing-jobs/gtc-dc-us-manufacturing-jobs_thmb.jpg?v=75723614-4a51-448e-8da1-607a24af5c65"/>
       <content:encoded><![CDATA[<p><img src="https://iprsoftwaremedia.com/219/files/202612/2a3a80df249f9f1aa8f42b91a0242330/6b0e4ae13d6332c51dd60b9b_gtc-dc-us-manufacturing-jobs/gtc-dc-us-manufacturing-jobs_thmb.jpg?v=75723614-4a51-448e-8da1-607a24af5c65" alt=""></p><p>NVIDIA 今日宣布，將與供應鏈合作夥伴合作擴大美國的運算系統與元件生產，創造新的製造業工作機會。</p>]]></content:encoded>
-    </item>
-    <item>
-      <title>NVIDIA 與美國科技領袖讓代理更快也更安全</title>
-      <link>https://nvidianews.nvidia.com/news/nvidia-and-us-technology-leaders-make-agents-faster-and-safer</link>
-      <guid isPermaLink="false">https://nvidianews.nvidia.com/news/nvidia-and-us-technology-leaders-make-agents-faster-and-safer</guid>
-      <pubDate>Tue, 01 Dec 2026 10:00:00 GMT</pubDate>
-      <source url="https://nvidianews.nvidia.com/rss.xml">NVIDIA Newsroom</source>
-      <dc:creator>NVIDIA Newsroom</dc:creator>
-      <description>新聞摘要：NVIDIA 驗證的代理技能教代理如何使用像 NVIDIA CUDA-X 程式庫這類專用工具，幫助它們以高出 60% 的準確度完成任務。NVIDIA Vera RTX PRO...</description>
-      <media:content url="https://iprsoftwaremedia.com/219/files/202612/5c7fd728bf95ef9b3169443b5ea340e9/6b0e576a3d6332d0ccd60bb1_NVIDIA%20and%20US%20Technology%20Leaders%20Make%20Agents%20Faster%20and%20Safer/NVIDIA%20and%20US%20Technology%20Leaders%20Make%20Agents%20Faster%20and%20Safer_thmb.png?v=95997ad4-31fe-4aab-aa2b-6b006c046e4d" medium="image" type="image/png"/>
-      <media:thumbnail url="https://iprsoftwaremedia.com/219/files/202612/5c7fd728bf95ef9b3169443b5ea340e9/6b0e576a3d6332d0ccd60bb1_NVIDIA%20and%20US%20Technology%20Leaders%20Make%20Agents%20Faster%20and%20Safer/NVIDIA%20and%20US%20Technology%20Leaders%20Make%20Agents%20Faster%20and%20Safer_thmb.png?v=95997ad4-31fe-4aab-aa2b-6b006c046e4d"/>
-      <content:encoded><![CDATA[<p><img src="https://iprsoftwaremedia.com/219/files/202612/5c7fd728bf95ef9b3169443b5ea340e9/6b0e576a3d6332d0ccd60bb1_NVIDIA%20and%20US%20Technology%20Leaders%20Make%20Agents%20Faster%20and%20Safer/NVIDIA%20and%20US%20Technology%20Leaders%20Make%20Agents%20Faster%20and%20Safer_thmb.png?v=95997ad4-31fe-4aab-aa2b-6b006c046e4d" alt=""></p><p>新聞摘要：NVIDIA 驗證的代理技能教代理如何使用像 NVIDIA CUDA-X 程式庫這類專用工具，幫助它們以高出 60% 的準確度完成任務。NVIDIA Vera RTX PRO...</p>]]></content:encoded>
     </item>
     <item>
       <title>今年的 Black Friday 趨勢顯示人們如何購物</title>
