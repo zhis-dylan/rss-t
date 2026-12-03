@@ -5,7 +5,7 @@
     <link>https://zhis-dylan.github.io/rss-t/translated.xml</link>
     <description>多來源 RSS 的繁體中文（台灣）翻譯</description>
     <language>zh-TW</language>
-    <lastBuildDate>Thu, 03 Dec 2026 01:21:02 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 03 Dec 2026 01:36:13 GMT</lastBuildDate>
     <item>
       <title>「重點是把它做出來」：美國能源部的 Darío Gil 與 NVIDIA 的 Ian Buck 談 Genesis Mission 的第一年</title>
       <link>https://blogs.nvidia.com/blog/doe-genesis-mission-gtc-dc-26/</link>
@@ -117,6 +117,24 @@
       <source url="https://openai.com/news/rss.xml">OpenAI News</source>
       <dc:creator>OpenAI News</dc:creator>
       <description>OpenAI 與 Salesforce 擴大合作，透過更新後的外掛，將銷售、行銷與營收營運工作流程帶到 ChatGPT 和 dots。</description>
+    </item>
+    <item>
+      <title>GoDaddy 如何將 OpenAI Daybreak 帶入日常資安工作</title>
+      <link>https://openai.com/business/customer-stories/godaddy</link>
+      <guid isPermaLink="false">https://openai.com/business/customer-stories/godaddy</guid>
+      <pubDate>Wed, 02 Dec 2026 00:00:00 GMT</pubDate>
+      <source url="https://openai.com/news/rss.xml">OpenAI News</source>
+      <dc:creator>OpenAI News</dc:creator>
+      <description>GoDaddy 使用 OpenAI Daybreak 來加速程式碼審查和漏洞分流、強化紅隊演練，並將安全測試整合到產品開發中。</description>
+    </item>
+    <item>
+      <title>Momentic 打造可隨產品變動而調整的軟體測試</title>
+      <link>https://openai.com/business/customer-stories/momentic</link>
+      <guid isPermaLink="false">https://openai.com/business/customer-stories/momentic</guid>
+      <pubDate>Wed, 02 Dec 2026 00:00:00 GMT</pubDate>
+      <source url="https://openai.com/news/rss.xml">OpenAI News</source>
+      <dc:creator>OpenAI News</dc:creator>
+      <description>Momentic 使用 GPT-6.2 Sol 和 GPT-6 Luna，其代理可測試工作流程、進行 bug bash 應用程式、診斷故障等，讓工程師能專注於開發。</description>
     </item>
     <item>
       <title>讓更多人在 ChatGPT 中使用 Dots</title>
@@ -685,6 +703,15 @@ Instagram for TV Comes to India, Introducing New Ways to Watch Reels Together �
 〈Muse 現已在英國提供：Muse 負責做事，你保持掌控〉一文首先刊載於 Meta Newsroom。</description>
     </item>
     <item>
+      <title>Intentful 如何運用 dots，騰出更多時間投入成長</title>
+      <link>https://openai.com/business/customer-stories/intentful-dots</link>
+      <guid isPermaLink="false">https://openai.com/business/customer-stories/intentful-dots</guid>
+      <pubDate>Tue, 24 Nov 2026 00:00:00 GMT</pubDate>
+      <source url="https://openai.com/news/rss.xml">OpenAI News</source>
+      <dc:creator>OpenAI News</dc:creator>
+      <description>Marina Petrova 的 dot Aria 幫忙研究網站並撰寫提案，同時主動標記訊息並解決問題。</description>
+    </item>
+    <item>
       <title>Clay 幫助銷售團隊運用 Codex 和 ChatGPT 拿下訂單</title>
       <link>https://openai.com/business/customer-stories/clay-plugins-openai</link>
       <guid isPermaLink="false">https://openai.com/business/customer-stories/clay-plugins-openai</guid>
@@ -701,15 +728,6 @@ Instagram for TV Comes to India, Introducing New Ways to Watch Reels Together �
       <source url="https://openai.com/news/rss.xml">OpenAI News</source>
       <dc:creator>OpenAI News</dc:creator>
       <description/>
-    </item>
-    <item>
-      <title>Intentful 如何運用 dots，騰出更多時間投入成長</title>
-      <link>https://openai.com/business/customer-stories/intentful-dots</link>
-      <guid isPermaLink="false">https://openai.com/business/customer-stories/intentful-dots</guid>
-      <pubDate>Tue, 24 Nov 2026 00:00:00 GMT</pubDate>
-      <source url="https://openai.com/news/rss.xml">OpenAI News</source>
-      <dc:creator>OpenAI News</dc:creator>
-      <description>Marina Petrova 的 dot Aria 幫忙研究網站並撰寫提案，同時主動標記訊息並解決問題。</description>
     </item>
     <item>
       <title>OpenAI 與 Cisco 介紹 Shirudo</title>
@@ -845,15 +863,6 @@ Instagram for TV Comes to India, Introducing New Ways to Watch Reels Together �
       <content:encoded><![CDATA[<p><img src="https://about.fb.com/wp-content/uploads/2026/11/Forum-ID-holding-image.png?fit=2048%2C1152" alt=""></p><p>Forum 現已在印尼上線，將 Facebook Groups 整合到一款專屬 App 中，讓加入對話、尋找解答和探索興趣更容易。<br>這篇〈Forum，一款專為 Facebook Groups 設計的 App，現已在印尼推出〉最早出現在 Meta Newsroom。</p>]]></content:encoded>
     </item>
     <item>
-      <title>開始使用 Daybreak Blue</title>
-      <link>https://openai.com/business/learn/daybreak-blue-onboarding-demo</link>
-      <guid isPermaLink="false">https://openai.com/business/learn/daybreak-blue-onboarding-demo</guid>
-      <pubDate>Thu, 19 Nov 2026 00:00:00 GMT</pubDate>
-      <source url="https://openai.com/news/rss.xml">OpenAI News</source>
-      <dc:creator>OpenAI News</dc:creator>
-      <description>觀看 Daybreak Blue 的入門導覽，深入了解設定體驗以及如何開始使用。</description>
-    </item>
-    <item>
       <title>部署 Daybreak Red</title>
       <link>https://openai.com/business/learn/deploying-daybreak-red</link>
       <guid isPermaLink="false">https://openai.com/business/learn/deploying-daybreak-red</guid>
@@ -861,15 +870,6 @@ Instagram for TV Comes to India, Introducing New Ways to Watch Reels Together �
       <source url="https://openai.com/news/rss.xml">OpenAI News</source>
       <dc:creator>OpenAI News</dc:creator>
       <description>探索 Daybreak Red 的監督式安全調查參考架構，包括安全控制、設定和監控。</description>
-    </item>
-    <item>
-      <title>探索 Codex 安全外掛</title>
-      <link>https://openai.com/business/learn/codex-security-plugin-demo</link>
-      <guid isPermaLink="false">https://openai.com/business/learn/codex-security-plugin-demo</guid>
-      <pubDate>Thu, 19 Nov 2026 00:00:00 GMT</pubDate>
-      <source url="https://openai.com/news/rss.xml">OpenAI News</source>
-      <dc:creator>OpenAI News</dc:creator>
-      <description>觀看 Codex 安全外掛的示範，看看實際工作流程，從開始使用到檢視錄影中顯示的結果。</description>
     </item>
     <item>
       <title>實際查看 PR 掃描</title>
@@ -881,6 +881,24 @@ Instagram for TV Comes to India, Introducing New Ways to Watch Reels Together �
       <description>觀看 PR 掃描的導覽，看看簡報者如何在 pull request 工作流程中檢視掃描結果。</description>
     </item>
     <item>
+      <title>探索 Codex 安全外掛</title>
+      <link>https://openai.com/business/learn/codex-security-plugin-demo</link>
+      <guid isPermaLink="false">https://openai.com/business/learn/codex-security-plugin-demo</guid>
+      <pubDate>Thu, 19 Nov 2026 00:00:00 GMT</pubDate>
+      <source url="https://openai.com/news/rss.xml">OpenAI News</source>
+      <dc:creator>OpenAI News</dc:creator>
+      <description>觀看 Codex 安全外掛的示範，看看實際工作流程，從開始使用到檢視錄影中顯示的結果。</description>
+    </item>
+    <item>
+      <title>開始使用 Daybreak Blue</title>
+      <link>https://openai.com/business/learn/daybreak-blue-onboarding-demo</link>
+      <guid isPermaLink="false">https://openai.com/business/learn/daybreak-blue-onboarding-demo</guid>
+      <pubDate>Thu, 19 Nov 2026 00:00:00 GMT</pubDate>
+      <source url="https://openai.com/news/rss.xml">OpenAI News</source>
+      <dc:creator>OpenAI News</dc:creator>
+      <description>觀看 Daybreak Blue 的入門導覽，深入了解設定體驗以及如何開始使用。</description>
+    </item>
+    <item>
       <title>認識 2026 App Store Awards 入圍名單</title>
       <link>https://www.apple.com/newsroom/2026/11/meet-the-2026-app-store-award-finalists/</link>
       <guid isPermaLink="false">https://www.apple.com/newsroom/2026/11/meet-the-2026-app-store-award-finalists/</guid>
@@ -890,15 +908,6 @@ Instagram for TV Comes to India, Introducing New Ways to Watch Reels Together �
       <description>Apple 公布 2026 App Store Awards 的入圍名單，表揚來自世界各地的 45 位開發者，肯定他們推出的優秀 App 與遊戲。</description>
     </item>
     <item>
-      <title>研究加速：崎嶇的前沿</title>
-      <link>https://openai.com/index/research-acceleration-jagged-frontier</link>
-      <guid isPermaLink="false">https://openai.com/index/research-acceleration-jagged-frontier</guid>
-      <pubDate>Wed, 18 Nov 2026 08:00:00 GMT</pubDate>
-      <source url="https://openai.com/news/rss.xml">OpenAI News</source>
-      <dc:creator>OpenAI News</dc:creator>
-      <description>OpenAI 衡量程式編碼代理如何加速 AI 研究、它們的表現在哪些地方仍然不均，以及這對遞迴式自我改進意味著什麼。</description>
-    </item>
-    <item>
       <title>住友生命的領導者如何協助團隊採用 ChatGPT Enterprise</title>
       <link>https://openai.com/business/customer-stories/sumitomo-life</link>
       <guid isPermaLink="false">https://openai.com/business/customer-stories/sumitomo-life</guid>
@@ -906,6 +915,15 @@ Instagram for TV Comes to India, Introducing New Ways to Watch Reels Together �
       <source url="https://openai.com/news/rss.xml">OpenAI News</source>
       <dc:creator>OpenAI News</dc:creator>
       <description>住友生命使用 ChatGPT Enterprise 來研究保險公司、準備提案，以及為投資分析起草程式碼。高層的早期使用有助於推動採用。</description>
+    </item>
+    <item>
+      <title>研究加速：崎嶇的前沿</title>
+      <link>https://openai.com/index/research-acceleration-jagged-frontier</link>
+      <guid isPermaLink="false">https://openai.com/index/research-acceleration-jagged-frontier</guid>
+      <pubDate>Wed, 18 Nov 2026 08:00:00 GMT</pubDate>
+      <source url="https://openai.com/news/rss.xml">OpenAI News</source>
+      <dc:creator>OpenAI News</dc:creator>
+      <description>OpenAI 衡量程式編碼代理如何加速 AI 研究、它們的表現在哪些地方仍然不均，以及這對遞迴式自我改進意味著什麼。</description>
     </item>
     <item>
       <title>深入了解 Codex 沙箱</title>
@@ -1751,15 +1769,6 @@ Instagram for TV Comes to India, Introducing New Ways to Watch Reels Together �
       <description>Apple 今天公布其截至 2026 年 9 月 26 日的 2026 會計年度第四季度財務結果。</description>
     </item>
     <item>
-      <title>以更高的漏洞獎金獎勵防禦者</title>
-      <link>https://openai.com/index/rewarding-defenders-with-bigger-bug-bounties</link>
-      <guid isPermaLink="false">https://openai.com/index/rewarding-defenders-with-bigger-bug-bounties</guid>
-      <pubDate>Mon, 02 Nov 2026 18:00:00 GMT</pubDate>
-      <source url="https://openai.com/news/rss.xml">OpenAI News</source>
-      <dc:creator>OpenAI News</dc:creator>
-      <description>OpenAI 正在提高安全漏洞獎金，並為獨立安全研究人員推出報告品質、忠誠度和優先活動獎勵。</description>
-    </item>
-    <item>
       <title>為我們下一次強化 OpenAI 的安全衝刺做準備</title>
       <link>https://openai.com/index/preparing-our-next-security-sprint-to-harden-openai</link>
       <guid isPermaLink="false">https://openai.com/index/preparing-our-next-security-sprint-to-harden-openai</guid>
@@ -1767,6 +1776,15 @@ Instagram for TV Comes to India, Introducing New Ways to Watch Reels Together �
       <source url="https://openai.com/news/rss.xml">OpenAI News</source>
       <dc:creator>OpenAI News</dc:creator>
       <description>OpenAI 正在與 Cathedral Systems 準備下一次內部安全衝刺，使用 AI 來測試並強化其防禦。</description>
+    </item>
+    <item>
+      <title>以更高的漏洞獎金獎勵防禦者</title>
+      <link>https://openai.com/index/rewarding-defenders-with-bigger-bug-bounties</link>
+      <guid isPermaLink="false">https://openai.com/index/rewarding-defenders-with-bigger-bug-bounties</guid>
+      <pubDate>Mon, 02 Nov 2026 18:00:00 GMT</pubDate>
+      <source url="https://openai.com/news/rss.xml">OpenAI News</source>
+      <dc:creator>OpenAI News</dc:creator>
+      <description>OpenAI 正在提高安全漏洞獎金，並為獨立安全研究人員推出報告品質、忠誠度和優先活動獎勵。</description>
     </item>
     <item>
       <title>在 OpenAI 擴展 Git 規模</title>
@@ -1839,24 +1857,6 @@ Instagram for TV Comes to India, Introducing New Ways to Watch Reels Together �
       <source url="https://openai.com/news/rss.xml">OpenAI News</source>
       <dc:creator>OpenAI News</dc:creator>
       <description>OpenAI 分享來自創作者、學者、無障礙倡議者和法律專家等提交給法院的書狀摘錄，說明合理使用如何支持 AI 訓練與創新。</description>
-    </item>
-    <item>
-      <title>更適用且更有助益的 AI 的更新版 Model Spec</title>
-      <link>https://openai.com/index/updated-model-spec</link>
-      <guid isPermaLink="false">https://openai.com/index/updated-model-spec</guid>
-      <pubDate>Thu, 29 Oct 2026 17:00:00 GMT</pubDate>
-      <source url="https://openai.com/news/rss.xml">OpenAI News</source>
-      <dc:creator>OpenAI News</dc:creator>
-      <description>OpenAI 更新版 Model Spec 概述五項核心價值，引導更強大的 AI 朝向良好判斷、人類主導權，以及對人類意圖的忠實性。</description>
-    </item>
-    <item>
-      <title>我們如何偵測前沿模型失對齊</title>
-      <link>https://openai.com/index/how-we-detect-frontier-model-misalignment</link>
-      <guid isPermaLink="false">https://openai.com/index/how-we-detect-frontier-model-misalignment</guid>
-      <pubDate>Thu, 29 Oct 2026 09:00:00 GMT</pubDate>
-      <source url="https://openai.com/news/rss.xml">OpenAI News</source>
-      <dc:creator>OpenAI News</dc:creator>
-      <description>OpenAI 使用分層監控來偵測前沿模型失對齊與未經授權的代理行為，以便回應人員能在事件升級前介入。</description>
     </item>
     <item>
       <title>Apple 發表搭載 PROLED XDR 顯示器的突破性 MacBook Pro</title>
