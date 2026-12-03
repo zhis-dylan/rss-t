@@ -5,7 +5,20 @@
     <link>https://zhis-dylan.github.io/rss-t/translated.xml</link>
     <description>多來源 RSS 的繁體中文（台灣）翻譯</description>
     <language>zh-TW</language>
-    <lastBuildDate>Thu, 03 Dec 2026 16:57:55 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 03 Dec 2026 17:13:07 GMT</lastBuildDate>
+    <item>
+      <title>Messenger Kids 的新更新：讓家長享有更簡單的體驗與更多控制權</title>
+      <link>https://about.fb.com/news/2026/12/new-updates-to-messenger-kids-more-control-for-parents/</link>
+      <guid isPermaLink="false">https://about.fb.com/?p=51173</guid>
+      <pubDate>Thu, 03 Dec 2026 17:00:21 GMT</pubDate>
+      <source url="https://about.fb.com/feed/">About Facebook</source>
+      <dc:creator>About Facebook</dc:creator>
+      <description>Messenger Kids 正從獨立應用程式轉為 Messenger 內的體驗，讓家長有更多控制權與掌握度。
+〈Messenger Kids 的新更新：讓家長享有更簡單的體驗與更多控制權〉一文最先刊登於 Meta Newsroom。</description>
+      <media:content url="https://about.fb.com/wp-content/uploads/2026/12/New-updates-to-Messenger-Kids_Header.jpg?fit=1920%2C1080" medium="image" type="image/jpeg"/>
+      <media:thumbnail url="https://about.fb.com/wp-content/uploads/2026/12/New-updates-to-Messenger-Kids_Header.jpg?fit=1920%2C1080"/>
+      <content:encoded><![CDATA[<p><img src="https://about.fb.com/wp-content/uploads/2026/12/New-updates-to-Messenger-Kids_Header.jpg?fit=1920%2C1080" alt=""></p><p>Messenger Kids 正從獨立應用程式轉為 Messenger 內的體驗，讓家長有更多控制權與掌握度。<br>〈Messenger Kids 的新更新：讓家長享有更簡單的體驗與更多控制權〉一文最先刊登於 Meta Newsroom。</p>]]></content:encoded>
+    </item>
     <item>
       <title>NVIDIA 的 Rory Kelleher：在醫療保健領域，AI 代理走向病床邊與實驗台</title>
       <link>https://blogs.nvidia.com/blog/gtc-washington-dc-2026-rory-kelleher-healthcare/</link>
@@ -328,6 +341,18 @@
       <media:content url="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/CellGemma-V2.max-600x600.format-webp.webp" medium="image" type="image/webp" width="540" height="540"/>
       <media:thumbnail url="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/CellGemma-V2.max-600x600.format-webp.webp"/>
       <content:encoded><![CDATA[<p><img src="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/CellGemma-V2.max-600x600.format-webp.webp" alt=""></p><p>CellGemma 可預測人體細胞對候選治療的反應，協助研究人員優先評估癌症治療策略。</p>]]></content:encoded>
+    </item>
+    <item>
+      <title>介紹 MedGemma 2：我們最先進的醫療保健開放模型</title>
+      <link>https://blog.google/innovation-and-ai/technology/health/medgemma-2/</link>
+      <guid isPermaLink="false">https://blog.google/innovation-and-ai/technology/health/medgemma-2/</guid>
+      <pubDate>Tue, 01 Dec 2026 17:00:00 GMT</pubDate>
+      <source url="https://blog.google/rss/">The Keyword</source>
+      <dc:creator>The Keyword</dc:creator>
+      <description>開發者可以使用 MedGemma 2——我們最先進的健康 AI 開放模型——來為伺服器或離線裝置打造臨床工具。</description>
+      <media:content url="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/V3_Hero_Image.max-600x600.format-webp.webp" medium="image" type="image/webp" width="540" height="540"/>
+      <media:thumbnail url="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/V3_Hero_Image.max-600x600.format-webp.webp"/>
+      <content:encoded><![CDATA[<p><img src="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/V3_Hero_Image.max-600x600.format-webp.webp" alt=""></p><p>開發者可以使用 MedGemma 2——我們最先進的健康 AI 開放模型——來為伺服器或離線裝置打造臨床工具。</p>]]></content:encoded>
     </item>
     <item>
       <title>4 位藝術家首度發表我們第一屆 Dataland 駐村計畫的作品</title>
@@ -690,18 +715,6 @@ Instagram for TV Comes to India, Introducing New Ways to Watch Reels Together �
       <content:encoded><![CDATA[<p><img src="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Google_Gemini_1.max-600x600.format-webp.webp" alt=""></p><p>Google Gemini 與金州勇士隊合作，為 Warriors、Valkyries 和 Chase Center 提供球迷體驗與營運支援。請看新聞。</p>]]></content:encoded>
     </item>
     <item>
-      <title>看看 5 位開發者用 Gemini 4 Neon 做了什麼</title>
-      <link>https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-neon-builders/</link>
-      <guid isPermaLink="false">https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-neon-builders/</guid>
-      <pubDate>Tue, 24 Nov 2026 16:00:00 GMT</pubDate>
-      <source url="https://blog.google/rss/">The Keyword</source>
-      <dc:creator>The Keyword</dc:creator>
-      <description>看看開發者用 Gemini 4 Neon 做出的五個專案，從發光的 3D 地球和 Three.js 蝴蝶，到互動式黑洞。</description>
-      <media:content url="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/5_Builders_Neon_herosocial.max-600x600.format-webp.webp" medium="image" type="image/webp" width="540" height="540"/>
-      <media:thumbnail url="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/5_Builders_Neon_herosocial.max-600x600.format-webp.webp"/>
-      <content:encoded><![CDATA[<p><img src="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/5_Builders_Neon_herosocial.max-600x600.format-webp.webp" alt=""></p><p>看看開發者用 Gemini 4 Neon 做出的五個專案，從發光的 3D 地球和 Three.js 蝴蝶，到互動式黑洞。</p>]]></content:encoded>
-    </item>
-    <item>
       <title>GPT-6 模型展現內在蛋白質設計能力</title>
       <link>https://openai.com/index/gpt-6-models-demonstrate-intrinsic-protein-design-capabilities</link>
       <guid isPermaLink="false">https://openai.com/index/gpt-6-models-demonstrate-intrinsic-protein-design-capabilities</guid>
@@ -866,19 +879,6 @@ Instagram for TV Comes to India, Introducing New Ways to Watch Reels Together �
       <source url="https://www.apple.com/newsroom/rss-feed.rss">Apple Newsroom</source>
       <dc:creator>Apple Newsroom</dc:creator>
       <description>Apple 與 F1 ACADEMY™ 今天宣布，這項全女性賽車系列將自 2027 年起在美國的 Apple TV 上串流播放。</description>
-    </item>
-    <item>
-      <title>Meta 發表印度首個由政府主導的防詐騙微短劇系列</title>
-      <link>https://about.fb.com/news/2026/11/meta-premieres-indias-first-government-led-microdrama-series-on-scams-awareness/</link>
-      <guid isPermaLink="false">https://about.fb.com/?p=51015</guid>
-      <pubDate>Thu, 19 Nov 2026 13:05:53 GMT</pubDate>
-      <source url="https://about.fb.com/feed/">About Facebook</source>
-      <dc:creator>About Facebook</dc:creator>
-      <description>Meta 已與資訊與廣播部（MIB）、Prasar Bharati、印度證券交易委員會（SEBI）以及印度網路犯罪協調中心（I4C）合作，推出印度首個由政府主導、聚焦公益的線上詐騙微短劇系列。
-這篇貼文〈Meta 發表印度首個由政府主導的防詐騙微短劇系列〉首先出現在 Meta Newsroom。</description>
-      <media:content url="https://about.fb.com/wp-content/uploads/2026/11/ScamSeBacho-Nov-2026.jpeg?fit=1672%2C941" medium="image" type="image/jpeg"/>
-      <media:thumbnail url="https://about.fb.com/wp-content/uploads/2026/11/ScamSeBacho-Nov-2026.jpeg?fit=1672%2C941"/>
-      <content:encoded><![CDATA[<p><img src="https://about.fb.com/wp-content/uploads/2026/11/ScamSeBacho-Nov-2026.jpeg?fit=1672%2C941" alt=""></p><p>Meta 已與資訊與廣播部（MIB）、Prasar Bharati、印度證券交易委員會（SEBI）以及印度網路犯罪協調中心（I4C）合作，推出印度首個由政府主導、聚焦公益的線上詐騙微短劇系列。<br>這篇貼文〈Meta 發表印度首個由政府主導的防詐騙微短劇系列〉首先出現在 Meta Newsroom。</p>]]></content:encoded>
     </item>
     <item>
       <title>OpenAI 的 Performance Factory 如何讓 ChatGPT 保持快速</title>
