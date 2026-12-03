@@ -5,7 +5,29 @@
     <link>https://zhis-dylan.github.io/rss-t/translated.xml</link>
     <description>多來源 RSS 的繁體中文（台灣）翻譯</description>
     <language>zh-TW</language>
-    <lastBuildDate>Thu, 03 Dec 2026 13:56:22 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 03 Dec 2026 14:11:41 GMT</lastBuildDate>
+    <item>
+      <title>認識 Muse Charm，第一款專為你的 Muse 打造的裝置</title>
+      <link>https://about.fb.com/news/2026/12/meet-muse-charm-the-on-the-go-device-made-just-for-your-muse/</link>
+      <guid isPermaLink="false">https://about.fb.com/?p=51156</guid>
+      <pubDate>Thu, 03 Dec 2026 14:00:27 GMT</pubDate>
+      <source url="https://about.fb.com/feed/">About Facebook</source>
+      <dc:creator>About Facebook</dc:creator>
+      <description>Muse Charm 這款第一個實體裝置，能幫助你和你的 Muse 對話，現已可透過 Muse 或在 Meta Lab 門市購買。
+〈認識 Muse Charm，第一款專為你的 Muse 打造的裝置〉最先出現在 Meta Newsroom。</description>
+      <media:content url="https://about.fb.com/wp-content/uploads/2026/12/Muse-Charm_Thumbnail-1.gif?fit=890%2C501" medium="image" type="image/gif"/>
+      <media:thumbnail url="https://about.fb.com/wp-content/uploads/2026/12/Muse-Charm_Thumbnail-1.gif?fit=890%2C501"/>
+      <content:encoded><![CDATA[<p><img src="https://about.fb.com/wp-content/uploads/2026/12/Muse-Charm_Thumbnail-1.gif?fit=890%2C501" alt=""></p><p>Muse Charm 這款第一個實體裝置，能幫助你和你的 Muse 對話，現已可透過 Muse 或在 Meta Lab 門市購買。<br>〈認識 Muse Charm，第一款專為你的 Muse 打造的裝置〉最先出現在 Meta Newsroom。</p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Apple 公布 2026 App Store Awards 得主</title>
+      <link>https://www.apple.com/newsroom/2026/12/apple-reveals-the-winners-of-the-2026-app-store-awards/</link>
+      <guid isPermaLink="false">https://www.apple.com/newsroom/2026/12/apple-reveals-the-winners-of-the-2026-app-store-awards/</guid>
+      <pubDate>Thu, 03 Dec 2026 13:59:23 GMT</pubDate>
+      <source url="https://www.apple.com/newsroom/rss-feed.rss">Apple Newsroom</source>
+      <dc:creator>Apple Newsroom</dc:creator>
+      <description>Apple 今日宣布 2026 App Store Awards 得主，表彰 17 款出色的 app 和遊戲，這些作品提升了使用者體驗。</description>
+    </item>
     <item>
       <title>「重點是把它做出來」：美國能源部的 Darío Gil 與 NVIDIA 的 Ian Buck 談 Genesis Mission 的第一年</title>
       <link>https://blogs.nvidia.com/blog/doe-genesis-mission-gtc-dc-26/</link>
@@ -857,19 +879,6 @@ Instagram for TV Comes to India, Introducing New Ways to Watch Reels Together �
       <source url="https://openai.com/news/rss.xml">OpenAI News</source>
       <dc:creator>OpenAI News</dc:creator>
       <description>了解 OpenAI 如何打造 Performance Factory，這是一套由 Codex 驅動的工作流程系統，能找出並修正效能問題，協助維持 ChatGPT 的速度。</description>
-    </item>
-    <item>
-      <title>Forum，一款專為 Facebook Groups 設計的 App，現已在印尼推出</title>
-      <link>https://about.fb.com/news/2026/11/forum-a-dedicated-app-for-facebook-groups-is-now-available-in-indonesia/</link>
-      <guid isPermaLink="false">https://about.fb.com/?p=51009</guid>
-      <pubDate>Thu, 19 Nov 2026 06:05:13 GMT</pubDate>
-      <source url="https://about.fb.com/feed/">About Facebook</source>
-      <dc:creator>About Facebook</dc:creator>
-      <description>Forum 現已在印尼上線，將 Facebook Groups 整合到一款專屬 App 中，讓加入對話、尋找解答和探索興趣更容易。
-這篇〈Forum，一款專為 Facebook Groups 設計的 App，現已在印尼推出〉最早出現在 Meta Newsroom。</description>
-      <media:content url="https://about.fb.com/wp-content/uploads/2026/11/Forum-ID-holding-image.png?fit=2048%2C1152" medium="image" type="image/png"/>
-      <media:thumbnail url="https://about.fb.com/wp-content/uploads/2026/11/Forum-ID-holding-image.png?fit=2048%2C1152"/>
-      <content:encoded><![CDATA[<p><img src="https://about.fb.com/wp-content/uploads/2026/11/Forum-ID-holding-image.png?fit=2048%2C1152" alt=""></p><p>Forum 現已在印尼上線，將 Facebook Groups 整合到一款專屬 App 中，讓加入對話、尋找解答和探索興趣更容易。<br>這篇〈Forum，一款專為 Facebook Groups 設計的 App，現已在印尼推出〉最早出現在 Meta Newsroom。</p>]]></content:encoded>
     </item>
     <item>
       <title>部署 Daybreak Red</title>
@@ -1916,15 +1925,6 @@ The post 成為 Frontier 的平台方法 appeared first on The Official Microsof
       <source url="https://www.apple.com/newsroom/rss-feed.rss">Apple Newsroom</source>
       <dc:creator>Apple Newsroom</dc:creator>
       <description>Apple 為 Apple Creator Studio 推出更新，這套創意 app 套件旨在將工作室等級的工具帶到創作者手中。</description>
-    </item>
-    <item>
-      <title>Siri AI 今日起支援更多語言</title>
-      <link>https://www.apple.com/newsroom/2026/10/siri-ai-is-available-in-more-languages-starting-today/</link>
-      <guid isPermaLink="false">https://www.apple.com/newsroom/2026/10/siri-ai-is-available-in-more-languages-starting-today/</guid>
-      <pubDate>Mon, 26 Oct 2026 18:37:30 GMT</pubDate>
-      <source url="https://www.apple.com/newsroom/rss-feed.rss">Apple Newsroom</source>
-      <dc:creator>Apple Newsroom</dc:creator>
-      <description>隨著今天推出的 27.2 軟體更新，Siri AI 將擴展支援法文、日文、韓文、葡萄牙文和西班牙文。</description>
     </item>
     <item>
       <title>推出自願離職方案</title>
