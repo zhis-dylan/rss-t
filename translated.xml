@@ -5,7 +5,7 @@
     <link>https://zhis-dylan.github.io/rss-t/translated.xml</link>
     <description>多來源 RSS 的繁體中文（台灣）翻譯</description>
     <language>zh-TW</language>
-    <lastBuildDate>Thu, 03 Dec 2026 18:14:01 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 03 Dec 2026 18:29:11 GMT</lastBuildDate>
     <item>
       <title>試試 Pillowfort：一款與遊戲創作者共同打造的實驗性遊戲製作工具</title>
       <link>https://blog.google/innovation-and-ai/models-and-research/google-labs/try-pillowfort/</link>
@@ -19,16 +19,16 @@
       <content:encoded><![CDATA[<p><img src="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/thumbnail_pillowfort_still.max-600x600.format-webp.webp" alt=""></p><p>Pillowfort 是來自 Google Labs 的實驗性畫布，可用來打造、反覆調整並匯出可遊玩的 2D 和 3D 遊戲。</p>]]></content:encoded>
     </item>
     <item>
-      <title>介紹 Gemini API 的對話中途指令</title>
-      <link>https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-api-mid-conversation-updates/</link>
-      <guid isPermaLink="false">https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-api-mid-conversation-updates/</guid>
+      <title>在 Gemini API 中推出對話中途指示</title>
+      <link>https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/</link>
+      <guid isPermaLink="false">https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/</guid>
       <pubDate>Thu, 03 Dec 2026 18:00:00 GMT</pubDate>
       <source url="https://blog.google/rss/">The Keyword</source>
       <dc:creator>The Keyword</dc:creator>
-      <description>在保留提示快取的同時，於對話進行中更新系統指令和工具。</description>
+      <description>在保留提示快取的同時，於對話進行中更新系統指示與工具。</description>
       <media:content url="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/hero_light_1a_horizon_2784x1566.max-600x600.format-webp.webp" medium="image" type="image/webp" width="540" height="540"/>
       <media:thumbnail url="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/hero_light_1a_horizon_2784x1566.max-600x600.format-webp.webp"/>
-      <content:encoded><![CDATA[<p><img src="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/hero_light_1a_horizon_2784x1566.max-600x600.format-webp.webp" alt=""></p><p>在保留提示快取的同時，於對話進行中更新系統指令和工具。</p>]]></content:encoded>
+      <content:encoded><![CDATA[<p><img src="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/hero_light_1a_horizon_2784x1566.max-600x600.format-webp.webp" alt=""></p><p>在保留提示快取的同時，於對話進行中更新系統指示與工具。</p>]]></content:encoded>
     </item>
     <item>
       <title>NVIDIA 的 Sam Stanwyck：超級智慧、模擬與錯誤更正突破加速量子時間表</title>
