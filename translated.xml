@@ -5,7 +5,31 @@
     <link>https://zhis-dylan.github.io/rss-t/translated.xml</link>
     <description>多來源 RSS 的繁體中文（台灣）翻譯</description>
     <language>zh-TW</language>
-    <lastBuildDate>Thu, 03 Dec 2026 17:58:48 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 03 Dec 2026 18:14:01 GMT</lastBuildDate>
+    <item>
+      <title>試試 Pillowfort：一款與遊戲創作者共同打造的實驗性遊戲製作工具</title>
+      <link>https://blog.google/innovation-and-ai/models-and-research/google-labs/try-pillowfort/</link>
+      <guid isPermaLink="false">https://blog.google/innovation-and-ai/models-and-research/google-labs/try-pillowfort/</guid>
+      <pubDate>Thu, 03 Dec 2026 18:00:00 GMT</pubDate>
+      <source url="https://blog.google/rss/">The Keyword</source>
+      <dc:creator>The Keyword</dc:creator>
+      <description>Pillowfort 是來自 Google Labs 的實驗性畫布，可用來打造、反覆調整並匯出可遊玩的 2D 和 3D 遊戲。</description>
+      <media:content url="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/thumbnail_pillowfort_still.max-600x600.format-webp.webp" medium="image" type="image/webp" width="540" height="540"/>
+      <media:thumbnail url="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/thumbnail_pillowfort_still.max-600x600.format-webp.webp"/>
+      <content:encoded><![CDATA[<p><img src="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/thumbnail_pillowfort_still.max-600x600.format-webp.webp" alt=""></p><p>Pillowfort 是來自 Google Labs 的實驗性畫布，可用來打造、反覆調整並匯出可遊玩的 2D 和 3D 遊戲。</p>]]></content:encoded>
+    </item>
+    <item>
+      <title>介紹 Gemini API 的對話中途指令</title>
+      <link>https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-api-mid-conversation-updates/</link>
+      <guid isPermaLink="false">https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-api-mid-conversation-updates/</guid>
+      <pubDate>Thu, 03 Dec 2026 18:00:00 GMT</pubDate>
+      <source url="https://blog.google/rss/">The Keyword</source>
+      <dc:creator>The Keyword</dc:creator>
+      <description>在保留提示快取的同時，於對話進行中更新系統指令和工具。</description>
+      <media:content url="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/hero_light_1a_horizon_2784x1566.max-600x600.format-webp.webp" medium="image" type="image/webp" width="540" height="540"/>
+      <media:thumbnail url="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/hero_light_1a_horizon_2784x1566.max-600x600.format-webp.webp"/>
+      <content:encoded><![CDATA[<p><img src="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/hero_light_1a_horizon_2784x1566.max-600x600.format-webp.webp" alt=""></p><p>在保留提示快取的同時，於對話進行中更新系統指令和工具。</p>]]></content:encoded>
+    </item>
     <item>
       <title>NVIDIA 的 Sam Stanwyck：超級智慧、模擬與錯誤更正突破加速量子時間表</title>
       <link>https://blogs.nvidia.com/blog/gtc-washington-dc-2026-sam-stanwyck-quantum/</link>
@@ -73,6 +97,15 @@
       <source url="https://www.apple.com/newsroom/rss-feed.rss">Apple Newsroom</source>
       <dc:creator>Apple Newsroom</dc:creator>
       <description>Apple 今日宣布 2026 App Store Awards 得主，表彰 17 款出色的 app 和遊戲，這些作品提升了使用者體驗。</description>
+    </item>
+    <item>
+      <title>我們如何衡量對齊</title>
+      <link>https://openai.com/index/how-we-measure-alignment</link>
+      <guid isPermaLink="false">https://openai.com/index/how-we-measure-alignment</guid>
+      <pubDate>Thu, 03 Dec 2026 12:00:00 GMT</pubDate>
+      <source url="https://openai.com/news/rss.xml">OpenAI News</source>
+      <dc:creator>OpenAI News</dc:creator>
+      <description>我們透過靜態評估、訓練與部署期間的監控，以及對抗性稽核來衡量對齊。我們解釋每種方法能揭示什麼，以及它的不足之處。</description>
     </item>
     <item>
       <title>「重點是把它做出來」：美國能源部的 Darío Gil 與 NVIDIA 的 Ian Buck 談 Genesis Mission 的第一年</title>
@@ -205,15 +238,6 @@
       <description>GoDaddy 使用 OpenAI Daybreak 來加速程式碼審查和漏洞分流、強化紅隊演練，並將安全測試整合到產品開發中。</description>
     </item>
     <item>
-      <title>讓更多人在 ChatGPT 中使用 Dots</title>
-      <link>https://openai.com/index/bringing-dots-to-more-people-in-chatgpt</link>
-      <guid isPermaLink="false">https://openai.com/index/bringing-dots-to-more-people-in-chatgpt</guid>
-      <pubDate>Wed, 02 Dec 2026 00:00:00 GMT</pubDate>
-      <source url="https://openai.com/news/rss.xml">OpenAI News</source>
-      <dc:creator>OpenAI News</dc:creator>
-      <description>Dots 現已於全球的 ChatGPT Plus 提供。取得一個能處理日常工作、跨你的應用程式運作，並在家中與工作場合都能提供協助的主動式助理。</description>
-    </item>
-    <item>
       <title>Momentic 打造可隨產品變動而調整的軟體測試</title>
       <link>https://openai.com/business/customer-stories/momentic</link>
       <guid isPermaLink="false">https://openai.com/business/customer-stories/momentic</guid>
@@ -221,6 +245,15 @@
       <source url="https://openai.com/news/rss.xml">OpenAI News</source>
       <dc:creator>OpenAI News</dc:creator>
       <description>Momentic 使用 GPT-6.2 Sol 和 GPT-6 Luna，其代理可測試工作流程、進行 bug bash 應用程式、診斷故障等，讓工程師能專注於開發。</description>
+    </item>
+    <item>
+      <title>讓更多人在 ChatGPT 中使用 Dots</title>
+      <link>https://openai.com/index/bringing-dots-to-more-people-in-chatgpt</link>
+      <guid isPermaLink="false">https://openai.com/index/bringing-dots-to-more-people-in-chatgpt</guid>
+      <pubDate>Wed, 02 Dec 2026 00:00:00 GMT</pubDate>
+      <source url="https://openai.com/news/rss.xml">OpenAI News</source>
+      <dc:creator>OpenAI News</dc:creator>
+      <description>Dots 現已於全球的 ChatGPT Plus 提供。取得一個能處理日常工作、跨你的應用程式運作，並在家中與工作場合都能提供協助的主動式助理。</description>
     </item>
     <item>
       <title>NVIDIA 的 Kari Briski：開放模型正在推動「開發與建構軟體的根本性轉變」</title>
@@ -259,6 +292,18 @@
       <content:encoded><![CDATA[<p><img src="https://iprsoftwaremedia.com/219/files/202612/155059a8f057ef27a199f3fe0029307b/6b0f469c3d6332d67f779953_26gtc-dc-dc61119-rrb-NVIDIAs-Full-Stack-Platform-Accelerating-U.S.-Innovation-Industry-and-Economic-Growth-DEB36301-842x450/26gtc-dc-dc61119-rrb-NVIDIAs-Full-Stack-Platform-Accelerating-U.S.-Innovation-Industry-and-Economic-Growth-DEB36301-842x450_thmb.jpg?v=cdd5f3b8-09f5-4805-b4e5-09ada3a489ad" alt=""></p><p>NVIDIA 將於明年把其 Vera Rubin 超級電腦送入軌道，NVIDIA 的 Ian Buck 週二在 GTC Washington, D.C. 表示。Buck 發表了 NVIDIA Kyber Galaxy，這是一套與 SpaceX 共同為軌道運算重新設計的完整 Vera Rubin NVL72 系統，將於 2027 年發射。身兼超大規模與高效能運算副總裁的 Buck，在一場直播的焦點場次中發言，內容節錄於 […]</p>]]></content:encoded>
     </item>
     <item>
+      <title>用 Google 相簿將日常片段製作成精緻影片。</title>
+      <link>https://blog.google/products-and-platforms/products/photos/google-photos-video-maker/</link>
+      <guid isPermaLink="false">https://blog.google/products-and-platforms/products/photos/google-photos-video-maker/</guid>
+      <pubDate>Tue, 01 Dec 2026 19:00:00 GMT</pubDate>
+      <source url="https://blog.google/rss/">The Keyword</source>
+      <dc:creator>The Keyword</dc:creator>
+      <description>使用 Google 相簿影片製作工具，將日常片段變成精緻的精彩影片。運用智慧節拍配對和精選範本，製作你的影片。</description>
+      <media:content url="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Social_share.max-600x600.format-webp.webp" medium="image" type="image/webp" width="540" height="540"/>
+      <media:thumbnail url="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Social_share.max-600x600.format-webp.webp"/>
+      <content:encoded><![CDATA[<p><img src="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Social_share.max-600x600.format-webp.webp" alt=""></p><p>使用 Google 相簿影片製作工具，將日常片段變成精緻的精彩影片。運用智慧節拍配對和精選範本，製作你的影片。</p>]]></content:encoded>
+    </item>
+    <item>
       <title>Android 17 12 月版的 4 項新更新</title>
       <link>https://blog.google/products-and-platforms/platforms/android/android-17-december-2026-release/</link>
       <guid isPermaLink="false">https://blog.google/products-and-platforms/platforms/android/android-17-december-2026-release/</guid>
@@ -283,18 +328,6 @@
       <content:encoded><![CDATA[<p><img src="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Blog_VideoThumbnail_2096x1182.max-600x600.format-webp.webp" alt=""></p><p>只要輕觸就能分享照片、製作精緻影片、用 3D 表情符號表達自我，還有更多功能。</p>]]></content:encoded>
     </item>
     <item>
-      <title>用 Google 相簿將日常片段製作成精緻影片。</title>
-      <link>https://blog.google/products-and-platforms/products/photos/google-photos-video-maker/</link>
-      <guid isPermaLink="false">https://blog.google/products-and-platforms/products/photos/google-photos-video-maker/</guid>
-      <pubDate>Tue, 01 Dec 2026 19:00:00 GMT</pubDate>
-      <source url="https://blog.google/rss/">The Keyword</source>
-      <dc:creator>The Keyword</dc:creator>
-      <description>使用 Google 相簿影片製作工具，將日常片段變成精緻的精彩影片。運用智慧節拍配對和精選範本，製作你的影片。</description>
-      <media:content url="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Social_share.max-600x600.format-webp.webp" medium="image" type="image/webp" width="540" height="540"/>
-      <media:thumbnail url="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Social_share.max-600x600.format-webp.webp"/>
-      <content:encoded><![CDATA[<p><img src="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Social_share.max-600x600.format-webp.webp" alt=""></p><p>使用 Google 相簿影片製作工具，將日常片段變成精緻的精彩影片。運用智慧節拍配對和精選範本，製作你的影片。</p>]]></content:encoded>
-    </item>
-    <item>
       <title>NVIDIA 與 AWS 在 Amazon EC2 上推出 Vera Rubin 正式可用版，推進 Agentic AI 與實體 AI</title>
       <link>https://blogs.nvidia.com/blog/aws-vera-rubin-general-availability-amazon-ec2-agentic-physical-ai/</link>
       <guid isPermaLink="false">https://blogs.nvidia.com/blog/aws-vera-rubin-general-availability-amazon-ec2-agentic-physical-ai/</guid>
@@ -305,54 +338,6 @@
       <media:content url="https://iprsoftwaremedia.com/219/files/202612/bf218fbfbc5a027c5360173485b48409/6b0f0b733d6332b54edec46c_logo-lockup-press-aws-1920x1080-1-842x450/logo-lockup-press-aws-1920x1080-1-842x450_thmb.jpg?v=625d39b8-a769-4da9-a01b-e97dfaed279e" medium="image" type="image/jpeg"/>
       <media:thumbnail url="https://iprsoftwaremedia.com/219/files/202612/bf218fbfbc5a027c5360173485b48409/6b0f0b733d6332b54edec46c_logo-lockup-press-aws-1920x1080-1-842x450/logo-lockup-press-aws-1920x1080-1-842x450_thmb.jpg?v=625d39b8-a769-4da9-a01b-e97dfaed279e"/>
       <content:encoded><![CDATA[<p><img src="https://iprsoftwaremedia.com/219/files/202612/bf218fbfbc5a027c5360173485b48409/6b0f0b733d6332b54edec46c_logo-lockup-press-aws-1920x1080-1-842x450/logo-lockup-press-aws-1920x1080-1-842x450_thmb.jpg?v=625d39b8-a769-4da9-a01b-e97dfaed279e" alt=""></p><p>由 NVIDIA Vera Rubin 平台驅動的 Amazon EC2 P7 UltraServers 和執行個體，包括 Vera Rubin NVL72 系統，現已正式可用，擴大 AWS 客戶對用於模型訓練、推論和 agentic AI 的加速運算的存取。全新的 EC2 P7 UltraServers 和執行個體讓客戶可透過 AWS 服務和 […] 使用 NVIDIA 最新的基礎架構。</p>]]></content:encoded>
-    </item>
-    <item>
-      <title>Ask Family Link 讓家長監護設定管理更輕鬆</title>
-      <link>https://blog.google/innovation-and-ai/technology/families/ask-family-link-parental-controls/</link>
-      <guid isPermaLink="false">https://blog.google/innovation-and-ai/technology/families/ask-family-link-parental-controls/</guid>
-      <pubDate>Tue, 01 Dec 2026 17:00:00 GMT</pubDate>
-      <source url="https://blog.google/rss/">The Keyword</source>
-      <dc:creator>The Keyword</dc:creator>
-      <description>Ask Family Link 幫助家長管理控制項、了解孩子的螢幕使用時間，並只要透過提問就能取得量身打造的指引。</description>
-      <media:content url="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/AskFamilyLink_thumbnail.max-600x600.format-webp.webp" medium="image" type="image/webp" width="540" height="540"/>
-      <media:thumbnail url="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/AskFamilyLink_thumbnail.max-600x600.format-webp.webp"/>
-      <content:encoded><![CDATA[<p><img src="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/AskFamilyLink_thumbnail.max-600x600.format-webp.webp" alt=""></p><p>Ask Family Link 幫助家長管理控制項、了解孩子的螢幕使用時間，並只要透過提問就能取得量身打造的指引。</p>]]></content:encoded>
-    </item>
-    <item>
-      <title>回顧你在 YouTube 的這一年</title>
-      <link>https://blog.google/products-and-platforms/products/youtube/youtube-recap-2026/</link>
-      <guid isPermaLink="false">https://blog.google/products-and-platforms/products/youtube/youtube-recap-2026/</guid>
-      <pubDate>Tue, 01 Dec 2026 17:00:00 GMT</pubDate>
-      <source url="https://blog.google/rss/">The Keyword</source>
-      <dc:creator>The Keyword</dc:creator>
-      <description>探索你的 2026 YouTube Recap，查看你最喜愛的創作者和觀看習慣的個人化回顧。查看你的年度回顧並取得詳細資訊。</description>
-      <media:content url="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Cover_-_Screens_Only_-_White_-_.max-600x600.format-webp.webp" medium="image" type="image/webp" width="540" height="540"/>
-      <media:thumbnail url="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Cover_-_Screens_Only_-_White_-_.max-600x600.format-webp.webp"/>
-      <content:encoded><![CDATA[<p><img src="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Cover_-_Screens_Only_-_White_-_.max-600x600.format-webp.webp" alt=""></p><p>探索你的 2026 YouTube Recap，查看你最喜愛的創作者和觀看習慣的個人化回顧。查看你的年度回顧並取得詳細資訊。</p>]]></content:encoded>
-    </item>
-    <item>
-      <title>YouTube 2026 年度榜單出爐</title>
-      <link>https://blog.google/products-and-platforms/products/youtube/youtube-top-trends-creators-songs-2026/</link>
-      <guid isPermaLink="false">https://blog.google/products-and-platforms/products/youtube/youtube-top-trends-creators-songs-2026/</guid>
-      <pubDate>Tue, 01 Dec 2026 17:00:00 GMT</pubDate>
-      <source url="https://blog.google/rss/">The Keyword</source>
-      <dc:creator>The Keyword</dc:creator>
-      <description>YouTube 2026 年度榜單聚焦 Grand Theft Auto VI 和 The Backrooms 等熱門趨勢。在這裡查看完整的創作者與歌曲排名。</description>
-      <media:content url="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/EOY2026-Thumbnails_Desktop.max-600x600.format-webp.webp" medium="image" type="image/webp" width="540" height="540"/>
-      <media:thumbnail url="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/EOY2026-Thumbnails_Desktop.max-600x600.format-webp.webp"/>
-      <content:encoded><![CDATA[<p><img src="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/EOY2026-Thumbnails_Desktop.max-600x600.format-webp.webp" alt=""></p><p>YouTube 2026 年度榜單聚焦 Grand Theft Auto VI 和 The Backrooms 等熱門趨勢。在這裡查看完整的創作者與歌曲排名。</p>]]></content:encoded>
-    </item>
-    <item>
-      <title>CellGemma：預測細胞反應，協助加速癌症研究</title>
-      <link>https://blog.google/innovation-and-ai/models-and-research/google-deepmind/cellgemma/</link>
-      <guid isPermaLink="false">https://blog.google/innovation-and-ai/models-and-research/google-deepmind/cellgemma/</guid>
-      <pubDate>Tue, 01 Dec 2026 17:00:00 GMT</pubDate>
-      <source url="https://blog.google/rss/">The Keyword</source>
-      <dc:creator>The Keyword</dc:creator>
-      <description>CellGemma 可預測人體細胞對候選治療的反應，協助研究人員優先評估癌症治療策略。</description>
-      <media:content url="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/CellGemma-V2.max-600x600.format-webp.webp" medium="image" type="image/webp" width="540" height="540"/>
-      <media:thumbnail url="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/CellGemma-V2.max-600x600.format-webp.webp"/>
-      <content:encoded><![CDATA[<p><img src="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/CellGemma-V2.max-600x600.format-webp.webp" alt=""></p><p>CellGemma 可預測人體細胞對候選治療的反應，協助研究人員優先評估癌症治療策略。</p>]]></content:encoded>
     </item>
     <item>
       <title>介紹 MedGemma 2：我們最先進的醫療保健開放模型</title>
@@ -367,6 +352,42 @@
       <content:encoded><![CDATA[<p><img src="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/V3_Hero_Image.max-600x600.format-webp.webp" alt=""></p><p>開發者可以使用 MedGemma 2——我們最先進的健康 AI 開放模型——來為伺服器或離線裝置打造臨床工具。</p>]]></content:encoded>
     </item>
     <item>
+      <title>CellGemma：預測細胞反應，協助加速癌症研究</title>
+      <link>https://blog.google/innovation-and-ai/models-and-research/google-deepmind/cellgemma/</link>
+      <guid isPermaLink="false">https://blog.google/innovation-and-ai/models-and-research/google-deepmind/cellgemma/</guid>
+      <pubDate>Tue, 01 Dec 2026 17:00:00 GMT</pubDate>
+      <source url="https://blog.google/rss/">The Keyword</source>
+      <dc:creator>The Keyword</dc:creator>
+      <description>CellGemma 可預測人體細胞對候選治療的反應，協助研究人員優先評估癌症治療策略。</description>
+      <media:content url="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/CellGemma-V2.max-600x600.format-webp.webp" medium="image" type="image/webp" width="540" height="540"/>
+      <media:thumbnail url="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/CellGemma-V2.max-600x600.format-webp.webp"/>
+      <content:encoded><![CDATA[<p><img src="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/CellGemma-V2.max-600x600.format-webp.webp" alt=""></p><p>CellGemma 可預測人體細胞對候選治療的反應，協助研究人員優先評估癌症治療策略。</p>]]></content:encoded>
+    </item>
+    <item>
+      <title>YouTube 2026 年度榜單出爐</title>
+      <link>https://blog.google/products-and-platforms/products/youtube/youtube-top-trends-creators-songs-2026/</link>
+      <guid isPermaLink="false">https://blog.google/products-and-platforms/products/youtube/youtube-top-trends-creators-songs-2026/</guid>
+      <pubDate>Tue, 01 Dec 2026 17:00:00 GMT</pubDate>
+      <source url="https://blog.google/rss/">The Keyword</source>
+      <dc:creator>The Keyword</dc:creator>
+      <description>YouTube 2026 年度榜單聚焦 Grand Theft Auto VI 和 The Backrooms 等熱門趨勢。在這裡查看完整的創作者與歌曲排名。</description>
+      <media:content url="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/EOY2026-Thumbnails_Desktop.max-600x600.format-webp.webp" medium="image" type="image/webp" width="540" height="540"/>
+      <media:thumbnail url="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/EOY2026-Thumbnails_Desktop.max-600x600.format-webp.webp"/>
+      <content:encoded><![CDATA[<p><img src="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/EOY2026-Thumbnails_Desktop.max-600x600.format-webp.webp" alt=""></p><p>YouTube 2026 年度榜單聚焦 Grand Theft Auto VI 和 The Backrooms 等熱門趨勢。在這裡查看完整的創作者與歌曲排名。</p>]]></content:encoded>
+    </item>
+    <item>
+      <title>回顧你在 YouTube 的這一年</title>
+      <link>https://blog.google/products-and-platforms/products/youtube/youtube-recap-2026/</link>
+      <guid isPermaLink="false">https://blog.google/products-and-platforms/products/youtube/youtube-recap-2026/</guid>
+      <pubDate>Tue, 01 Dec 2026 17:00:00 GMT</pubDate>
+      <source url="https://blog.google/rss/">The Keyword</source>
+      <dc:creator>The Keyword</dc:creator>
+      <description>探索你的 2026 YouTube Recap，查看你最喜愛的創作者和觀看習慣的個人化回顧。查看你的年度回顧並取得詳細資訊。</description>
+      <media:content url="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Cover_-_Screens_Only_-_White_-_.max-600x600.format-webp.webp" medium="image" type="image/webp" width="540" height="540"/>
+      <media:thumbnail url="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Cover_-_Screens_Only_-_White_-_.max-600x600.format-webp.webp"/>
+      <content:encoded><![CDATA[<p><img src="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Cover_-_Screens_Only_-_White_-_.max-600x600.format-webp.webp" alt=""></p><p>探索你的 2026 YouTube Recap，查看你最喜愛的創作者和觀看習慣的個人化回顧。查看你的年度回顧並取得詳細資訊。</p>]]></content:encoded>
+    </item>
+    <item>
       <title>4 位藝術家首度發表我們第一屆 Dataland 駐村計畫的作品</title>
       <link>https://blog.google/company-news/outreach-and-initiatives/arts-culture/dataland-ai-artist-residency-plus-ultra/</link>
       <guid isPermaLink="false">https://blog.google/company-news/outreach-and-initiatives/arts-culture/dataland-ai-artist-residency-plus-ultra/</guid>
@@ -377,6 +398,18 @@
       <media:content url="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/00_Hero_Video_Thumbnail_2096x11.max-600x600.format-webp.webp" medium="image" type="image/webp" width="540" height="540"/>
       <media:thumbnail url="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/00_Hero_Video_Thumbnail_2096x11.max-600x600.format-webp.webp"/>
       <content:encoded><![CDATA[<p><img src="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/00_Hero_Video_Thumbnail_2096x11.max-600x600.format-webp.webp" alt=""></p><p>4 位藝術家在 DATALAND 的「Plus Ultra」發表全新藝術作品，這些作品是透過與 Google Arts &amp;amp; Culture 的 AI 駐村計畫創作而成。</p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Ask Family Link 讓家長監護設定管理更輕鬆</title>
+      <link>https://blog.google/innovation-and-ai/technology/families/ask-family-link-parental-controls/</link>
+      <guid isPermaLink="false">https://blog.google/innovation-and-ai/technology/families/ask-family-link-parental-controls/</guid>
+      <pubDate>Tue, 01 Dec 2026 17:00:00 GMT</pubDate>
+      <source url="https://blog.google/rss/">The Keyword</source>
+      <dc:creator>The Keyword</dc:creator>
+      <description>Ask Family Link 幫助家長管理控制項、了解孩子的螢幕使用時間，並只要透過提問就能取得量身打造的指引。</description>
+      <media:content url="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/AskFamilyLink_thumbnail.max-600x600.format-webp.webp" medium="image" type="image/webp" width="540" height="540"/>
+      <media:thumbnail url="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/AskFamilyLink_thumbnail.max-600x600.format-webp.webp"/>
+      <content:encoded><![CDATA[<p><img src="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/AskFamilyLink_thumbnail.max-600x600.format-webp.webp" alt=""></p><p>Ask Family Link 幫助家長管理控制項、了解孩子的螢幕使用時間，並只要透過提問就能取得量身打造的指引。</p>]]></content:encoded>
     </item>
     <item>
       <title>OpenAI 與 AWS 擴大合作夥伴關係，於 re:Invent 發表</title>
@@ -691,30 +724,6 @@ Instagram for TV Comes to India, Introducing New Ways to Watch Reels Together �
       <content:encoded><![CDATA[<p><img src="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/resized_Doodle.max-600x600.format-webp.webp" alt=""></p><p>Google 慶祝在哥倫比亞 15 週年，透過超過 100 萬美元的 Google.org 資金支持 AI 教育、中小企業、鄉村青年與災害救助。</p>]]></content:encoded>
     </item>
     <item>
-      <title>我們推出 Humanity’s First Exam 和一場 Kaggle 黑客松，來測試大型語言模型的可靠性。</title>
-      <link>https://blog.google/innovation-and-ai/models-and-research/google-deepmind/humanitys-first-exam/</link>
-      <guid isPermaLink="false">https://blog.google/innovation-and-ai/models-and-research/google-deepmind/humanitys-first-exam/</guid>
-      <pubDate>Tue, 24 Nov 2026 19:30:00 GMT</pubDate>
-      <source url="https://blog.google/rss/">The Keyword</source>
-      <dc:creator>The Keyword</dc:creator>
-      <description>Google 推出 Humanity’s First Exam，用 544 個提示詞來測試大型語言模型的可靠性。</description>
-      <media:content url="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Neon_Sign.max-600x600.format-webp.webp" medium="image" type="image/webp" width="540" height="540"/>
-      <media:thumbnail url="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Neon_Sign.max-600x600.format-webp.webp"/>
-      <content:encoded><![CDATA[<p><img src="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Neon_Sign.max-600x600.format-webp.webp" alt=""></p><p>Google 推出 Humanity’s First Exam，用 544 個提示詞來測試大型語言模型的可靠性。</p>]]></content:encoded>
-    </item>
-    <item>
-      <title>Gemini 如何為金州勇士隊的組織和球迷帶來改變。</title>
-      <link>https://blog.google/products-and-platforms/products/gemini/gemini-golden-state/</link>
-      <guid isPermaLink="false">https://blog.google/products-and-platforms/products/gemini/gemini-golden-state/</guid>
-      <pubDate>Tue, 24 Nov 2026 16:00:00 GMT</pubDate>
-      <source url="https://blog.google/rss/">The Keyword</source>
-      <dc:creator>The Keyword</dc:creator>
-      <description>Google Gemini 與金州勇士隊合作，為 Warriors、Valkyries 和 Chase Center 提供球迷體驗與營運支援。請看新聞。</description>
-      <media:content url="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Google_Gemini_1.max-600x600.format-webp.webp" medium="image" type="image/webp" width="540" height="540"/>
-      <media:thumbnail url="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Google_Gemini_1.max-600x600.format-webp.webp"/>
-      <content:encoded><![CDATA[<p><img src="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Google_Gemini_1.max-600x600.format-webp.webp" alt=""></p><p>Google Gemini 與金州勇士隊合作，為 Warriors、Valkyries 和 Chase Center 提供球迷體驗與營運支援。請看新聞。</p>]]></content:encoded>
-    </item>
-    <item>
       <title>GPT-6 模型展現內在蛋白質設計能力</title>
       <link>https://openai.com/index/gpt-6-models-demonstrate-intrinsic-protein-design-capabilities</link>
       <guid isPermaLink="false">https://openai.com/index/gpt-6-models-demonstrate-intrinsic-protein-design-capabilities</guid>
@@ -890,24 +899,6 @@ Instagram for TV Comes to India, Introducing New Ways to Watch Reels Together �
       <description>了解 OpenAI 如何打造 Performance Factory，這是一套由 Codex 驅動的工作流程系統，能找出並修正效能問題，協助維持 ChatGPT 的速度。</description>
     </item>
     <item>
-      <title>開始使用 Daybreak Blue</title>
-      <link>https://openai.com/business/learn/daybreak-blue-onboarding-demo</link>
-      <guid isPermaLink="false">https://openai.com/business/learn/daybreak-blue-onboarding-demo</guid>
-      <pubDate>Thu, 19 Nov 2026 00:00:00 GMT</pubDate>
-      <source url="https://openai.com/news/rss.xml">OpenAI News</source>
-      <dc:creator>OpenAI News</dc:creator>
-      <description>觀看 Daybreak Blue 的入門導覽，深入了解設定體驗以及如何開始使用。</description>
-    </item>
-    <item>
-      <title>部署 Daybreak Red</title>
-      <link>https://openai.com/business/learn/deploying-daybreak-red</link>
-      <guid isPermaLink="false">https://openai.com/business/learn/deploying-daybreak-red</guid>
-      <pubDate>Thu, 19 Nov 2026 00:00:00 GMT</pubDate>
-      <source url="https://openai.com/news/rss.xml">OpenAI News</source>
-      <dc:creator>OpenAI News</dc:creator>
-      <description>探索 Daybreak Red 的監督式安全調查參考架構，包括安全控制、設定和監控。</description>
-    </item>
-    <item>
       <title>探索 Codex 安全外掛</title>
       <link>https://openai.com/business/learn/codex-security-plugin-demo</link>
       <guid isPermaLink="false">https://openai.com/business/learn/codex-security-plugin-demo</guid>
@@ -924,6 +915,24 @@ Instagram for TV Comes to India, Introducing New Ways to Watch Reels Together �
       <source url="https://openai.com/news/rss.xml">OpenAI News</source>
       <dc:creator>OpenAI News</dc:creator>
       <description>觀看 PR 掃描的導覽，看看簡報者如何在 pull request 工作流程中檢視掃描結果。</description>
+    </item>
+    <item>
+      <title>開始使用 Daybreak Blue</title>
+      <link>https://openai.com/business/learn/daybreak-blue-onboarding-demo</link>
+      <guid isPermaLink="false">https://openai.com/business/learn/daybreak-blue-onboarding-demo</guid>
+      <pubDate>Thu, 19 Nov 2026 00:00:00 GMT</pubDate>
+      <source url="https://openai.com/news/rss.xml">OpenAI News</source>
+      <dc:creator>OpenAI News</dc:creator>
+      <description>觀看 Daybreak Blue 的入門導覽，深入了解設定體驗以及如何開始使用。</description>
+    </item>
+    <item>
+      <title>部署 Daybreak Red</title>
+      <link>https://openai.com/business/learn/deploying-daybreak-red</link>
+      <guid isPermaLink="false">https://openai.com/business/learn/deploying-daybreak-red</guid>
+      <pubDate>Thu, 19 Nov 2026 00:00:00 GMT</pubDate>
+      <source url="https://openai.com/news/rss.xml">OpenAI News</source>
+      <dc:creator>OpenAI News</dc:creator>
+      <description>探索 Daybreak Red 的監督式安全調查參考架構，包括安全控制、設定和監控。</description>
     </item>
     <item>
       <title>認識 2026 App Store Awards 入圍名單</title>
@@ -1857,15 +1866,6 @@ Instagram for TV Comes to India, Introducing New Ways to Watch Reels Together �
       <source url="https://openai.com/news/rss.xml">OpenAI News</source>
       <dc:creator>OpenAI News</dc:creator>
       <description>OpenAI 任命 Dan Driscoll，就國家安全現代化、網路韌性，以及與美國盟友合作的負責任 AI 提供建議。</description>
-    </item>
-    <item>
-      <title>讓網站更容易表達 AI 訓練偏好</title>
-      <link>https://openai.com/index/helping-websites-express-ai-training-preferences</link>
-      <guid isPermaLink="false">https://openai.com/index/helping-websites-express-ai-training-preferences</guid>
-      <pubDate>Fri, 30 Oct 2026 09:30:00 GMT</pubDate>
-      <source url="https://openai.com/news/rss.xml">OpenAI News</source>
-      <dc:creator>OpenAI News</dc:creator>
-      <description>OpenAI 將遵循共享的 robots.txt 訊號，協助網站營運者向加入的供應商傳達其 AI 訓練偏好。</description>
     </item>
     <item>
       <title>Apple 發表搭載 PROLED XDR 顯示器的突破性 MacBook Pro</title>
