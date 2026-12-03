@@ -5,7 +5,7 @@
     <link>https://zhis-dylan.github.io/rss-t/translated.xml</link>
     <description>多來源 RSS 的繁體中文（台灣）翻譯</description>
     <language>zh-TW</language>
-    <lastBuildDate>Thu, 03 Dec 2026 21:30:38 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 03 Dec 2026 21:45:47 GMT</lastBuildDate>
     <item>
       <title>Googlebook 的 12 月更新讓整理、多工處理和遊戲更簡單。</title>
       <link>https://blog.google/products-and-platforms/devices/googlebook/december-2026-update/</link>
@@ -121,6 +121,15 @@
       <source url="https://www.apple.com/newsroom/rss-feed.rss">Apple Newsroom</source>
       <dc:creator>Apple Newsroom</dc:creator>
       <description>Apple 今日宣布 2026 App Store Awards 得主，表彰 17 款出色的 app 和遊戲，這些作品提升了使用者體驗。</description>
+    </item>
+    <item>
+      <title>支持美國政府對後量子密碼學的指引</title>
+      <link>https://blog.google/innovation-and-ai/technology/safety-security/post-quantum-cryptography-statement/</link>
+      <guid isPermaLink="false">https://blog.google/innovation-and-ai/technology/safety-security/post-quantum-cryptography-statement/</guid>
+      <pubDate>Thu, 03 Dec 2026 12:54:00 GMT</pubDate>
+      <source url="https://blog.google/rss/">The Keyword</source>
+      <dc:creator>The Keyword</dc:creator>
+      <description>我們很早就說過，組織越早切換到後量子密碼學，就會越安全。自 2015 年以來，我們一直在倡導這項轉變——而且我們加快…</description>
     </item>
     <item>
       <title>我們如何衡量對齊</title>
@@ -630,18 +639,6 @@
       <media:content url="https://iprsoftwaremedia.com/219/files/202612/262fd466b8485e1baa8eeeba2a42a8ff/6b0e5f743d6332d4ffd60cd8_nvidia-infra-across-industries/nvidia-infra-across-industries_thmb.jpg?v=ad979ad6-2f5d-42c7-8069-42a7a0628261" medium="image" type="image/jpeg"/>
       <media:thumbnail url="https://iprsoftwaremedia.com/219/files/202612/262fd466b8485e1baa8eeeba2a42a8ff/6b0e5f743d6332d4ffd60cd8_nvidia-infra-across-industries/nvidia-infra-across-industries_thmb.jpg?v=ad979ad6-2f5d-42c7-8069-42a7a0628261"/>
       <content:encoded><![CDATA[<p><img src="https://iprsoftwaremedia.com/219/files/202612/262fd466b8485e1baa8eeeba2a42a8ff/6b0e5f743d6332d4ffd60cd8_nvidia-infra-across-industries/nvidia-infra-across-industries_thmb.jpg?v=ad979ad6-2f5d-42c7-8069-42a7a0628261" alt=""></p><p>新聞摘要：NVIDIA 與能源領袖運用 NVIDIA DSX AI Factory Platform 推進電網彈性，協助 AI 工廠依電網條件調整用電需求，同時新的 NVIDIA 軟體 ...</p>]]></content:encoded>
-    </item>
-    <item>
-      <title>今年的 Black Friday 趨勢顯示人們如何購物</title>
-      <link>https://blog.google/products-and-platforms/products/shopping/black-friday-trends-2026/</link>
-      <guid isPermaLink="false">https://blog.google/products-and-platforms/products/shopping/black-friday-trends-2026/</guid>
-      <pubDate>Mon, 30 Nov 2026 19:00:00 GMT</pubDate>
-      <source url="https://blog.google/rss/">The Keyword</source>
-      <dc:creator>The Keyword</dc:creator>
-      <description>今年的 Black Friday 趨勢顯示購物者如何使用 AI 來研究、比較並找到禮物。</description>
-      <media:content url="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Black_Friday_Shopping_Trends_he.max-600x600.format-webp_KTGGV9r.webp" medium="image" type="image/webp" width="540" height="540"/>
-      <media:thumbnail url="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Black_Friday_Shopping_Trends_he.max-600x600.format-webp_KTGGV9r.webp"/>
-      <content:encoded><![CDATA[<p><img src="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Black_Friday_Shopping_Trends_he.max-600x600.format-webp_KTGGV9r.webp" alt=""></p><p>今年的 Black Friday 趨勢顯示購物者如何使用 AI 來研究、比較並找到禮物。</p>]]></content:encoded>
     </item>
     <item>
       <title>Apple Podcasts 公布 2026 年度熱門節目，並推出 Replay</title>
