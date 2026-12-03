@@ -5,7 +5,19 @@
     <link>https://zhis-dylan.github.io/rss-t/translated.xml</link>
     <description>多來源 RSS 的繁體中文（台灣）翻譯</description>
     <language>zh-TW</language>
-    <lastBuildDate>Thu, 03 Dec 2026 17:43:33 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 03 Dec 2026 17:58:48 GMT</lastBuildDate>
+    <item>
+      <title>NVIDIA 的 Sam Stanwyck：超級智慧、模擬與錯誤更正突破加速量子時間表</title>
+      <link>https://blogs.nvidia.com/blog/gtc-washington-dc-2026-sam-stanwyck-quantum/</link>
+      <guid isPermaLink="false">https://blogs.nvidia.com/blog/gtc-washington-dc-2026-sam-stanwyck-quantum/</guid>
+      <pubDate>Thu, 03 Dec 2026 17:43:50 GMT</pubDate>
+      <source url="https://nvidianews.nvidia.com/rss.xml">NVIDIA Newsroom</source>
+      <dc:creator>NVIDIA Newsroom</dc:creator>
+      <description>加速運算正幫助縮小當今量子處理器與能解決某些科學最棘手問題的機器之間的差距。在週三於華盛頓特區舉行的 NVIDIA GTC 上，NVIDIA 量子產品總監 Sam Stanwyck 概述了兩個面向的進展：更快打造更好的量子硬體，以及降低化學等應用所需的資源， […]</description>
+      <media:content url="https://iprsoftwaremedia.com/219/files/202612/cb4e829406f54ea3a66e7e736d8a2312/6b11aa6f3d633296e3b0f1e9_Stanwyck-Quantum_1920x1080-842x450/Stanwyck-Quantum_1920x1080-842x450_thmb.jpg?v=050fc54b-d0b1-4c91-b301-2bf8a96a1d6f" medium="image" type="image/png"/>
+      <media:thumbnail url="https://iprsoftwaremedia.com/219/files/202612/cb4e829406f54ea3a66e7e736d8a2312/6b11aa6f3d633296e3b0f1e9_Stanwyck-Quantum_1920x1080-842x450/Stanwyck-Quantum_1920x1080-842x450_thmb.jpg?v=050fc54b-d0b1-4c91-b301-2bf8a96a1d6f"/>
+      <content:encoded><![CDATA[<p><img src="https://iprsoftwaremedia.com/219/files/202612/cb4e829406f54ea3a66e7e736d8a2312/6b11aa6f3d633296e3b0f1e9_Stanwyck-Quantum_1920x1080-842x450/Stanwyck-Quantum_1920x1080-842x450_thmb.jpg?v=050fc54b-d0b1-4c91-b301-2bf8a96a1d6f" alt=""></p><p>加速運算正幫助縮小當今量子處理器與能解決某些科學最棘手問題的機器之間的差距。在週三於華盛頓特區舉行的 NVIDIA GTC 上，NVIDIA 量子產品總監 Sam Stanwyck 概述了兩個面向的進展：更快打造更好的量子硬體，以及降低化學等應用所需的資源， […]</p>]]></content:encoded>
+    </item>
     <item>
       <title>Messenger Kids 的新更新：讓家長享有更簡單的體驗與更多控制權</title>
       <link>https://about.fb.com/news/2026/12/new-updates-to-messenger-kids-more-control-for-parents/</link>
@@ -540,18 +552,6 @@
       <media:content url="https://iprsoftwaremedia.com/219/files/202612/262fd466b8485e1baa8eeeba2a42a8ff/6b0e5f743d6332d4ffd60cd8_nvidia-infra-across-industries/nvidia-infra-across-industries_thmb.jpg?v=ad979ad6-2f5d-42c7-8069-42a7a0628261" medium="image" type="image/jpeg"/>
       <media:thumbnail url="https://iprsoftwaremedia.com/219/files/202612/262fd466b8485e1baa8eeeba2a42a8ff/6b0e5f743d6332d4ffd60cd8_nvidia-infra-across-industries/nvidia-infra-across-industries_thmb.jpg?v=ad979ad6-2f5d-42c7-8069-42a7a0628261"/>
       <content:encoded><![CDATA[<p><img src="https://iprsoftwaremedia.com/219/files/202612/262fd466b8485e1baa8eeeba2a42a8ff/6b0e5f743d6332d4ffd60cd8_nvidia-infra-across-industries/nvidia-infra-across-industries_thmb.jpg?v=ad979ad6-2f5d-42c7-8069-42a7a0628261" alt=""></p><p>新聞摘要：NVIDIA 與能源領袖運用 NVIDIA DSX AI Factory Platform 推進電網彈性，協助 AI 工廠依電網條件調整用電需求，同時新的 NVIDIA 軟體 ...</p>]]></content:encoded>
-    </item>
-    <item>
-      <title>NVIDIA 開放模型推進企業與產業的前沿</title>
-      <link>https://nvidianews.nvidia.com/news/nvidia-open-models-advance-frontier-for-enterprises-and-industries</link>
-      <guid isPermaLink="false">https://nvidianews.nvidia.com/news/nvidia-open-models-advance-frontier-for-enterprises-and-industries</guid>
-      <pubDate>Tue, 01 Dec 2026 10:00:00 GMT</pubDate>
-      <source url="https://nvidianews.nvidia.com/rss.xml">NVIDIA Newsroom</source>
-      <dc:creator>NVIDIA Newsroom</dc:creator>
-      <description>新聞摘要：NVIDIA 今日宣布新的開放模型與工具，以推動美國在幾乎每個領域的技術領導地位，包括企業平台、金融服務、機器人、自駕車與醫療保健。</description>
-      <media:content url="https://iprsoftwaremedia.com/219/files/202612/4675fc555fffcc7bf49f870141a3d4ba/6b0e50c13d6332c539d60ca4_NVIDIA%20Open%20Models%20Advance%20Frontier/NVIDIA%20Open%20Models%20Advance%20Frontier_thmb.png?v=1dca3b34-ef04-401b-9c1d-1c06b4f4ae50" medium="image" type="image/png"/>
-      <media:thumbnail url="https://iprsoftwaremedia.com/219/files/202612/4675fc555fffcc7bf49f870141a3d4ba/6b0e50c13d6332c539d60ca4_NVIDIA%20Open%20Models%20Advance%20Frontier/NVIDIA%20Open%20Models%20Advance%20Frontier_thmb.png?v=1dca3b34-ef04-401b-9c1d-1c06b4f4ae50"/>
-      <content:encoded><![CDATA[<p><img src="https://iprsoftwaremedia.com/219/files/202612/4675fc555fffcc7bf49f870141a3d4ba/6b0e50c13d6332c539d60ca4_NVIDIA%20Open%20Models%20Advance%20Frontier/NVIDIA%20Open%20Models%20Advance%20Frontier_thmb.png?v=1dca3b34-ef04-401b-9c1d-1c06b4f4ae50" alt=""></p><p>新聞摘要：NVIDIA 今日宣布新的開放模型與工具，以推動美國在幾乎每個領域的技術領導地位，包括企業平台、金融服務、機器人、自駕車與醫療保健。</p>]]></content:encoded>
     </item>
     <item>
       <title>今年的 Black Friday 趨勢顯示人們如何購物</title>
