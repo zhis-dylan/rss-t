@@ -5,7 +5,7 @@
     <link>https://zhis-dylan.github.io/rss-t/translated.xml</link>
     <description>多來源 RSS 的繁體中文（台灣）翻譯</description>
     <language>zh-TW</language>
-    <lastBuildDate>Thu, 03 Dec 2026 20:15:03 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 03 Dec 2026 20:30:12 GMT</lastBuildDate>
     <item>
       <title>Googlebook 的 12 月更新讓整理、多工處理和遊戲更簡單。</title>
       <link>https://blog.google/products-and-platforms/devices/googlebook/december-2026-update/</link>
@@ -130,6 +130,18 @@
       <source url="https://openai.com/news/rss.xml">OpenAI News</source>
       <dc:creator>OpenAI News</dc:creator>
       <description>我們透過靜態評估、訓練與部署期間的監控，以及對抗性稽核來衡量對齊。我們解釋每種方法能揭示什麼，以及它的不足之處。</description>
+    </item>
+    <item>
+      <title>透過 YouTube Insights 掌握文化趨勢，走在前面。</title>
+      <link>https://blog.google/products/ads-commerce/youtube-insights-launch/</link>
+      <guid isPermaLink="false">https://blog.google/products/ads-commerce/youtube-insights-launch/</guid>
+      <pubDate>Thu, 03 Dec 2026 09:26:00 GMT</pubDate>
+      <source url="https://blog.google/rss/">The Keyword</source>
+      <dc:creator>The Keyword</dc:creator>
+      <description>使用 YouTube Insights 挖掘即時熱門內容、創作者、產品和指標——這是 Insights Finder 的進化版。</description>
+      <media:content url="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/YT_Insights_Social_Share.max-600x600.format-webp.webp" medium="image" type="image/webp" width="540" height="540"/>
+      <media:thumbnail url="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/YT_Insights_Social_Share.max-600x600.format-webp.webp"/>
+      <content:encoded><![CDATA[<p><img src="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/YT_Insights_Social_Share.max-600x600.format-webp.webp" alt=""></p><p>使用 YouTube Insights 挖掘即時熱門內容、創作者、產品和指標——這是 Insights Finder 的進化版。</p>]]></content:encoded>
     </item>
     <item>
       <title>Pillsbury 正在重新思考如何讓大家取得其集體法律知識</title>
@@ -630,18 +642,6 @@
       <media:content url="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Black_Friday_Shopping_Trends_he.max-600x600.format-webp_KTGGV9r.webp" medium="image" type="image/webp" width="540" height="540"/>
       <media:thumbnail url="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Black_Friday_Shopping_Trends_he.max-600x600.format-webp_KTGGV9r.webp"/>
       <content:encoded><![CDATA[<p><img src="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Black_Friday_Shopping_Trends_he.max-600x600.format-webp_KTGGV9r.webp" alt=""></p><p>今年的 Black Friday 趨勢顯示購物者如何使用 AI 來研究、比較並找到禮物。</p>]]></content:encoded>
-    </item>
-    <item>
-      <title>代理如何重塑軟體工程</title>
-      <link>https://blog.google/innovation-and-ai/technology/developers-tools/google-antigravity-varun-mohan/</link>
-      <guid isPermaLink="false">https://blog.google/innovation-and-ai/technology/developers-tools/google-antigravity-varun-mohan/</guid>
-      <pubDate>Mon, 30 Nov 2026 17:00:00 GMT</pubDate>
-      <source url="https://blog.google/rss/">The Keyword</source>
-      <dc:creator>The Keyword</dc:creator>
-      <description>Google Antigravity 負責人 Varun Mohan 分享自主代理和 Gemini 4 如何重塑日常軟體工程。</description>
-      <media:content url="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Varun_Antigravity_Hero_2784x156.max-600x600.format-webp.webp" medium="image" type="image/webp" width="540" height="540"/>
-      <media:thumbnail url="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Varun_Antigravity_Hero_2784x156.max-600x600.format-webp.webp"/>
-      <content:encoded><![CDATA[<p><img src="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Varun_Antigravity_Hero_2784x156.max-600x600.format-webp.webp" alt=""></p><p>Google Antigravity 負責人 Varun Mohan 分享自主代理和 Gemini 4 如何重塑日常軟體工程。</p>]]></content:encoded>
     </item>
     <item>
       <title>Apple Podcasts 公布 2026 年度熱門節目，並推出 Replay</title>
