@@ -5,7 +5,19 @@
     <link>https://zhis-dylan.github.io/rss-t/translated.xml</link>
     <description>多來源 RSS 的繁體中文（台灣）翻譯</description>
     <language>zh-TW</language>
-    <lastBuildDate>Thu, 03 Dec 2026 15:57:27 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 03 Dec 2026 16:12:38 GMT</lastBuildDate>
+    <item>
+      <title>NVIDIA 的 Rory Kelleher：在醫療保健領域，AI 代理走向病床邊與實驗台</title>
+      <link>https://blogs.nvidia.com/blog/gtc-washington-dc-2026-rory-kelleher-healthcare/</link>
+      <guid isPermaLink="false">https://blogs.nvidia.com/blog/gtc-washington-dc-2026-rory-kelleher-healthcare/</guid>
+      <pubDate>Thu, 03 Dec 2026 16:00:33 GMT</pubDate>
+      <source url="https://nvidianews.nvidia.com/rss.xml">NVIDIA Newsroom</source>
+      <dc:creator>NVIDIA Newsroom</dc:creator>
+      <description>在全球預計到 2030 年將面臨 1,100 萬名醫療保健工作者短缺之際，超級智慧可以幫助為每位病患提供更多照護與更多突破，NVIDIA 的 Rory Kelleher 週三在 NVIDIA GTC Washington, D.C. 的醫療保健焦點場次中表示。Kelleher 為資深總監暨全球業務主管 […]</description>
+      <media:content url="https://iprsoftwaremedia.com/219/files/202612/45114b30abf841cfe9acd7b221a90d20/6b1192793d633222cea968db_Virtual-Nursing-21-842x450/Virtual-Nursing-21-842x450_thmb.jpg?v=10a00aa0-58db-4255-ba05-b7d013417b98" medium="image" type="image/jpeg"/>
+      <media:thumbnail url="https://iprsoftwaremedia.com/219/files/202612/45114b30abf841cfe9acd7b221a90d20/6b1192793d633222cea968db_Virtual-Nursing-21-842x450/Virtual-Nursing-21-842x450_thmb.jpg?v=10a00aa0-58db-4255-ba05-b7d013417b98"/>
+      <content:encoded><![CDATA[<p><img src="https://iprsoftwaremedia.com/219/files/202612/45114b30abf841cfe9acd7b221a90d20/6b1192793d633222cea968db_Virtual-Nursing-21-842x450/Virtual-Nursing-21-842x450_thmb.jpg?v=10a00aa0-58db-4255-ba05-b7d013417b98" alt=""></p><p>在全球預計到 2030 年將面臨 1,100 萬名醫療保健工作者短缺之際，超級智慧可以幫助為每位病患提供更多照護與更多突破，NVIDIA 的 Rory Kelleher 週三在 NVIDIA GTC Washington, D.C. 的醫療保健焦點場次中表示。Kelleher 為資深總監暨全球業務主管 […]</p>]]></content:encoded>
+    </item>
     <item>
       <title>認識 Muse Charm，第一款專為你的 Muse 打造的裝置</title>
       <link>https://about.fb.com/news/2026/12/meet-muse-charm-the-on-the-go-device-made-just-for-your-muse/</link>
@@ -515,18 +527,6 @@
       <media:content url="https://iprsoftwaremedia.com/219/files/202612/4675fc555fffcc7bf49f870141a3d4ba/6b0e50c13d6332c539d60ca4_NVIDIA%20Open%20Models%20Advance%20Frontier/NVIDIA%20Open%20Models%20Advance%20Frontier_thmb.png?v=1dca3b34-ef04-401b-9c1d-1c06b4f4ae50" medium="image" type="image/png"/>
       <media:thumbnail url="https://iprsoftwaremedia.com/219/files/202612/4675fc555fffcc7bf49f870141a3d4ba/6b0e50c13d6332c539d60ca4_NVIDIA%20Open%20Models%20Advance%20Frontier/NVIDIA%20Open%20Models%20Advance%20Frontier_thmb.png?v=1dca3b34-ef04-401b-9c1d-1c06b4f4ae50"/>
       <content:encoded><![CDATA[<p><img src="https://iprsoftwaremedia.com/219/files/202612/4675fc555fffcc7bf49f870141a3d4ba/6b0e50c13d6332c539d60ca4_NVIDIA%20Open%20Models%20Advance%20Frontier/NVIDIA%20Open%20Models%20Advance%20Frontier_thmb.png?v=1dca3b34-ef04-401b-9c1d-1c06b4f4ae50" alt=""></p><p>新聞摘要：NVIDIA 今日宣布新的開放模型與工具，以推動美國在幾乎每個領域的技術領導地位，包括企業平台、金融服務、機器人、自駕車與醫療保健。</p>]]></content:encoded>
-    </item>
-    <item>
-      <title>NVIDIA 與 SpaceX 合作推出 Vera Rubin NVL72 太空運算平台</title>
-      <link>https://nvidianews.nvidia.com/news/nvidia-launches-vera-rubin-nvl72-space-computing-platform-in-partnership-with-spacex</link>
-      <guid isPermaLink="false">https://nvidianews.nvidia.com/news/nvidia-launches-vera-rubin-nvl72-space-computing-platform-in-partnership-with-spacex</guid>
-      <pubDate>Tue, 01 Dec 2026 10:00:00 GMT</pubDate>
-      <source url="https://nvidianews.nvidia.com/rss.xml">NVIDIA Newsroom</source>
-      <dc:creator>NVIDIA Newsroom</dc:creator>
-      <description>NVIDIA 今日宣布 NVIDIA Space Computing，這是一個全堆疊加速運算平台，搭載 NVIDIA Kyber Galaxy AI 基礎設施，用於軌道資料中心。</description>
-      <media:content url="https://iprsoftwaremedia.com/219/files/202612/bd05cc4e817ccfe056c19e5fff2b369d/6b0e5be53d6332aeb6d60bf9_nvidia-space-computing-1600x900/nvidia-space-computing-1600x900_thmb.jpg?v=f38c28f4-b922-4adf-b4e0-832b17c2ffcf" medium="image" type="image/jpeg"/>
-      <media:thumbnail url="https://iprsoftwaremedia.com/219/files/202612/bd05cc4e817ccfe056c19e5fff2b369d/6b0e5be53d6332aeb6d60bf9_nvidia-space-computing-1600x900/nvidia-space-computing-1600x900_thmb.jpg?v=f38c28f4-b922-4adf-b4e0-832b17c2ffcf"/>
-      <content:encoded><![CDATA[<p><img src="https://iprsoftwaremedia.com/219/files/202612/bd05cc4e817ccfe056c19e5fff2b369d/6b0e5be53d6332aeb6d60bf9_nvidia-space-computing-1600x900/nvidia-space-computing-1600x900_thmb.jpg?v=f38c28f4-b922-4adf-b4e0-832b17c2ffcf" alt=""></p><p>NVIDIA 今日宣布 NVIDIA Space Computing，這是一個全堆疊加速運算平台，搭載 NVIDIA Kyber Galaxy AI 基礎設施，用於軌道資料中心。</p>]]></content:encoded>
     </item>
     <item>
       <title>今年的 Black Friday 趨勢顯示人們如何購物</title>
