@@ -5,7 +5,7 @@
     <link>https://zhis-dylan.github.io/rss-t/translated.xml</link>
     <description>多來源 RSS 的繁體中文（台灣）翻譯</description>
     <language>zh-TW</language>
-    <lastBuildDate>Thu, 03 Dec 2026 18:44:20 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 03 Dec 2026 18:59:29 GMT</lastBuildDate>
     <item>
       <title>Googlebook 的 12 月更新讓整理、多工處理和遊戲更簡單。</title>
       <link>https://blog.google/products-and-platforms/devices/googlebook/december-2026-update/</link>
@@ -100,6 +100,18 @@
       <source url="https://openai.com/news/rss.xml">OpenAI News</source>
       <dc:creator>OpenAI News</dc:creator>
       <description>NightFalcon 結合 Intuit 的商務脈絡與 OpenAI 的網路安全能力，自動化調查並引導修復。</description>
+    </item>
+    <item>
+      <title>3 個 Gemini 節慶趨勢——以及可試用的提示詞</title>
+      <link>https://blog.google/innovation-and-ai/products/gemini-app/holiday-trends-tips-prompts-2026/</link>
+      <guid isPermaLink="false">https://blog.google/innovation-and-ai/products/gemini-app/holiday-trends-tips-prompts-2026/</guid>
+      <pubDate>Thu, 03 Dec 2026 14:00:00 GMT</pubDate>
+      <source url="https://blog.google/rss/">The Keyword</source>
+      <dc:creator>The Keyword</dc:creator>
+      <description>看看 Gemini 趨勢揭示了 2026 年節慶送禮購物、旅遊計畫和廚房替換的情況——以及可試用的提示詞。</description>
+      <media:content url="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Gemini_Holiday_Trends.max-600x600.format-webp.webp" medium="image" type="image/webp" width="540" height="540"/>
+      <media:thumbnail url="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Gemini_Holiday_Trends.max-600x600.format-webp.webp"/>
+      <content:encoded><![CDATA[<p><img src="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Gemini_Holiday_Trends.max-600x600.format-webp.webp" alt=""></p><p>看看 Gemini 趨勢揭示了 2026 年節慶送禮購物、旅遊計畫和廚房替換的情況——以及可試用的提示詞。</p>]]></content:encoded>
     </item>
     <item>
       <title>Apple 公布 2026 App Store Awards 得主</title>
@@ -304,6 +316,18 @@
       <content:encoded><![CDATA[<p><img src="https://iprsoftwaremedia.com/219/files/202612/155059a8f057ef27a199f3fe0029307b/6b0f469c3d6332d67f779953_26gtc-dc-dc61119-rrb-NVIDIAs-Full-Stack-Platform-Accelerating-U.S.-Innovation-Industry-and-Economic-Growth-DEB36301-842x450/26gtc-dc-dc61119-rrb-NVIDIAs-Full-Stack-Platform-Accelerating-U.S.-Innovation-Industry-and-Economic-Growth-DEB36301-842x450_thmb.jpg?v=cdd5f3b8-09f5-4805-b4e5-09ada3a489ad" alt=""></p><p>NVIDIA 將於明年把其 Vera Rubin 超級電腦送入軌道，NVIDIA 的 Ian Buck 週二在 GTC Washington, D.C. 表示。Buck 發表了 NVIDIA Kyber Galaxy，這是一套與 SpaceX 共同為軌道運算重新設計的完整 Vera Rubin NVL72 系統，將於 2027 年發射。身兼超大規模與高效能運算副總裁的 Buck，在一場直播的焦點場次中發言，內容節錄於 […]</p>]]></content:encoded>
     </item>
     <item>
+      <title>用 Google 相簿將日常片段製作成精緻影片。</title>
+      <link>https://blog.google/products-and-platforms/products/photos/google-photos-video-maker/</link>
+      <guid isPermaLink="false">https://blog.google/products-and-platforms/products/photos/google-photos-video-maker/</guid>
+      <pubDate>Tue, 01 Dec 2026 19:00:00 GMT</pubDate>
+      <source url="https://blog.google/rss/">The Keyword</source>
+      <dc:creator>The Keyword</dc:creator>
+      <description>使用 Google 相簿影片製作工具，將日常片段變成精緻的精彩影片。運用智慧節拍配對和精選範本，製作你的影片。</description>
+      <media:content url="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Social_share.max-600x600.format-webp.webp" medium="image" type="image/webp" width="540" height="540"/>
+      <media:thumbnail url="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Social_share.max-600x600.format-webp.webp"/>
+      <content:encoded><![CDATA[<p><img src="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Social_share.max-600x600.format-webp.webp" alt=""></p><p>使用 Google 相簿影片製作工具，將日常片段變成精緻的精彩影片。運用智慧節拍配對和精選範本，製作你的影片。</p>]]></content:encoded>
+    </item>
+    <item>
       <title>Android 17 12 月版的 4 項新更新</title>
       <link>https://blog.google/products-and-platforms/platforms/android/android-17-december-2026-release/</link>
       <guid isPermaLink="false">https://blog.google/products-and-platforms/platforms/android/android-17-december-2026-release/</guid>
@@ -326,18 +350,6 @@
       <media:content url="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Blog_VideoThumbnail_2096x1182.max-600x600.format-webp.webp" medium="image" type="image/webp" width="540" height="540"/>
       <media:thumbnail url="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Blog_VideoThumbnail_2096x1182.max-600x600.format-webp.webp"/>
       <content:encoded><![CDATA[<p><img src="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Blog_VideoThumbnail_2096x1182.max-600x600.format-webp.webp" alt=""></p><p>只要輕觸就能分享照片、製作精緻影片、用 3D 表情符號表達自我，還有更多功能。</p>]]></content:encoded>
-    </item>
-    <item>
-      <title>用 Google 相簿將日常片段製作成精緻影片。</title>
-      <link>https://blog.google/products-and-platforms/products/photos/google-photos-video-maker/</link>
-      <guid isPermaLink="false">https://blog.google/products-and-platforms/products/photos/google-photos-video-maker/</guid>
-      <pubDate>Tue, 01 Dec 2026 19:00:00 GMT</pubDate>
-      <source url="https://blog.google/rss/">The Keyword</source>
-      <dc:creator>The Keyword</dc:creator>
-      <description>使用 Google 相簿影片製作工具，將日常片段變成精緻的精彩影片。運用智慧節拍配對和精選範本，製作你的影片。</description>
-      <media:content url="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Social_share.max-600x600.format-webp.webp" medium="image" type="image/webp" width="540" height="540"/>
-      <media:thumbnail url="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Social_share.max-600x600.format-webp.webp"/>
-      <content:encoded><![CDATA[<p><img src="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Social_share.max-600x600.format-webp.webp" alt=""></p><p>使用 Google 相簿影片製作工具，將日常片段變成精緻的精彩影片。運用智慧節拍配對和精選範本，製作你的影片。</p>]]></content:encoded>
     </item>
     <item>
       <title>NVIDIA 與 AWS 在 Amazon EC2 上推出 Vera Rubin 正式可用版，推進 Agentic AI 與實體 AI</title>
@@ -364,16 +376,16 @@
       <content:encoded><![CDATA[<p><img src="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/V3_Hero_Image.max-600x600.format-webp.webp" alt=""></p><p>開發者可以使用 MedGemma 2——我們最先進的健康 AI 開放模型——來為伺服器或離線裝置打造臨床工具。</p>]]></content:encoded>
     </item>
     <item>
-      <title>回顧你在 YouTube 的這一年</title>
-      <link>https://blog.google/products-and-platforms/products/youtube/youtube-recap-2026/</link>
-      <guid isPermaLink="false">https://blog.google/products-and-platforms/products/youtube/youtube-recap-2026/</guid>
+      <title>CellGemma：預測細胞反應，協助加速癌症研究</title>
+      <link>https://blog.google/innovation-and-ai/models-and-research/google-deepmind/cellgemma/</link>
+      <guid isPermaLink="false">https://blog.google/innovation-and-ai/models-and-research/google-deepmind/cellgemma/</guid>
       <pubDate>Tue, 01 Dec 2026 17:00:00 GMT</pubDate>
       <source url="https://blog.google/rss/">The Keyword</source>
       <dc:creator>The Keyword</dc:creator>
-      <description>探索你的 2026 YouTube Recap，查看你最喜愛的創作者和觀看習慣的個人化回顧。查看你的年度回顧並取得詳細資訊。</description>
-      <media:content url="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Cover_-_Screens_Only_-_White_-_.max-600x600.format-webp.webp" medium="image" type="image/webp" width="540" height="540"/>
-      <media:thumbnail url="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Cover_-_Screens_Only_-_White_-_.max-600x600.format-webp.webp"/>
-      <content:encoded><![CDATA[<p><img src="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Cover_-_Screens_Only_-_White_-_.max-600x600.format-webp.webp" alt=""></p><p>探索你的 2026 YouTube Recap，查看你最喜愛的創作者和觀看習慣的個人化回顧。查看你的年度回顧並取得詳細資訊。</p>]]></content:encoded>
+      <description>CellGemma 可預測人體細胞對候選治療的反應，協助研究人員優先評估癌症治療策略。</description>
+      <media:content url="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/CellGemma-V2.max-600x600.format-webp.webp" medium="image" type="image/webp" width="540" height="540"/>
+      <media:thumbnail url="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/CellGemma-V2.max-600x600.format-webp.webp"/>
+      <content:encoded><![CDATA[<p><img src="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/CellGemma-V2.max-600x600.format-webp.webp" alt=""></p><p>CellGemma 可預測人體細胞對候選治療的反應，協助研究人員優先評估癌症治療策略。</p>]]></content:encoded>
     </item>
     <item>
       <title>YouTube 2026 年度榜單出爐</title>
@@ -388,16 +400,16 @@
       <content:encoded><![CDATA[<p><img src="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/EOY2026-Thumbnails_Desktop.max-600x600.format-webp.webp" alt=""></p><p>YouTube 2026 年度榜單聚焦 Grand Theft Auto VI 和 The Backrooms 等熱門趨勢。在這裡查看完整的創作者與歌曲排名。</p>]]></content:encoded>
     </item>
     <item>
-      <title>CellGemma：預測細胞反應，協助加速癌症研究</title>
-      <link>https://blog.google/innovation-and-ai/models-and-research/google-deepmind/cellgemma/</link>
-      <guid isPermaLink="false">https://blog.google/innovation-and-ai/models-and-research/google-deepmind/cellgemma/</guid>
+      <title>回顧你在 YouTube 的這一年</title>
+      <link>https://blog.google/products-and-platforms/products/youtube/youtube-recap-2026/</link>
+      <guid isPermaLink="false">https://blog.google/products-and-platforms/products/youtube/youtube-recap-2026/</guid>
       <pubDate>Tue, 01 Dec 2026 17:00:00 GMT</pubDate>
       <source url="https://blog.google/rss/">The Keyword</source>
       <dc:creator>The Keyword</dc:creator>
-      <description>CellGemma 可預測人體細胞對候選治療的反應，協助研究人員優先評估癌症治療策略。</description>
-      <media:content url="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/CellGemma-V2.max-600x600.format-webp.webp" medium="image" type="image/webp" width="540" height="540"/>
-      <media:thumbnail url="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/CellGemma-V2.max-600x600.format-webp.webp"/>
-      <content:encoded><![CDATA[<p><img src="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/CellGemma-V2.max-600x600.format-webp.webp" alt=""></p><p>CellGemma 可預測人體細胞對候選治療的反應，協助研究人員優先評估癌症治療策略。</p>]]></content:encoded>
+      <description>探索你的 2026 YouTube Recap，查看你最喜愛的創作者和觀看習慣的個人化回顧。查看你的年度回顧並取得詳細資訊。</description>
+      <media:content url="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Cover_-_Screens_Only_-_White_-_.max-600x600.format-webp.webp" medium="image" type="image/webp" width="540" height="540"/>
+      <media:thumbnail url="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Cover_-_Screens_Only_-_White_-_.max-600x600.format-webp.webp"/>
+      <content:encoded><![CDATA[<p><img src="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Cover_-_Screens_Only_-_White_-_.max-600x600.format-webp.webp" alt=""></p><p>探索你的 2026 YouTube Recap，查看你最喜愛的創作者和觀看習慣的個人化回顧。查看你的年度回顧並取得詳細資訊。</p>]]></content:encoded>
     </item>
     <item>
       <title>4 位藝術家首度發表我們第一屆 Dataland 駐村計畫的作品</title>
@@ -639,18 +651,6 @@
       <source url="https://www.apple.com/newsroom/rss-feed.rss">Apple Newsroom</source>
       <dc:creator>Apple Newsroom</dc:creator>
       <description>今天，Apple Music 推出了 Replay ’26，新增 Replay All Time，並發布了 2026 年度排行榜。</description>
-    </item>
-    <item>
-      <title>我們正在推出一項新的 Search Services History 模型訓練控制功能。</title>
-      <link>https://blog.google/products-and-platforms/products/search/search-services-history-controls/</link>
-      <guid isPermaLink="false">https://blog.google/products-and-platforms/products/search/search-services-history-controls/</guid>
-      <pubDate>Mon, 30 Nov 2026 15:00:00 GMT</pubDate>
-      <source url="https://blog.google/rss/">The Keyword</source>
-      <dc:creator>The Keyword</dc:creator>
-      <description>透過一項新的設定來管理你的 Google 資料，讓你可以選擇退出 AI 訓練，同時保留你的 Search、Maps 和 Shopping 歷史紀錄。立即更新你的設定。</description>
-      <media:content url="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Search_Control_social.max-600x600.format-webp.webp" medium="image" type="image/webp" width="540" height="540"/>
-      <media:thumbnail url="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Search_Control_social.max-600x600.format-webp.webp"/>
-      <content:encoded><![CDATA[<p><img src="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Search_Control_social.max-600x600.format-webp.webp" alt=""></p><p>透過一項新的設定來管理你的 Google 資料，讓你可以選擇退出 AI 訓練，同時保留你的 Search、Maps 和 Shopping 歷史紀錄。立即更新你的設定。</p>]]></content:encoded>
     </item>
     <item>
       <title>Apple 的合作夥伴關係擴大 Siri AI 回應中的新聞內容存取</title>
