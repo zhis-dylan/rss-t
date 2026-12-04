@@ -5,7 +5,16 @@
     <link>https://zhis-dylan.github.io/rss-t/translated.xml</link>
     <description>多來源 RSS 的繁體中文（台灣）翻譯</description>
     <language>zh-TW</language>
-    <lastBuildDate>Fri, 04 Dec 2026 16:17:22 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 04 Dec 2026 16:32:31 GMT</lastBuildDate>
+    <item>
+      <title>擴大加州公務人員使用 AI 的機會</title>
+      <link>https://openai.com/index/expanding-ai-access-california-government</link>
+      <guid isPermaLink="false">https://openai.com/index/expanding-ai-access-california-government</guid>
+      <pubDate>Fri, 04 Dec 2026 16:00:00 GMT</pubDate>
+      <source url="https://openai.com/news/rss.xml">OpenAI News</source>
+      <dc:creator>OpenAI News</dc:creator>
+      <description>符合資格的加州州政府與地方政府機關可免費取得 ChatGPT Enterprise 的每位使用者每月平台費，並享有 50% 的使用量折扣。了解如何索取報價。</description>
+    </item>
     <item>
       <title>Meta 持續打擊性勒索，強化偵測並與執法單位合作</title>
       <link>https://about.fb.com/news/2026/12/meta-continues-sextortion-crackdown-with-enhanced-detection-and-law-enforcement-collaboration/</link>
@@ -353,15 +362,6 @@
       <description>GoDaddy 使用 OpenAI Daybreak 來加速程式碼審查和漏洞分流、強化紅隊演練，並將安全測試整合到產品開發中。</description>
     </item>
     <item>
-      <title>Momentic 打造可隨產品變動而調整的軟體測試</title>
-      <link>https://openai.com/business/customer-stories/momentic</link>
-      <guid isPermaLink="false">https://openai.com/business/customer-stories/momentic</guid>
-      <pubDate>Wed, 02 Dec 2026 00:00:00 GMT</pubDate>
-      <source url="https://openai.com/news/rss.xml">OpenAI News</source>
-      <dc:creator>OpenAI News</dc:creator>
-      <description>Momentic 使用 GPT-6.2 Sol 和 GPT-6 Luna，其代理可測試工作流程、進行 bug bash 應用程式、診斷故障等，讓工程師能專注於開發。</description>
-    </item>
-    <item>
       <title>讓更多人在 ChatGPT 中使用 Dots</title>
       <link>https://openai.com/index/bringing-dots-to-more-people-in-chatgpt</link>
       <guid isPermaLink="false">https://openai.com/index/bringing-dots-to-more-people-in-chatgpt</guid>
@@ -369,6 +369,15 @@
       <source url="https://openai.com/news/rss.xml">OpenAI News</source>
       <dc:creator>OpenAI News</dc:creator>
       <description>Dots 現已於全球的 ChatGPT Plus 提供。取得一個能處理日常工作、跨你的應用程式運作，並在家中與工作場合都能提供協助的主動式助理。</description>
+    </item>
+    <item>
+      <title>Momentic 打造可隨產品變動而調整的軟體測試</title>
+      <link>https://openai.com/business/customer-stories/momentic</link>
+      <guid isPermaLink="false">https://openai.com/business/customer-stories/momentic</guid>
+      <pubDate>Wed, 02 Dec 2026 00:00:00 GMT</pubDate>
+      <source url="https://openai.com/news/rss.xml">OpenAI News</source>
+      <dc:creator>OpenAI News</dc:creator>
+      <description>Momentic 使用 GPT-6.2 Sol 和 GPT-6 Luna，其代理可測試工作流程、進行 bug bash 應用程式、診斷故障等，讓工程師能專注於開發。</description>
     </item>
     <item>
       <title>NVIDIA 的 Kari Briski：開放模型正在推動「開發與建構軟體的根本性轉變」</title>
@@ -796,15 +805,6 @@ Instagram for TV Comes to India, Introducing New Ways to Watch Reels Together �
 〈Muse 現已在英國提供：Muse 負責做事，你保持掌控〉一文首先刊載於 Meta Newsroom。</description>
     </item>
     <item>
-      <title>Clay 幫助銷售團隊運用 Codex 和 ChatGPT 拿下訂單</title>
-      <link>https://openai.com/business/customer-stories/clay-plugins-openai</link>
-      <guid isPermaLink="false">https://openai.com/business/customer-stories/clay-plugins-openai</guid>
-      <pubDate>Tue, 24 Nov 2026 00:00:00 GMT</pubDate>
-      <source url="https://openai.com/news/rss.xml">OpenAI News</source>
-      <dc:creator>OpenAI News</dc:creator>
-      <description>ChatGPT 和 Codex 整合協助 Clay 的使用者研究交易，並將資料轉化為 go-to-market 策略，由 GPT-6 模型負責推理。</description>
-    </item>
-    <item>
       <title>iFood 如何在 15,000 個儲存庫中擴展程式碼代理</title>
       <link>https://openai.com/business/customer-stories/ifood</link>
       <guid isPermaLink="false">https://openai.com/business/customer-stories/ifood</guid>
@@ -812,6 +812,15 @@ Instagram for TV Comes to India, Introducing New Ways to Watch Reels Together �
       <source url="https://openai.com/news/rss.xml">OpenAI News</source>
       <dc:creator>OpenAI News</dc:creator>
       <description/>
+    </item>
+    <item>
+      <title>Clay 幫助銷售團隊運用 Codex 和 ChatGPT 拿下訂單</title>
+      <link>https://openai.com/business/customer-stories/clay-plugins-openai</link>
+      <guid isPermaLink="false">https://openai.com/business/customer-stories/clay-plugins-openai</guid>
+      <pubDate>Tue, 24 Nov 2026 00:00:00 GMT</pubDate>
+      <source url="https://openai.com/news/rss.xml">OpenAI News</source>
+      <dc:creator>OpenAI News</dc:creator>
+      <description>ChatGPT 和 Codex 整合協助 Clay 的使用者研究交易，並將資料轉化為 go-to-market 策略，由 GPT-6 模型負責推理。</description>
     </item>
     <item>
       <title>Intentful 如何運用 dots，騰出更多時間投入成長</title>
@@ -904,24 +913,6 @@ Instagram for TV Comes to India, Introducing New Ways to Watch Reels Together �
       <description>了解 OpenAI 如何打造 Performance Factory，這是一套由 Codex 驅動的工作流程系統，能找出並修正效能問題，協助維持 ChatGPT 的速度。</description>
     </item>
     <item>
-      <title>開始使用 Daybreak Blue</title>
-      <link>https://openai.com/business/learn/daybreak-blue-onboarding-demo</link>
-      <guid isPermaLink="false">https://openai.com/business/learn/daybreak-blue-onboarding-demo</guid>
-      <pubDate>Thu, 19 Nov 2026 00:00:00 GMT</pubDate>
-      <source url="https://openai.com/news/rss.xml">OpenAI News</source>
-      <dc:creator>OpenAI News</dc:creator>
-      <description>觀看 Daybreak Blue 的入門導覽，深入了解設定體驗以及如何開始使用。</description>
-    </item>
-    <item>
-      <title>部署 Daybreak Red</title>
-      <link>https://openai.com/business/learn/deploying-daybreak-red</link>
-      <guid isPermaLink="false">https://openai.com/business/learn/deploying-daybreak-red</guid>
-      <pubDate>Thu, 19 Nov 2026 00:00:00 GMT</pubDate>
-      <source url="https://openai.com/news/rss.xml">OpenAI News</source>
-      <dc:creator>OpenAI News</dc:creator>
-      <description>探索 Daybreak Red 的監督式安全調查參考架構，包括安全控制、設定和監控。</description>
-    </item>
-    <item>
       <title>探索 Codex 安全外掛</title>
       <link>https://openai.com/business/learn/codex-security-plugin-demo</link>
       <guid isPermaLink="false">https://openai.com/business/learn/codex-security-plugin-demo</guid>
@@ -938,6 +929,24 @@ Instagram for TV Comes to India, Introducing New Ways to Watch Reels Together �
       <source url="https://openai.com/news/rss.xml">OpenAI News</source>
       <dc:creator>OpenAI News</dc:creator>
       <description>觀看 PR 掃描的導覽，看看簡報者如何在 pull request 工作流程中檢視掃描結果。</description>
+    </item>
+    <item>
+      <title>開始使用 Daybreak Blue</title>
+      <link>https://openai.com/business/learn/daybreak-blue-onboarding-demo</link>
+      <guid isPermaLink="false">https://openai.com/business/learn/daybreak-blue-onboarding-demo</guid>
+      <pubDate>Thu, 19 Nov 2026 00:00:00 GMT</pubDate>
+      <source url="https://openai.com/news/rss.xml">OpenAI News</source>
+      <dc:creator>OpenAI News</dc:creator>
+      <description>觀看 Daybreak Blue 的入門導覽，深入了解設定體驗以及如何開始使用。</description>
+    </item>
+    <item>
+      <title>部署 Daybreak Red</title>
+      <link>https://openai.com/business/learn/deploying-daybreak-red</link>
+      <guid isPermaLink="false">https://openai.com/business/learn/deploying-daybreak-red</guid>
+      <pubDate>Thu, 19 Nov 2026 00:00:00 GMT</pubDate>
+      <source url="https://openai.com/news/rss.xml">OpenAI News</source>
+      <dc:creator>OpenAI News</dc:creator>
+      <description>探索 Daybreak Red 的監督式安全調查參考架構，包括安全控制、設定和監控。</description>
     </item>
     <item>
       <title>認識 2026 App Store Awards 入圍名單</title>
@@ -1853,15 +1862,6 @@ Instagram for TV Comes to India, Introducing New Ways to Watch Reels Together �
       <source url="https://openai.com/news/rss.xml">OpenAI News</source>
       <dc:creator>OpenAI News</dc:creator>
       <description>介紹 LifeVal，這是一個衡量 AI 在多大程度上能幫助人們完成日常任務的基準，從尋找托育服務到管理財務和政府文件都涵蓋在內。</description>
-    </item>
-    <item>
-      <title>OpenAI 任命 Dan Driscoll 為國家安全現代化資深顧問</title>
-      <link>https://openai.com/index/dan-driscoll-joins-openai</link>
-      <guid isPermaLink="false">https://openai.com/index/dan-driscoll-joins-openai</guid>
-      <pubDate>Mon, 02 Nov 2026 00:00:00 GMT</pubDate>
-      <source url="https://openai.com/news/rss.xml">OpenAI News</source>
-      <dc:creator>OpenAI News</dc:creator>
-      <description>OpenAI 任命 Dan Driscoll，就國家安全現代化、網路韌性，以及與美國盟友合作的負責任 AI 提供建議。</description>
     </item>
     <item>
       <title>Apple 發表搭載 PROLED XDR 顯示器的突破性 MacBook Pro</title>
