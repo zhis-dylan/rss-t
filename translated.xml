@@ -5,7 +5,19 @@
     <link>https://zhis-dylan.github.io/rss-t/translated.xml</link>
     <description>多來源 RSS 的繁體中文（台灣）翻譯</description>
     <language>zh-TW</language>
-    <lastBuildDate>Mon, 07 Dec 2026 22:55:58 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 07 Dec 2026 23:11:08 GMT</lastBuildDate>
+    <item>
+      <title>美國製造業需要你，NVIDIA 的供應商表示</title>
+      <link>https://blogs.nvidia.com/blog/reindustrializing-america-advanced-semiconductors-supply-chains/</link>
+      <guid isPermaLink="false">https://blogs.nvidia.com/blog/reindustrializing-america-advanced-semiconductors-supply-chains/</guid>
+      <pubDate>Mon, 07 Dec 2026 23:05:46 GMT</pubDate>
+      <source url="https://nvidianews.nvidia.com/rss.xml">NVIDIA Newsroom</source>
+      <dc:creator>NVIDIA Newsroom</dc:creator>
+      <description>在許多方面，正在進行中的新工業革命看起來像是來自遙遠未來的事物。詳細模擬能在第一鏟土動工之前，就先展示如何建造並營運一座工廠。工廠現場的機器人與人員並肩工作，讓從汽車到超級電腦的一切都能盡可能安全且高效率地生產。不過 […]</description>
+      <media:content url="https://iprsoftwaremedia.com/219/files/202612/91f3c39c7fff56e8f7a0cdbc535c4339/6b173bfe3d6332e0b853e52b_26gtc-dc-dc61328-rrb-2-reindustrializing-america-advanced-semiconductors_DAN16502-1-842x450/26gtc-dc-dc61328-rrb-2-reindustrializing-america-advanced-semiconductors_DAN16502-1-842x450_thmb.jpg?v=7d0b0ea8-62f8-48c4-af68-ca7811f613d6" medium="image" type="image/jpeg"/>
+      <media:thumbnail url="https://iprsoftwaremedia.com/219/files/202612/91f3c39c7fff56e8f7a0cdbc535c4339/6b173bfe3d6332e0b853e52b_26gtc-dc-dc61328-rrb-2-reindustrializing-america-advanced-semiconductors_DAN16502-1-842x450/26gtc-dc-dc61328-rrb-2-reindustrializing-america-advanced-semiconductors_DAN16502-1-842x450_thmb.jpg?v=7d0b0ea8-62f8-48c4-af68-ca7811f613d6"/>
+      <content:encoded><![CDATA[<p><img src="https://iprsoftwaremedia.com/219/files/202612/91f3c39c7fff56e8f7a0cdbc535c4339/6b173bfe3d6332e0b853e52b_26gtc-dc-dc61328-rrb-2-reindustrializing-america-advanced-semiconductors_DAN16502-1-842x450/26gtc-dc-dc61328-rrb-2-reindustrializing-america-advanced-semiconductors_DAN16502-1-842x450_thmb.jpg?v=7d0b0ea8-62f8-48c4-af68-ca7811f613d6" alt=""></p><p>在許多方面，正在進行中的新工業革命看起來像是來自遙遠未來的事物。詳細模擬能在第一鏟土動工之前，就先展示如何建造並營運一座工廠。工廠現場的機器人與人員並肩工作，讓從汽車到超級電腦的一切都能盡可能安全且高效率地生產。不過 […]</p>]]></content:encoded>
+    </item>
     <item>
       <title>NVIDIA 開放模型邀請研究人員在各領域開創新局</title>
       <link>https://blogs.nvidia.com/blog/neurips-open-models-research/</link>
@@ -713,18 +725,6 @@
       <source url="https://nvidianews.nvidia.com/rss.xml">NVIDIA Newsroom</source>
       <dc:creator>NVIDIA Newsroom</dc:creator>
       <description>NVIDIA 正推出 Model Risk Bench，一套建立在與 Microsoft 的聯合風險管理與評估工作，以及更廣泛生態系貢獻之上的套件，協助開發者與企業評估模型風險並評估潛在的緩解措施。透過與 Open Secure AI Alliance 及更廣泛生態系的合作，Model Risk Bench 彙整共享 […]</description>
-    </item>
-    <item>
-      <title>NVIDIA 以 Groq 3 LPX 在量子糾錯上取得突破，強化美國量子領導地位</title>
-      <link>https://blogs.nvidia.com/blog/us-quantum-groq-3-lpx-error-correction/</link>
-      <guid isPermaLink="false">https://blogs.nvidia.com/blog/us-quantum-groq-3-lpx-error-correction/</guid>
-      <pubDate>Tue, 01 Dec 2026 10:00:02 GMT</pubDate>
-      <source url="https://nvidianews.nvidia.com/rss.xml">NVIDIA Newsroom</source>
-      <dc:creator>NVIDIA Newsroom</dc:creator>
-      <description>這種首創的量子糾錯方法使用 NVIDIA Groq 3 LPX 系統，在執行建構有用量子超級電腦所需的關鍵量子糾錯解碼演算法時，可帶來高達 5 倍的準確度提升，效能幾乎快 14 倍。LPX 最初是為推論而設計，但在量子運算的解碼上已帶來突破，NVIDIA 研究顯示 […]</description>
-      <media:content url="https://iprsoftwaremedia.com/219/files/202612/be6ff7136129cc5e68ca779ef33abfae/6b0e9b083d63328a88027105_quantum-computing-groq-3-lpx-842x450/quantum-computing-groq-3-lpx-842x450_thmb.jpg?v=e817b50e-3b0d-4157-a086-eab9f9ba4366" medium="image" type="image/jpeg"/>
-      <media:thumbnail url="https://iprsoftwaremedia.com/219/files/202612/be6ff7136129cc5e68ca779ef33abfae/6b0e9b083d63328a88027105_quantum-computing-groq-3-lpx-842x450/quantum-computing-groq-3-lpx-842x450_thmb.jpg?v=e817b50e-3b0d-4157-a086-eab9f9ba4366"/>
-      <content:encoded><![CDATA[<p><img src="https://iprsoftwaremedia.com/219/files/202612/be6ff7136129cc5e68ca779ef33abfae/6b0e9b083d63328a88027105_quantum-computing-groq-3-lpx-842x450/quantum-computing-groq-3-lpx-842x450_thmb.jpg?v=e817b50e-3b0d-4157-a086-eab9f9ba4366" alt=""></p><p>這種首創的量子糾錯方法使用 NVIDIA Groq 3 LPX 系統，在執行建構有用量子超級電腦所需的關鍵量子糾錯解碼演算法時，可帶來高達 5 倍的準確度提升，效能幾乎快 14 倍。LPX 最初是為推論而設計，但在量子運算的解碼上已帶來突破，NVIDIA 研究顯示 […]</p>]]></content:encoded>
     </item>
     <item>
       <title>Apple Podcasts 公布 2026 年度熱門節目，並推出 Replay</title>
