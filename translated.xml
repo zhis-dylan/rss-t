@@ -5,7 +5,16 @@
     <link>https://zhis-dylan.github.io/rss-t/translated.xml</link>
     <description>多來源 RSS 的繁體中文（台灣）翻譯</description>
     <language>zh-TW</language>
-    <lastBuildDate>Mon, 07 Dec 2026 22:14:16 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 07 Dec 2026 22:29:26 GMT</lastBuildDate>
+    <item>
+      <title>NVIDIA 開放模型邀請研究人員在各領域開創新局</title>
+      <link>https://blogs.nvidia.com/blog/neurips-open-models-research/</link>
+      <guid isPermaLink="false">https://blogs.nvidia.com/blog/neurips-open-models-research/</guid>
+      <pubDate>Mon, 07 Dec 2026 22:09:17 GMT</pubDate>
+      <source url="https://nvidianews.nvidia.com/rss.xml">NVIDIA Newsroom</source>
+      <dc:creator>NVIDIA Newsroom</dc:creator>
+      <description>研究人員最適合解決那些長久以來困擾其領域的問題。在 NeurIPS 這場全球頂尖的機器學習會議上，NVIDIA 正透過研究人員可以擁有並加以調整的開放模型，為他們提供工具，以應對這些挑戰。這場會議將持續到 12 月 12 日星期六，在雪梨舉行，並在亞特蘭大等地同步舉辦衛星活動 […]</description>
+    </item>
     <item>
       <title>加入 Google 與 Kaggle 全新的 AI 評估密集課程</title>
       <link>https://blog.google/innovation-and-ai/technology/developers-tools/kaggle-ai-evaluation-intensive-course-january-2027/</link>
@@ -716,18 +725,6 @@
       <media:content url="https://iprsoftwaremedia.com/219/files/202612/be6ff7136129cc5e68ca779ef33abfae/6b0e9b083d63328a88027105_quantum-computing-groq-3-lpx-842x450/quantum-computing-groq-3-lpx-842x450_thmb.jpg?v=e817b50e-3b0d-4157-a086-eab9f9ba4366" medium="image" type="image/jpeg"/>
       <media:thumbnail url="https://iprsoftwaremedia.com/219/files/202612/be6ff7136129cc5e68ca779ef33abfae/6b0e9b083d63328a88027105_quantum-computing-groq-3-lpx-842x450/quantum-computing-groq-3-lpx-842x450_thmb.jpg?v=e817b50e-3b0d-4157-a086-eab9f9ba4366"/>
       <content:encoded><![CDATA[<p><img src="https://iprsoftwaremedia.com/219/files/202612/be6ff7136129cc5e68ca779ef33abfae/6b0e9b083d63328a88027105_quantum-computing-groq-3-lpx-842x450/quantum-computing-groq-3-lpx-842x450_thmb.jpg?v=e817b50e-3b0d-4157-a086-eab9f9ba4366" alt=""></p><p>這種首創的量子糾錯方法使用 NVIDIA Groq 3 LPX 系統，在執行建構有用量子超級電腦所需的關鍵量子糾錯解碼演算法時，可帶來高達 5 倍的準確度提升，效能幾乎快 14 倍。LPX 最初是為推論而設計，但在量子運算的解碼上已帶來突破，NVIDIA 研究顯示 […]</p>]]></content:encoded>
-    </item>
-    <item>
-      <title>NVIDIA 本地 AI 系統讓美國可私密且安全地存取在裝置上執行的開源模型、代理與作業系統</title>
-      <link>https://blogs.nvidia.com/blog/local-ai-openshell-rtx-spark-gtc-dc/</link>
-      <guid isPermaLink="false">https://blogs.nvidia.com/blog/local-ai-openshell-rtx-spark-gtc-dc/</guid>
-      <pubDate>Tue, 01 Dec 2026 10:00:02 GMT</pubDate>
-      <source url="https://nvidianews.nvidia.com/rss.xml">NVIDIA Newsroom</source>
-      <dc:creator>NVIDIA Newsroom</dc:creator>
-      <description>隨著代理開始代表使用者行動，開源技術讓使用者能控制自己執行哪些模型，以及在何處、以何種方式執行它們——包括在本機硬體上——有助於讓技術進展更普及、更可負擔也更安全。最新的本地 AI 硬體——包括 NVIDIA RTX Spark、[…]</description>
-      <media:content url="https://iprsoftwaremedia.com/219/files/202612/aca112541677bbcb0161d99298c62bb5/6b0e9b0d3d63328a8802710c_nvidia-dgx-spark-station-nv-blog-1280x680-1-842x450/nvidia-dgx-spark-station-nv-blog-1280x680-1-842x450_thmb.jpg?v=0319a1bf-d9eb-4f4b-97db-6192dd29ced1" medium="image" type="image/jpeg"/>
-      <media:thumbnail url="https://iprsoftwaremedia.com/219/files/202612/aca112541677bbcb0161d99298c62bb5/6b0e9b0d3d63328a8802710c_nvidia-dgx-spark-station-nv-blog-1280x680-1-842x450/nvidia-dgx-spark-station-nv-blog-1280x680-1-842x450_thmb.jpg?v=0319a1bf-d9eb-4f4b-97db-6192dd29ced1"/>
-      <content:encoded><![CDATA[<p><img src="https://iprsoftwaremedia.com/219/files/202612/aca112541677bbcb0161d99298c62bb5/6b0e9b0d3d63328a8802710c_nvidia-dgx-spark-station-nv-blog-1280x680-1-842x450/nvidia-dgx-spark-station-nv-blog-1280x680-1-842x450_thmb.jpg?v=0319a1bf-d9eb-4f4b-97db-6192dd29ced1" alt=""></p><p>隨著代理開始代表使用者行動，開源技術讓使用者能控制自己執行哪些模型，以及在何處、以何種方式執行它們——包括在本機硬體上——有助於讓技術進展更普及、更可負擔也更安全。最新的本地 AI 硬體——包括 NVIDIA RTX Spark、[…]</p>]]></content:encoded>
     </item>
     <item>
       <title>Apple Podcasts 公布 2026 年度熱門節目，並推出 Replay</title>
