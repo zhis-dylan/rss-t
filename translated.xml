@@ -5,7 +5,19 @@
     <link>https://zhis-dylan.github.io/rss-t/translated.xml</link>
     <description>多來源 RSS 的繁體中文（台灣）翻譯</description>
     <language>zh-TW</language>
-    <lastBuildDate>Wed, 09 Dec 2026 22:56:38 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 09 Dec 2026 23:11:47 GMT</lastBuildDate>
+    <item>
+      <title>提升 Gemini Notebook 的品質標準</title>
+      <link>https://blog.google/innovation-and-ai/products/gemini-notebook/better-quality-speed-gemini-notebook/</link>
+      <guid isPermaLink="false">https://blog.google/innovation-and-ai/products/gemini-notebook/better-quality-speed-gemini-notebook/</guid>
+      <pubDate>Wed, 09 Dec 2026 23:00:00 GMT</pubDate>
+      <source url="https://blog.google/rss/">The Keyword</source>
+      <dc:creator>The Keyword</dc:creator>
+      <description>了解 Gemini Notebook 聊天的各項升級，讓複雜研究更精準、更快速，也更容易掌控</description>
+      <media:content url="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/01_Hero_Agentic_RAG_Four_Stage_.max-600x600.format-webp.webp" medium="image" type="image/webp" width="540" height="540"/>
+      <media:thumbnail url="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/01_Hero_Agentic_RAG_Four_Stage_.max-600x600.format-webp.webp"/>
+      <content:encoded><![CDATA[<p><img src="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/01_Hero_Agentic_RAG_Four_Stage_.max-600x600.format-webp.webp" alt=""></p><p>了解 Gemini Notebook 聊天的各項升級，讓複雜研究更精準、更快速，也更容易掌控</p>]]></content:encoded>
+    </item>
     <item>
       <title>在符合資格的程式編寫代理中試用你的 Google AI Ultra 方案</title>
       <link>https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/</link>
@@ -419,18 +431,6 @@
       <source url="https://nvidianews.nvidia.com/rss.xml">NVIDIA Newsroom</source>
       <dc:creator>NVIDIA Newsroom</dc:creator>
       <description>研究人員最適合解決那些長久以來困擾其領域的問題。在 NeurIPS 這場全球頂尖的機器學習會議上，NVIDIA 正透過研究人員可以擁有並加以調整的開放模型，為他們提供工具，以應對這些挑戰。這場會議將持續到 12 月 12 日星期六，在雪梨舉行，並在亞特蘭大等地同步舉辦衛星活動 […]</description>
-    </item>
-    <item>
-      <title>Pomelli 現在可以把你的照片和影片片段變成短篇宣傳影片。</title>
-      <link>https://blog.google/innovation-and-ai/models-and-research/google-labs/pomelli-features-update/</link>
-      <guid isPermaLink="false">https://blog.google/innovation-and-ai/models-and-research/google-labs/pomelli-features-update/</guid>
-      <pubDate>Mon, 07 Dec 2026 18:00:00 GMT</pubDate>
-      <source url="https://blog.google/rss/">The Keyword</source>
-      <dc:creator>The Keyword</dc:creator>
-      <description>Google Labs 的 Pomelli 現在可以把照片和手機片段變成宣傳影片、精彩片段和動態影像。了解詳細內容並試用。</description>
-      <media:content url="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Static_Blog_Team_Post.max-600x600.format-webp.webp" medium="image" type="image/webp" width="540" height="540"/>
-      <media:thumbnail url="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Static_Blog_Team_Post.max-600x600.format-webp.webp"/>
-      <content:encoded><![CDATA[<p><img src="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Static_Blog_Team_Post.max-600x600.format-webp.webp" alt=""></p><p>Google Labs 的 Pomelli 現在可以把照片和手機片段變成宣傳影片、精彩片段和動態影像。了解詳細內容並試用。</p>]]></content:encoded>
     </item>
     <item>
       <title>了解如何讓你的貼文在 Threads 上傳得更遠</title>
