@@ -5,7 +5,7 @@
     <link>https://zhis-dylan.github.io/rss-t/translated.xml</link>
     <description>多來源 RSS 的繁體中文（台灣）翻譯</description>
     <language>zh-TW</language>
-    <lastBuildDate>Wed, 09 Dec 2026 16:43:59 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 09 Dec 2026 16:59:09 GMT</lastBuildDate>
     <item>
       <title>我們正在共同設計一款供政策制定者使用的 AI 研究助理。</title>
       <link>https://blog.google/innovation-and-ai/models-and-research/google-research/policy-compass-south-africa-ai-research/</link>
@@ -17,6 +17,18 @@
       <media:content url="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/01_Body_Photo_-_Policy_Compass_.max-600x600.format-webp.webp" medium="image" type="image/webp" width="540" height="540"/>
       <media:thumbnail url="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/01_Body_Photo_-_Policy_Compass_.max-600x600.format-webp.webp"/>
       <content:encoded><![CDATA[<p><img src="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/01_Body_Photo_-_Policy_Compass_.max-600x600.format-webp.webp" alt=""></p><p>Google 正在共同設計 Policy Compass，這是一款 AI 助理，可協助南非的政策制定者測試政策草案。了解詳情。</p>]]></content:encoded>
+    </item>
+    <item>
+      <title>用 Gemini 減輕婚禮籌備壓力的 7 種方式</title>
+      <link>https://blog.google/products-and-platforms/products/gemini/wedding-planning-gemini/</link>
+      <guid isPermaLink="false">https://blog.google/products-and-platforms/products/gemini/wedding-planning-gemini/</guid>
+      <pubDate>Wed, 09 Dec 2026 17:00:00 GMT</pubDate>
+      <source url="https://blog.google/rss/">The Keyword</source>
+      <dc:creator>The Keyword</dc:creator>
+      <description>讓 Gemini 幫你減輕婚禮籌備的壓力。以下是如何把繁瑣雜務交出去，從場地研究到座位表都可以。</description>
+      <media:content url="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Gemini_Wedding_hero.max-600x600.format-webp.webp" medium="image" type="image/webp" width="540" height="540"/>
+      <media:thumbnail url="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Gemini_Wedding_hero.max-600x600.format-webp.webp"/>
+      <content:encoded><![CDATA[<p><img src="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Gemini_Wedding_hero.max-600x600.format-webp.webp" alt=""></p><p>讓 Gemini 幫你減輕婚禮籌備的壓力。以下是如何把繁瑣雜務交出去，從場地研究到座位表都可以。</p>]]></content:encoded>
     </item>
     <item>
       <title>Mazda 和 OpenAI 如何透過 Astra 重新思考汽車設計</title>
@@ -501,18 +513,6 @@
       <media:content url="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/social_share_Googlebook_desktop.max-600x600.format-webp.webp" medium="image" type="image/webp" width="540" height="540"/>
       <media:thumbnail url="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/social_share_Googlebook_desktop.max-600x600.format-webp.webp"/>
       <content:encoded><![CDATA[<p><img src="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/social_share_Googlebook_desktop.max-600x600.format-webp.webp" alt=""></p><p>Googlebook 的 12 月更新透過更流暢的虛擬桌面、釘選的側邊欄資料夾和遊戲控制功能，提升多工處理體驗。看看有哪些新功能。</p>]]></content:encoded>
-    </item>
-    <item>
-      <title>試試 Pillowfort：一款與遊戲創作者共同打造的實驗性遊戲製作工具</title>
-      <link>https://blog.google/innovation-and-ai/models-and-research/google-labs/try-pillowfort/</link>
-      <guid isPermaLink="false">https://blog.google/innovation-and-ai/models-and-research/google-labs/try-pillowfort/</guid>
-      <pubDate>Thu, 03 Dec 2026 18:00:00 GMT</pubDate>
-      <source url="https://blog.google/rss/">The Keyword</source>
-      <dc:creator>The Keyword</dc:creator>
-      <description>Pillowfort 是來自 Google Labs 的實驗性畫布，可用來打造、反覆調整並匯出可遊玩的 2D 和 3D 遊戲。</description>
-      <media:content url="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/thumbnail_pillowfort_still.max-600x600.format-webp.webp" medium="image" type="image/webp" width="540" height="540"/>
-      <media:thumbnail url="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/thumbnail_pillowfort_still.max-600x600.format-webp.webp"/>
-      <content:encoded><![CDATA[<p><img src="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/thumbnail_pillowfort_still.max-600x600.format-webp.webp" alt=""></p><p>Pillowfort 是來自 Google Labs 的實驗性畫布，可用來打造、反覆調整並匯出可遊玩的 2D 和 3D 遊戲。</p>]]></content:encoded>
     </item>
     <item>
       <title>NVIDIA 的 Sam Stanwyck：超級智慧、模擬與錯誤更正突破加速量子時間表</title>
