@@ -5,7 +5,19 @@
     <link>https://zhis-dylan.github.io/rss-t/translated.xml</link>
     <description>多來源 RSS 的繁體中文（台灣）翻譯</description>
     <language>zh-TW</language>
-    <lastBuildDate>Wed, 09 Dec 2026 22:26:21 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 09 Dec 2026 22:41:31 GMT</lastBuildDate>
+    <item>
+      <title>在符合資格的程式編寫代理中試用你的 Google AI Ultra 方案</title>
+      <link>https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/</link>
+      <guid isPermaLink="false">https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/</guid>
+      <pubDate>Wed, 09 Dec 2026 22:30:00 GMT</pubDate>
+      <source url="https://blog.google/rss/">The Keyword</source>
+      <dc:creator>The Keyword</dc:creator>
+      <description>將你的 Google AI Ultra 方案與 Gemini 4 一起用於 Amp、Vercel 的 fx、Hermes Agent、omp、OpenClaw、OpenCode 和 Pi。</description>
+      <media:content url="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/google-ai-ultra-3p-hero-2784x15.max-600x600.format-webp_EbHudC1.webp" medium="image" type="image/webp" width="540" height="540"/>
+      <media:thumbnail url="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/google-ai-ultra-3p-hero-2784x15.max-600x600.format-webp_EbHudC1.webp"/>
+      <content:encoded><![CDATA[<p><img src="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/google-ai-ultra-3p-hero-2784x15.max-600x600.format-webp_EbHudC1.webp" alt=""></p><p>將你的 Google AI Ultra 方案與 Gemini 4 一起用於 Amp、Vercel 的 fx、Hermes Agent、omp、OpenClaw、OpenCode 和 Pi。</p>]]></content:encoded>
+    </item>
     <item>
       <title>介紹 ReelTalk：Jimmy Rees 詢問是什麼塑造了你的 Instagram 演算法</title>
       <link>https://about.fb.com/news/2026/12/introducing-reeltalk-jimmy-rees-asks-what-shapes-your-instagram-algorithms/</link>
@@ -189,18 +201,6 @@
       <description>了解 OpenAI 如何使用 Codex 來協調漏洞回應、評估各軟體產品的風險，以及在修補程式可用之前測試防禦措施。</description>
     </item>
     <item>
-      <title>在搜尋中使用 Nano Banana 3 建立和編輯圖片，我們有史以來最好的圖片模型。</title>
-      <link>https://blog.google/products-and-platforms/products/search/nano-banana-3-search/</link>
-      <guid isPermaLink="false">https://blog.google/products-and-platforms/products/search/nano-banana-3-search/</guid>
-      <pubDate>Tue, 08 Dec 2026 17:00:00 GMT</pubDate>
-      <source url="https://blog.google/rss/">The Keyword</source>
-      <dc:creator>The Keyword</dc:creator>
-      <description>在 Google 搜尋中使用 Nano Banana 3 建立和編輯圖片。享受精準的逐步編輯和透明背景。看看有哪些新功能。</description>
-      <media:content url="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/1920x1080_Holiday_Sweaters.max-600x600.format-webp.webp" medium="image" type="image/webp" width="540" height="540"/>
-      <media:thumbnail url="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/1920x1080_Holiday_Sweaters.max-600x600.format-webp.webp"/>
-      <content:encoded><![CDATA[<p><img src="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/1920x1080_Holiday_Sweaters.max-600x600.format-webp.webp" alt=""></p><p>在 Google 搜尋中使用 Nano Banana 3 建立和編輯圖片。享受精準的逐步編輯和透明背景。看看有哪些新功能。</p>]]></content:encoded>
-    </item>
-    <item>
       <title>使用 Gemini Notebook 製作漫畫。</title>
       <link>https://blog.google/innovation-and-ai/products/gemini-notebook/comic/</link>
       <guid isPermaLink="false">https://blog.google/innovation-and-ai/products/gemini-notebook/comic/</guid>
@@ -249,16 +249,16 @@
       <content:encoded><![CDATA[<p><img src="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/nano-banana__blog-header-no-bra.max-600x600.format-webp.webp" alt=""></p><p>Nano Banana 3 是我們最精準的圖片模型，具備透明背景、一致的人物角色，以及穩定的多輪編輯。</p>]]></content:encoded>
     </item>
     <item>
-      <title>將 Nano Banana 3 帶進 Google Flow</title>
-      <link>https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-nano-banana-3/</link>
-      <guid isPermaLink="false">https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-nano-banana-3/</guid>
+      <title>在搜尋中使用 Nano Banana 3 建立和編輯圖片，我們有史以來最好的圖片模型。</title>
+      <link>https://blog.google/products-and-platforms/products/search/nano-banana-3-search/</link>
+      <guid isPermaLink="false">https://blog.google/products-and-platforms/products/search/nano-banana-3-search/</guid>
       <pubDate>Tue, 08 Dec 2026 17:00:00 GMT</pubDate>
       <source url="https://blog.google/rss/">The Keyword</source>
       <dc:creator>The Keyword</dc:creator>
-      <description>今天我們將 Nano Banana 3 帶入 Google Flow，並推出全新的圖片編輯器和專屬的圖片編輯 Flow 工具，協助創作者和視覺設計師精緻調整……</description>
-      <media:content url="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/NB3Flow_Thumbnail.max-600x600.format-webp.webp" medium="image" type="image/webp" width="540" height="540"/>
-      <media:thumbnail url="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/NB3Flow_Thumbnail.max-600x600.format-webp.webp"/>
-      <content:encoded><![CDATA[<p><img src="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/NB3Flow_Thumbnail.max-600x600.format-webp.webp" alt=""></p><p>今天我們將 Nano Banana 3 帶入 Google Flow，並推出全新的圖片編輯器和專屬的圖片編輯 Flow 工具，協助創作者和視覺設計師精緻調整……</p>]]></content:encoded>
+      <description>在 Google 搜尋中使用 Nano Banana 3 建立和編輯圖片。享受精準的逐步編輯和透明背景。看看有哪些新功能。</description>
+      <media:content url="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/1920x1080_Holiday_Sweaters.max-600x600.format-webp.webp" medium="image" type="image/webp" width="540" height="540"/>
+      <media:thumbnail url="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/1920x1080_Holiday_Sweaters.max-600x600.format-webp.webp"/>
+      <content:encoded><![CDATA[<p><img src="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/1920x1080_Holiday_Sweaters.max-600x600.format-webp.webp" alt=""></p><p>在 Google 搜尋中使用 Nano Banana 3 建立和編輯圖片。享受精準的逐步編輯和透明背景。看看有哪些新功能。</p>]]></content:encoded>
     </item>
     <item>
       <title>擴大 AI 解決方案在無障礙、糧食安全、健康和野火方面的應用</title>
@@ -271,6 +271,18 @@
       <media:content url="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Blog_hero_qo1BfId.max-600x600.format-webp.webp" medium="image" type="image/webp" width="540" height="540"/>
       <media:thumbnail url="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Blog_hero_qo1BfId.max-600x600.format-webp.webp"/>
       <content:encoded><![CDATA[<p><img src="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Blog_hero_qo1BfId.max-600x600.format-webp.webp" alt=""></p><p>透過 AI Collaboratives 擴大在無障礙、糧食安全、健康和野火方面的社會影響。</p>]]></content:encoded>
+    </item>
+    <item>
+      <title>將 Nano Banana 3 帶進 Google Flow</title>
+      <link>https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-nano-banana-3/</link>
+      <guid isPermaLink="false">https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-nano-banana-3/</guid>
+      <pubDate>Tue, 08 Dec 2026 17:00:00 GMT</pubDate>
+      <source url="https://blog.google/rss/">The Keyword</source>
+      <dc:creator>The Keyword</dc:creator>
+      <description>今天我們將 Nano Banana 3 帶入 Google Flow，並推出全新的圖片編輯器和專屬的圖片編輯 Flow 工具，協助創作者和視覺設計師精緻調整……</description>
+      <media:content url="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/NB3Flow_Thumbnail.max-600x600.format-webp.webp" medium="image" type="image/webp" width="540" height="540"/>
+      <media:thumbnail url="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/NB3Flow_Thumbnail.max-600x600.format-webp.webp"/>
+      <content:encoded><![CDATA[<p><img src="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/NB3Flow_Thumbnail.max-600x600.format-webp.webp" alt=""></p><p>今天我們將 Nano Banana 3 帶入 Google Flow，並推出全新的圖片編輯器和專屬的圖片編輯 Flow 工具，協助創作者和視覺設計師精緻調整……</p>]]></content:encoded>
     </item>
     <item>
       <title>在規劃 2027 之前，先用 Google Analytics 的 Ask Advisor 查看 2026 哪些策略有效。</title>
@@ -407,18 +419,6 @@
       <source url="https://nvidianews.nvidia.com/rss.xml">NVIDIA Newsroom</source>
       <dc:creator>NVIDIA Newsroom</dc:creator>
       <description>研究人員最適合解決那些長久以來困擾其領域的問題。在 NeurIPS 這場全球頂尖的機器學習會議上，NVIDIA 正透過研究人員可以擁有並加以調整的開放模型，為他們提供工具，以應對這些挑戰。這場會議將持續到 12 月 12 日星期六，在雪梨舉行，並在亞特蘭大等地同步舉辦衛星活動 […]</description>
-    </item>
-    <item>
-      <title>Fitbit Edge 新增更智慧的運動控制、自動就寢模式等功能。</title>
-      <link>https://blog.google/products-and-platforms/devices/fitbit/fitbit-edge-december-2026-update/</link>
-      <guid isPermaLink="false">https://blog.google/products-and-platforms/devices/fitbit/fitbit-edge-december-2026-update/</guid>
-      <pubDate>Mon, 07 Dec 2026 18:00:00 GMT</pubDate>
-      <source url="https://blog.google/rss/">The Keyword</source>
-      <dc:creator>The Keyword</dc:creator>
-      <description>Google 為 Fitbit Edge 更新更智慧的運動控制、自動就寢模式和自訂主題。了解有哪些新功能。</description>
-      <media:content url="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/social_share_Active_Obsidian_Ru.max-600x600.format-webp.webp" medium="image" type="image/webp" width="540" height="540"/>
-      <media:thumbnail url="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/social_share_Active_Obsidian_Ru.max-600x600.format-webp.webp"/>
-      <content:encoded><![CDATA[<p><img src="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/social_share_Active_Obsidian_Ru.max-600x600.format-webp.webp" alt=""></p><p>Google 為 Fitbit Edge 更新更智慧的運動控制、自動就寢模式和自訂主題。了解有哪些新功能。</p>]]></content:encoded>
     </item>
     <item>
       <title>Pomelli 現在可以把你的照片和影片片段變成短篇宣傳影片。</title>
