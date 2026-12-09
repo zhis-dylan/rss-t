@@ -5,7 +5,43 @@
     <link>https://zhis-dylan.github.io/rss-t/translated.xml</link>
     <description>多來源 RSS 的繁體中文（台灣）翻譯</description>
     <language>zh-TW</language>
-    <lastBuildDate>Wed, 09 Dec 2026 07:55:03 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 09 Dec 2026 08:10:15 GMT</lastBuildDate>
+    <item>
+      <title>人們在 2026 年如何以新的方式搜尋</title>
+      <link>https://blog.google/products-and-platforms/products/search/search-ai-transformation-2026/</link>
+      <guid isPermaLink="false">https://blog.google/products-and-platforms/products/search/search-ai-transformation-2026/</guid>
+      <pubDate>Wed, 09 Dec 2026 08:01:00 GMT</pubDate>
+      <source url="https://blog.google/rss/">The Keyword</source>
+      <dc:creator>The Keyword</dc:creator>
+      <description>從更長的後續追問、視覺搜尋，到協助把事情完成，來看看人們在 2026 年如何使用 Google 搜尋。</description>
+      <media:content url="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Blog_Header_1.max-600x600.format-webp_tucLIqv.webp" medium="image" type="image/webp" width="540" height="540"/>
+      <media:thumbnail url="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Blog_Header_1.max-600x600.format-webp_tucLIqv.webp"/>
+      <content:encoded><![CDATA[<p><img src="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Blog_Header_1.max-600x600.format-webp_tucLIqv.webp" alt=""></p><p>從更長的後續追問、視覺搜尋，到協助把事情完成，來看看人們在 2026 年如何使用 Google 搜尋。</p>]]></content:encoded>
+    </item>
+    <item>
+      <title>2026 年搜尋年終回顧：探索今年最熱門的搜尋趨勢。</title>
+      <link>https://blog.google/products-and-platforms/products/search/year-in-search-2026/</link>
+      <guid isPermaLink="false">https://blog.google/products-and-platforms/products/search/year-in-search-2026/</guid>
+      <pubDate>Wed, 09 Dec 2026 08:01:00 GMT</pubDate>
+      <source url="https://blog.google/rss/">The Keyword</source>
+      <dc:creator>The Keyword</dc:creator>
+      <description>Google 2026 年搜尋年終回顧揭露最熱門的查詢，從全球體育時刻到爆紅問題都有。</description>
+      <media:content url="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Blog_Header_2.max-600x600.format-webp_jkAVPMO.webp" medium="image" type="image/webp" width="540" height="540"/>
+      <media:thumbnail url="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Blog_Header_2.max-600x600.format-webp_jkAVPMO.webp"/>
+      <content:encoded><![CDATA[<p><img src="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Blog_Header_2.max-600x600.format-webp_jkAVPMO.webp" alt=""></p><p>Google 2026 年搜尋年終回顧揭露最熱門的查詢，從全球體育時刻到爆紅問題都有。</p>]]></content:encoded>
+    </item>
+    <item>
+      <title>我們歡迎新的鄰居進駐倫敦 Platform 37 辦公室。</title>
+      <link>https://blog.google/company-news/inside-google/around-the-globe/google-europe/united-kingdom/were-welcoming-new-neighbors-to-londons-platform-37-offices/</link>
+      <guid isPermaLink="false">https://blog.google/company-news/inside-google/around-the-globe/google-europe/united-kingdom/were-welcoming-new-neighbors-to-londons-platform-37-offices/</guid>
+      <pubDate>Wed, 09 Dec 2026 08:00:00 GMT</pubDate>
+      <source url="https://blog.google/rss/">The Keyword</source>
+      <dc:creator>The Keyword</dc:creator>
+      <description>當我們最初構想 Platform 37 時，我們的野心遠遠不只是在打造一個新的工作場所。我們想打造一個充滿可能性的地方——一個讓想法和企…</description>
+      <media:content url="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/resized_01_BO5A4477_CREDIT_Raqu.max-600x600.format-webp_fZ6Radw.webp" medium="image" type="image/webp" width="540" height="540"/>
+      <media:thumbnail url="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/resized_01_BO5A4477_CREDIT_Raqu.max-600x600.format-webp_fZ6Radw.webp"/>
+      <content:encoded><![CDATA[<p><img src="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/resized_01_BO5A4477_CREDIT_Raqu.max-600x600.format-webp_fZ6Radw.webp" alt=""></p><p>當我們最初構想 Platform 37 時，我們的野心遠遠不只是在打造一個新的工作場所。我們想打造一個充滿可能性的地方——一個讓想法和企…</p>]]></content:encoded>
+    </item>
     <item>
       <title>擴大對重大漏洞的協同回應</title>
       <link>https://openai.com/index/vulnerability-response-with-ai</link>
@@ -14,18 +50,6 @@
       <source url="https://openai.com/news/rss.xml">OpenAI News</source>
       <dc:creator>OpenAI News</dc:creator>
       <description>了解 OpenAI 如何使用 Codex 來協調漏洞回應、評估各軟體產品的風險，以及在修補程式可用之前測試防禦措施。</description>
-    </item>
-    <item>
-      <title>將 Nano Banana 3 帶進 Google Flow</title>
-      <link>https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-nano-banana-3/</link>
-      <guid isPermaLink="false">https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-nano-banana-3/</guid>
-      <pubDate>Tue, 08 Dec 2026 17:00:00 GMT</pubDate>
-      <source url="https://blog.google/rss/">The Keyword</source>
-      <dc:creator>The Keyword</dc:creator>
-      <description>今天我們將 Nano Banana 3 帶入 Google Flow，並推出全新的圖片編輯器和專屬的圖片編輯 Flow 工具，協助創作者和視覺設計師精緻調整……</description>
-      <media:content url="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/NB3Flow_Thumbnail.max-600x600.format-webp.webp" medium="image" type="image/webp" width="540" height="540"/>
-      <media:thumbnail url="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/NB3Flow_Thumbnail.max-600x600.format-webp.webp"/>
-      <content:encoded><![CDATA[<p><img src="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/NB3Flow_Thumbnail.max-600x600.format-webp.webp" alt=""></p><p>今天我們將 Nano Banana 3 帶入 Google Flow，並推出全新的圖片編輯器和專屬的圖片編輯 Flow 工具，協助創作者和視覺設計師精緻調整……</p>]]></content:encoded>
     </item>
     <item>
       <title>在搜尋中使用 Nano Banana 3 建立和編輯圖片，我們有史以來最好的圖片模型。</title>
@@ -86,6 +110,18 @@
       <media:content url="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/nano-banana__blog-header-no-bra.max-600x600.format-webp.webp" medium="image" type="image/webp" width="540" height="540"/>
       <media:thumbnail url="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/nano-banana__blog-header-no-bra.max-600x600.format-webp.webp"/>
       <content:encoded><![CDATA[<p><img src="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/nano-banana__blog-header-no-bra.max-600x600.format-webp.webp" alt=""></p><p>Nano Banana 3 是我們最精準的圖片模型，具備透明背景、一致的人物角色，以及穩定的多輪編輯。</p>]]></content:encoded>
+    </item>
+    <item>
+      <title>將 Nano Banana 3 帶進 Google Flow</title>
+      <link>https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-nano-banana-3/</link>
+      <guid isPermaLink="false">https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-nano-banana-3/</guid>
+      <pubDate>Tue, 08 Dec 2026 17:00:00 GMT</pubDate>
+      <source url="https://blog.google/rss/">The Keyword</source>
+      <dc:creator>The Keyword</dc:creator>
+      <description>今天我們將 Nano Banana 3 帶入 Google Flow，並推出全新的圖片編輯器和專屬的圖片編輯 Flow 工具，協助創作者和視覺設計師精緻調整……</description>
+      <media:content url="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/NB3Flow_Thumbnail.max-600x600.format-webp.webp" medium="image" type="image/webp" width="540" height="540"/>
+      <media:thumbnail url="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/NB3Flow_Thumbnail.max-600x600.format-webp.webp"/>
+      <content:encoded><![CDATA[<p><img src="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/NB3Flow_Thumbnail.max-600x600.format-webp.webp" alt=""></p><p>今天我們將 Nano Banana 3 帶入 Google Flow，並推出全新的圖片編輯器和專屬的圖片編輯 Flow 工具，協助創作者和視覺設計師精緻調整……</p>]]></content:encoded>
     </item>
     <item>
       <title>擴大 AI 解決方案在無障礙、糧食安全、健康和野火方面的應用</title>
@@ -491,18 +527,6 @@
       <description>NightFalcon 結合 Intuit 的商務脈絡與 OpenAI 的網路安全能力，自動化調查並引導修復。</description>
     </item>
     <item>
-      <title>3 個 Gemini 節慶趨勢——以及可試用的提示詞</title>
-      <link>https://blog.google/innovation-and-ai/products/gemini-app/holiday-trends-tips-prompts-2026/</link>
-      <guid isPermaLink="false">https://blog.google/innovation-and-ai/products/gemini-app/holiday-trends-tips-prompts-2026/</guid>
-      <pubDate>Thu, 03 Dec 2026 14:00:00 GMT</pubDate>
-      <source url="https://blog.google/rss/">The Keyword</source>
-      <dc:creator>The Keyword</dc:creator>
-      <description>看看 Gemini 趨勢揭示了 2026 年節慶送禮購物、旅遊計畫和廚房替換的情況——以及可試用的提示詞。</description>
-      <media:content url="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Gemini_Holiday_Trends.max-600x600.format-webp.webp" medium="image" type="image/webp" width="540" height="540"/>
-      <media:thumbnail url="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Gemini_Holiday_Trends.max-600x600.format-webp.webp"/>
-      <content:encoded><![CDATA[<p><img src="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Gemini_Holiday_Trends.max-600x600.format-webp.webp" alt=""></p><p>看看 Gemini 趨勢揭示了 2026 年節慶送禮購物、旅遊計畫和廚房替換的情況——以及可試用的提示詞。</p>]]></content:encoded>
-    </item>
-    <item>
       <title>Apple 公布 2026 App Store Awards 得主</title>
       <link>https://www.apple.com/newsroom/2026/12/apple-reveals-the-winners-of-the-2026-app-store-awards/</link>
       <guid isPermaLink="false">https://www.apple.com/newsroom/2026/12/apple-reveals-the-winners-of-the-2026-app-store-awards/</guid>
@@ -512,15 +536,6 @@
       <description>Apple 今日宣布 2026 App Store Awards 得主，表彰 17 款出色的 app 和遊戲，這些作品提升了使用者體驗。</description>
     </item>
     <item>
-      <title>支持美國政府對後量子密碼學的指引</title>
-      <link>https://blog.google/innovation-and-ai/technology/safety-security/post-quantum-cryptography-statement/</link>
-      <guid isPermaLink="false">https://blog.google/innovation-and-ai/technology/safety-security/post-quantum-cryptography-statement/</guid>
-      <pubDate>Thu, 03 Dec 2026 12:54:00 GMT</pubDate>
-      <source url="https://blog.google/rss/">The Keyword</source>
-      <dc:creator>The Keyword</dc:creator>
-      <description>我們很早就說過，組織越早切換到後量子密碼學，就會越安全。自 2015 年以來，我們一直在倡導這項轉變——而且我們加快…</description>
-    </item>
-    <item>
       <title>我們如何衡量對齊</title>
       <link>https://openai.com/index/how-we-measure-alignment</link>
       <guid isPermaLink="false">https://openai.com/index/how-we-measure-alignment</guid>
@@ -528,18 +543,6 @@
       <source url="https://openai.com/news/rss.xml">OpenAI News</source>
       <dc:creator>OpenAI News</dc:creator>
       <description>我們透過靜態評估、訓練與部署期間的監控，以及對抗性稽核來衡量對齊。我們解釋每種方法能揭示什麼，以及它的不足之處。</description>
-    </item>
-    <item>
-      <title>透過 YouTube Insights 掌握文化趨勢，走在前面。</title>
-      <link>https://blog.google/products/ads-commerce/youtube-insights-launch/</link>
-      <guid isPermaLink="false">https://blog.google/products/ads-commerce/youtube-insights-launch/</guid>
-      <pubDate>Thu, 03 Dec 2026 09:26:00 GMT</pubDate>
-      <source url="https://blog.google/rss/">The Keyword</source>
-      <dc:creator>The Keyword</dc:creator>
-      <description>使用 YouTube Insights 挖掘即時熱門內容、創作者、產品和指標——這是 Insights Finder 的進化版。</description>
-      <media:content url="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/YT_Insights_Social_Share.max-600x600.format-webp.webp" medium="image" type="image/webp" width="540" height="540"/>
-      <media:thumbnail url="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/YT_Insights_Social_Share.max-600x600.format-webp.webp"/>
-      <content:encoded><![CDATA[<p><img src="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/YT_Insights_Social_Share.max-600x600.format-webp.webp" alt=""></p><p>使用 YouTube Insights 挖掘即時熱門內容、創作者、產品和指標——這是 Insights Finder 的進化版。</p>]]></content:encoded>
     </item>
     <item>
       <title>Pillsbury 正在重新思考如何讓大家取得其集體法律知識</title>
