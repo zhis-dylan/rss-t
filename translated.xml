@@ -5,7 +5,19 @@
     <link>https://zhis-dylan.github.io/rss-t/translated.xml</link>
     <description>多來源 RSS 的繁體中文（台灣）翻譯</description>
     <language>zh-TW</language>
-    <lastBuildDate>Wed, 09 Dec 2026 11:26:35 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 09 Dec 2026 11:41:44 GMT</lastBuildDate>
+    <item>
+      <title>將 Google 量子電腦引進 MIT 校園</title>
+      <link>https://blog.google/innovation-and-ai/models-and-research/quantum-computing/google-quantum-computer-mit/</link>
+      <guid isPermaLink="false">https://blog.google/innovation-and-ai/models-and-research/quantum-computing/google-quantum-computer-mit/</guid>
+      <pubDate>Wed, 09 Dec 2026 11:30:00 GMT</pubDate>
+      <source url="https://blog.google/rss/">The Keyword</source>
+      <dc:creator>The Keyword</dc:creator>
+      <description>MIT 將在新的 Quantum Systems Laboratory 設置 Google 的首台校內商用量子電腦。</description>
+      <media:content url="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/GQAI_Blog_Hero_2784x1566.max-600x600.format-webp.webp" medium="image" type="image/webp" width="540" height="540"/>
+      <media:thumbnail url="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/GQAI_Blog_Hero_2784x1566.max-600x600.format-webp.webp"/>
+      <content:encoded><![CDATA[<p><img src="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/GQAI_Blog_Hero_2784x1566.max-600x600.format-webp.webp" alt=""></p><p>MIT 將在新的 Quantum Systems Laboratory 設置 Google 的首台校內商用量子電腦。</p>]]></content:encoded>
+    </item>
     <item>
       <title>人們在 2026 年如何以新的方式搜尋</title>
       <link>https://blog.google/products-and-platforms/products/search/search-ai-transformation-2026/</link>
@@ -50,6 +62,18 @@
       <source url="https://openai.com/news/rss.xml">OpenAI News</source>
       <dc:creator>OpenAI News</dc:creator>
       <description>了解 OpenAI 如何使用 Codex 來協調漏洞回應、評估各軟體產品的風險，以及在修補程式可用之前測試防禦措施。</description>
+    </item>
+    <item>
+      <title>將 Nano Banana 3 帶進 Google Flow</title>
+      <link>https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-nano-banana-3/</link>
+      <guid isPermaLink="false">https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-nano-banana-3/</guid>
+      <pubDate>Tue, 08 Dec 2026 17:00:00 GMT</pubDate>
+      <source url="https://blog.google/rss/">The Keyword</source>
+      <dc:creator>The Keyword</dc:creator>
+      <description>今天我們將 Nano Banana 3 帶入 Google Flow，並推出全新的圖片編輯器和專屬的圖片編輯 Flow 工具，協助創作者和視覺設計師精緻調整……</description>
+      <media:content url="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/NB3Flow_Thumbnail.max-600x600.format-webp.webp" medium="image" type="image/webp" width="540" height="540"/>
+      <media:thumbnail url="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/NB3Flow_Thumbnail.max-600x600.format-webp.webp"/>
+      <content:encoded><![CDATA[<p><img src="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/NB3Flow_Thumbnail.max-600x600.format-webp.webp" alt=""></p><p>今天我們將 Nano Banana 3 帶入 Google Flow，並推出全新的圖片編輯器和專屬的圖片編輯 Flow 工具，協助創作者和視覺設計師精緻調整……</p>]]></content:encoded>
     </item>
     <item>
       <title>在搜尋中使用 Nano Banana 3 建立和編輯圖片，我們有史以來最好的圖片模型。</title>
@@ -110,18 +134,6 @@
       <media:content url="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/nano-banana__blog-header-no-bra.max-600x600.format-webp.webp" medium="image" type="image/webp" width="540" height="540"/>
       <media:thumbnail url="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/nano-banana__blog-header-no-bra.max-600x600.format-webp.webp"/>
       <content:encoded><![CDATA[<p><img src="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/nano-banana__blog-header-no-bra.max-600x600.format-webp.webp" alt=""></p><p>Nano Banana 3 是我們最精準的圖片模型，具備透明背景、一致的人物角色，以及穩定的多輪編輯。</p>]]></content:encoded>
-    </item>
-    <item>
-      <title>將 Nano Banana 3 帶進 Google Flow</title>
-      <link>https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-nano-banana-3/</link>
-      <guid isPermaLink="false">https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-nano-banana-3/</guid>
-      <pubDate>Tue, 08 Dec 2026 17:00:00 GMT</pubDate>
-      <source url="https://blog.google/rss/">The Keyword</source>
-      <dc:creator>The Keyword</dc:creator>
-      <description>今天我們將 Nano Banana 3 帶入 Google Flow，並推出全新的圖片編輯器和專屬的圖片編輯 Flow 工具，協助創作者和視覺設計師精緻調整……</description>
-      <media:content url="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/NB3Flow_Thumbnail.max-600x600.format-webp.webp" medium="image" type="image/webp" width="540" height="540"/>
-      <media:thumbnail url="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/NB3Flow_Thumbnail.max-600x600.format-webp.webp"/>
-      <content:encoded><![CDATA[<p><img src="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/NB3Flow_Thumbnail.max-600x600.format-webp.webp" alt=""></p><p>今天我們將 Nano Banana 3 帶入 Google Flow，並推出全新的圖片編輯器和專屬的圖片編輯 Flow 工具，協助創作者和視覺設計師精緻調整……</p>]]></content:encoded>
     </item>
     <item>
       <title>擴大 AI 解決方案在無障礙、糧食安全、健康和野火方面的應用</title>
@@ -445,18 +457,6 @@
       <content:encoded><![CDATA[<p><img src="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/social_share_Googlebook_desktop.max-600x600.format-webp.webp" alt=""></p><p>Googlebook 的 12 月更新透過更流暢的虛擬桌面、釘選的側邊欄資料夾和遊戲控制功能，提升多工處理體驗。看看有哪些新功能。</p>]]></content:encoded>
     </item>
     <item>
-      <title>試試 Pillowfort：一款與遊戲創作者共同打造的實驗性遊戲製作工具</title>
-      <link>https://blog.google/innovation-and-ai/models-and-research/google-labs/try-pillowfort/</link>
-      <guid isPermaLink="false">https://blog.google/innovation-and-ai/models-and-research/google-labs/try-pillowfort/</guid>
-      <pubDate>Thu, 03 Dec 2026 18:00:00 GMT</pubDate>
-      <source url="https://blog.google/rss/">The Keyword</source>
-      <dc:creator>The Keyword</dc:creator>
-      <description>Pillowfort 是來自 Google Labs 的實驗性畫布，可用來打造、反覆調整並匯出可遊玩的 2D 和 3D 遊戲。</description>
-      <media:content url="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/thumbnail_pillowfort_still.max-600x600.format-webp.webp" medium="image" type="image/webp" width="540" height="540"/>
-      <media:thumbnail url="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/thumbnail_pillowfort_still.max-600x600.format-webp.webp"/>
-      <content:encoded><![CDATA[<p><img src="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/thumbnail_pillowfort_still.max-600x600.format-webp.webp" alt=""></p><p>Pillowfort 是來自 Google Labs 的實驗性畫布，可用來打造、反覆調整並匯出可遊玩的 2D 和 3D 遊戲。</p>]]></content:encoded>
-    </item>
-    <item>
       <title>在 Gemini API 中推出對話中途指示</title>
       <link>https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/</link>
       <guid isPermaLink="false">https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/</guid>
@@ -467,6 +467,18 @@
       <media:content url="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/hero_light_1a_horizon_2784x1566.max-600x600.format-webp.webp" medium="image" type="image/webp" width="540" height="540"/>
       <media:thumbnail url="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/hero_light_1a_horizon_2784x1566.max-600x600.format-webp.webp"/>
       <content:encoded><![CDATA[<p><img src="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/hero_light_1a_horizon_2784x1566.max-600x600.format-webp.webp" alt=""></p><p>在保留提示快取的同時，於對話進行中更新系統指示與工具。</p>]]></content:encoded>
+    </item>
+    <item>
+      <title>試試 Pillowfort：一款與遊戲創作者共同打造的實驗性遊戲製作工具</title>
+      <link>https://blog.google/innovation-and-ai/models-and-research/google-labs/try-pillowfort/</link>
+      <guid isPermaLink="false">https://blog.google/innovation-and-ai/models-and-research/google-labs/try-pillowfort/</guid>
+      <pubDate>Thu, 03 Dec 2026 18:00:00 GMT</pubDate>
+      <source url="https://blog.google/rss/">The Keyword</source>
+      <dc:creator>The Keyword</dc:creator>
+      <description>Pillowfort 是來自 Google Labs 的實驗性畫布，可用來打造、反覆調整並匯出可遊玩的 2D 和 3D 遊戲。</description>
+      <media:content url="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/thumbnail_pillowfort_still.max-600x600.format-webp.webp" medium="image" type="image/webp" width="540" height="540"/>
+      <media:thumbnail url="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/thumbnail_pillowfort_still.max-600x600.format-webp.webp"/>
+      <content:encoded><![CDATA[<p><img src="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/thumbnail_pillowfort_still.max-600x600.format-webp.webp" alt=""></p><p>Pillowfort 是來自 Google Labs 的實驗性畫布，可用來打造、反覆調整並匯出可遊玩的 2D 和 3D 遊戲。</p>]]></content:encoded>
     </item>
     <item>
       <title>NVIDIA 的 Sam Stanwyck：超級智慧、模擬與錯誤更正突破加速量子時間表</title>
@@ -699,18 +711,6 @@
       <media:content url="https://iprsoftwaremedia.com/219/files/202612/bf218fbfbc5a027c5360173485b48409/6b0f0b733d6332b54edec46c_logo-lockup-press-aws-1920x1080-1-842x450/logo-lockup-press-aws-1920x1080-1-842x450_thmb.jpg?v=625d39b8-a769-4da9-a01b-e97dfaed279e" medium="image" type="image/jpeg"/>
       <media:thumbnail url="https://iprsoftwaremedia.com/219/files/202612/bf218fbfbc5a027c5360173485b48409/6b0f0b733d6332b54edec46c_logo-lockup-press-aws-1920x1080-1-842x450/logo-lockup-press-aws-1920x1080-1-842x450_thmb.jpg?v=625d39b8-a769-4da9-a01b-e97dfaed279e"/>
       <content:encoded><![CDATA[<p><img src="https://iprsoftwaremedia.com/219/files/202612/bf218fbfbc5a027c5360173485b48409/6b0f0b733d6332b54edec46c_logo-lockup-press-aws-1920x1080-1-842x450/logo-lockup-press-aws-1920x1080-1-842x450_thmb.jpg?v=625d39b8-a769-4da9-a01b-e97dfaed279e" alt=""></p><p>由 NVIDIA Vera Rubin 平台驅動的 Amazon EC2 P7 UltraServers 和執行個體，包括 Vera Rubin NVL72 系統，現已正式可用，擴大 AWS 客戶對用於模型訓練、推論和 agentic AI 的加速運算的存取。全新的 EC2 P7 UltraServers 和執行個體讓客戶可透過 AWS 服務和 […] 使用 NVIDIA 最新的基礎架構。</p>]]></content:encoded>
-    </item>
-    <item>
-      <title>介紹 MedGemma 2：我們最先進的醫療保健開放模型</title>
-      <link>https://blog.google/innovation-and-ai/technology/health/medgemma-2/</link>
-      <guid isPermaLink="false">https://blog.google/innovation-and-ai/technology/health/medgemma-2/</guid>
-      <pubDate>Tue, 01 Dec 2026 17:00:00 GMT</pubDate>
-      <source url="https://blog.google/rss/">The Keyword</source>
-      <dc:creator>The Keyword</dc:creator>
-      <description>開發者可以使用 MedGemma 2——我們最先進的健康 AI 開放模型——來為伺服器或離線裝置打造臨床工具。</description>
-      <media:content url="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/V3_Hero_Image.max-600x600.format-webp.webp" medium="image" type="image/webp" width="540" height="540"/>
-      <media:thumbnail url="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/V3_Hero_Image.max-600x600.format-webp.webp"/>
-      <content:encoded><![CDATA[<p><img src="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/V3_Hero_Image.max-600x600.format-webp.webp" alt=""></p><p>開發者可以使用 MedGemma 2——我們最先進的健康 AI 開放模型——來為伺服器或離線裝置打造臨床工具。</p>]]></content:encoded>
     </item>
     <item>
       <title>OpenAI 與 AWS 擴大合作夥伴關係，於 re:Invent 發表</title>
