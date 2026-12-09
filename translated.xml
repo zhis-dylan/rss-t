@@ -5,7 +5,7 @@
     <link>https://zhis-dylan.github.io/rss-t/translated.xml</link>
     <description>多來源 RSS 的繁體中文（台灣）翻譯</description>
     <language>zh-TW</language>
-    <lastBuildDate>Wed, 09 Dec 2026 21:10:42 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 09 Dec 2026 21:25:51 GMT</lastBuildDate>
     <item>
       <title>OpenAI 與 Moonshot 合作導入更早介入措施，協助防止與暴力相關的傷害</title>
       <link>https://openai.com/index/violence-interventions-in-chatgpt</link>
@@ -120,6 +120,15 @@
       <media:content url="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/GQAI_Blog_Hero_2784x1566.max-600x600.format-webp.webp" medium="image" type="image/webp" width="540" height="540"/>
       <media:thumbnail url="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/GQAI_Blog_Hero_2784x1566.max-600x600.format-webp.webp"/>
       <content:encoded><![CDATA[<p><img src="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/GQAI_Blog_Hero_2784x1566.max-600x600.format-webp.webp" alt=""></p><p>MIT 將在新的 Quantum Systems Laboratory 設置 Google 的首台校內商用量子電腦。</p>]]></content:encoded>
+    </item>
+    <item>
+      <title>AI 會用多少水和電？</title>
+      <link>https://openai.com/index/how-much-water-and-electricity-does-ai-use</link>
+      <guid isPermaLink="false">https://openai.com/index/how-much-water-and-electricity-does-ai-use</guid>
+      <pubDate>Wed, 09 Dec 2026 09:00:00 GMT</pubDate>
+      <source url="https://openai.com/news/rss.xml">OpenAI News</source>
+      <dc:creator>OpenAI News</dc:creator>
+      <description>新的研究估算了用於回應 ChatGPT 和 Codex 查詢所消耗的能源、水資源與排放量。了解研究結果、方法與限制。</description>
     </item>
     <item>
       <title>人們在 2026 年如何以新的方式搜尋</title>
@@ -665,15 +674,6 @@
       <description>GoDaddy 使用 OpenAI Daybreak 來加速程式碼審查和漏洞分流、強化紅隊演練，並將安全測試整合到產品開發中。</description>
     </item>
     <item>
-      <title>Momentic 打造可隨產品變動而調整的軟體測試</title>
-      <link>https://openai.com/business/customer-stories/momentic</link>
-      <guid isPermaLink="false">https://openai.com/business/customer-stories/momentic</guid>
-      <pubDate>Wed, 02 Dec 2026 00:00:00 GMT</pubDate>
-      <source url="https://openai.com/news/rss.xml">OpenAI News</source>
-      <dc:creator>OpenAI News</dc:creator>
-      <description>Momentic 使用 GPT-6.2 Sol 和 GPT-6 Luna，其代理可測試工作流程、進行 bug bash 應用程式、診斷故障等，讓工程師能專注於開發。</description>
-    </item>
-    <item>
       <title>讓更多人在 ChatGPT 中使用 Dots</title>
       <link>https://openai.com/index/bringing-dots-to-more-people-in-chatgpt</link>
       <guid isPermaLink="false">https://openai.com/index/bringing-dots-to-more-people-in-chatgpt</guid>
@@ -681,6 +681,15 @@
       <source url="https://openai.com/news/rss.xml">OpenAI News</source>
       <dc:creator>OpenAI News</dc:creator>
       <description>Dots 現已於全球的 ChatGPT Plus 提供。取得一個能處理日常工作、跨你的應用程式運作，並在家中與工作場合都能提供協助的主動式助理。</description>
+    </item>
+    <item>
+      <title>Momentic 打造可隨產品變動而調整的軟體測試</title>
+      <link>https://openai.com/business/customer-stories/momentic</link>
+      <guid isPermaLink="false">https://openai.com/business/customer-stories/momentic</guid>
+      <pubDate>Wed, 02 Dec 2026 00:00:00 GMT</pubDate>
+      <source url="https://openai.com/news/rss.xml">OpenAI News</source>
+      <dc:creator>OpenAI News</dc:creator>
+      <description>Momentic 使用 GPT-6.2 Sol 和 GPT-6 Luna，其代理可測試工作流程、進行 bug bash 應用程式、診斷故障等，讓工程師能專注於開發。</description>
     </item>
     <item>
       <title>NVIDIA 的 Kari Briski：開放模型正在推動「開發與建構軟體的根本性轉變」</title>
@@ -1001,22 +1010,13 @@
       <description>了解 OpenAI 如何打造 Performance Factory，這是一套由 Codex 驅動的工作流程系統，能找出並修正效能問題，協助維持 ChatGPT 的速度。</description>
     </item>
     <item>
-      <title>實際查看 PR 掃描</title>
-      <link>https://openai.com/business/learn/pr-scans-demo</link>
-      <guid isPermaLink="false">https://openai.com/business/learn/pr-scans-demo</guid>
+      <title>部署 Daybreak Red</title>
+      <link>https://openai.com/business/learn/deploying-daybreak-red</link>
+      <guid isPermaLink="false">https://openai.com/business/learn/deploying-daybreak-red</guid>
       <pubDate>Thu, 19 Nov 2026 00:00:00 GMT</pubDate>
       <source url="https://openai.com/news/rss.xml">OpenAI News</source>
       <dc:creator>OpenAI News</dc:creator>
-      <description>觀看 PR 掃描的導覽，看看簡報者如何在 pull request 工作流程中檢視掃描結果。</description>
-    </item>
-    <item>
-      <title>開始使用 Daybreak Blue</title>
-      <link>https://openai.com/business/learn/daybreak-blue-onboarding-demo</link>
-      <guid isPermaLink="false">https://openai.com/business/learn/daybreak-blue-onboarding-demo</guid>
-      <pubDate>Thu, 19 Nov 2026 00:00:00 GMT</pubDate>
-      <source url="https://openai.com/news/rss.xml">OpenAI News</source>
-      <dc:creator>OpenAI News</dc:creator>
-      <description>觀看 Daybreak Blue 的入門導覽，深入了解設定體驗以及如何開始使用。</description>
+      <description>探索 Daybreak Red 的監督式安全調查參考架構，包括安全控制、設定和監控。</description>
     </item>
     <item>
       <title>探索 Codex 安全外掛</title>
@@ -1028,13 +1028,22 @@
       <description>觀看 Codex 安全外掛的示範，看看實際工作流程，從開始使用到檢視錄影中顯示的結果。</description>
     </item>
     <item>
-      <title>部署 Daybreak Red</title>
-      <link>https://openai.com/business/learn/deploying-daybreak-red</link>
-      <guid isPermaLink="false">https://openai.com/business/learn/deploying-daybreak-red</guid>
+      <title>開始使用 Daybreak Blue</title>
+      <link>https://openai.com/business/learn/daybreak-blue-onboarding-demo</link>
+      <guid isPermaLink="false">https://openai.com/business/learn/daybreak-blue-onboarding-demo</guid>
       <pubDate>Thu, 19 Nov 2026 00:00:00 GMT</pubDate>
       <source url="https://openai.com/news/rss.xml">OpenAI News</source>
       <dc:creator>OpenAI News</dc:creator>
-      <description>探索 Daybreak Red 的監督式安全調查參考架構，包括安全控制、設定和監控。</description>
+      <description>觀看 Daybreak Blue 的入門導覽，深入了解設定體驗以及如何開始使用。</description>
+    </item>
+    <item>
+      <title>實際查看 PR 掃描</title>
+      <link>https://openai.com/business/learn/pr-scans-demo</link>
+      <guid isPermaLink="false">https://openai.com/business/learn/pr-scans-demo</guid>
+      <pubDate>Thu, 19 Nov 2026 00:00:00 GMT</pubDate>
+      <source url="https://openai.com/news/rss.xml">OpenAI News</source>
+      <dc:creator>OpenAI News</dc:creator>
+      <description>觀看 PR 掃描的導覽，看看簡報者如何在 pull request 工作流程中檢視掃描結果。</description>
     </item>
     <item>
       <title>認識 2026 App Store Awards 入圍名單</title>
@@ -1284,15 +1293,6 @@
       <description>OpenAI 如何與北約及盟國的網路安全機構合作，協助受信任的防禦方找出漏洞、測試修補並保護關鍵系統。</description>
     </item>
     <item>
-      <title>為智利推出 OpenAI</title>
-      <link>https://openai.com/index/introducing-openai-for-chile</link>
-      <guid isPermaLink="false">https://openai.com/index/introducing-openai-for-chile</guid>
-      <pubDate>Tue, 17 Nov 2026 00:00:00 GMT</pubDate>
-      <source url="https://openai.com/news/rss.xml">OpenAI News</source>
-      <dc:creator>OpenAI News</dc:creator>
-      <description>OpenAI 與智利政府正合作，以支持負責任的 AI 採用、培養公部門技能，並協助當地新創公司開發 AI 應用程式。</description>
-    </item>
-    <item>
       <title>Astra for Law 在法律智能方面領先</title>
       <link>https://openai.com/index/astra-law-6-2</link>
       <guid isPermaLink="false">https://openai.com/index/astra-law-6-2</guid>
@@ -1300,6 +1300,15 @@
       <source url="https://openai.com/news/rss.xml">OpenAI News</source>
       <dc:creator>OpenAI News</dc:creator>
       <description>Astra for Law 在涵蓋 24 個法律領域的發佈評測中排名第一。每位 ChatGPT Enterprise 客戶現在都可以申請存取。</description>
+    </item>
+    <item>
+      <title>為智利推出 OpenAI</title>
+      <link>https://openai.com/index/introducing-openai-for-chile</link>
+      <guid isPermaLink="false">https://openai.com/index/introducing-openai-for-chile</guid>
+      <pubDate>Tue, 17 Nov 2026 00:00:00 GMT</pubDate>
+      <source url="https://openai.com/news/rss.xml">OpenAI News</source>
+      <dc:creator>OpenAI News</dc:creator>
+      <description>OpenAI 與智利政府正合作，以支持負責任的 AI 採用、培養公部門技能，並協助當地新創公司開發 AI 應用程式。</description>
     </item>
     <item>
       <title>資安 AI 新創 Corma 在約 3 個月內達到 10 億美元估值</title>
@@ -1410,15 +1419,6 @@
       <description>LVMH 媒體部門與 OpenAI 宣布合作，以透過 AI 支持新聞業，並讓其出版內容能透過 ChatGPT 更容易取得。</description>
     </item>
     <item>
-      <title>透過 ChatGPT for Healthcare 推動照護向前邁進的更多方式</title>
-      <link>https://openai.com/index/more-ways-to-move-care-forward-with-chatgpt-for-healthcare</link>
-      <guid isPermaLink="false">https://openai.com/index/more-ways-to-move-care-forward-with-chatgpt-for-healthcare</guid>
-      <pubDate>Mon, 16 Nov 2026 06:00:00 GMT</pubDate>
-      <source url="https://openai.com/news/rss.xml">OpenAI News</source>
-      <dc:creator>OpenAI News</dc:creator>
-      <description>推出電腦使用代理、更完善的臨床回答，以及可跨醫療軟體運作、協助實際完成工作的全新醫療外掛程式。</description>
-    </item>
-    <item>
       <title>推進醫療團隊的電腦使用代理</title>
       <link>https://openai.com/index/advancing-computer-use-for-healthcare-teams</link>
       <guid isPermaLink="false">https://openai.com/index/advancing-computer-use-for-healthcare-teams</guid>
@@ -1426,6 +1426,15 @@
       <source url="https://openai.com/news/rss.xml">OpenAI News</source>
       <dc:creator>OpenAI News</dc:creator>
       <description/>
+    </item>
+    <item>
+      <title>透過 ChatGPT for Healthcare 推動照護向前邁進的更多方式</title>
+      <link>https://openai.com/index/more-ways-to-move-care-forward-with-chatgpt-for-healthcare</link>
+      <guid isPermaLink="false">https://openai.com/index/more-ways-to-move-care-forward-with-chatgpt-for-healthcare</guid>
+      <pubDate>Mon, 16 Nov 2026 06:00:00 GMT</pubDate>
+      <source url="https://openai.com/news/rss.xml">OpenAI News</source>
+      <dc:creator>OpenAI News</dc:creator>
+      <description>推出電腦使用代理、更完善的臨床回答，以及可跨醫療軟體運作、協助實際完成工作的全新醫療外掛程式。</description>
     </item>
     <item>
       <title>Apple 推出研究計畫，探索 AI 在健康領域的應用</title>
@@ -1869,15 +1878,6 @@
       <source url="https://openai.com/news/rss.xml">OpenAI News</source>
       <dc:creator>OpenAI News</dc:creator>
       <description>了解 ChatGPT 和 Codex 如何協助工程師加速 CAD、PCB 設計、模擬，以及實體世界中的其他工作流程。</description>
-    </item>
-    <item>
-      <title>Cisco 如何運用 OpenAI 以機器速度防禦</title>
-      <link>https://openai.com/index/cisco-cyber</link>
-      <guid isPermaLink="false">https://openai.com/index/cisco-cyber</guid>
-      <pubDate>Tue, 03 Nov 2026 08:00:00 GMT</pubDate>
-      <source url="https://openai.com/news/rss.xml">OpenAI News</source>
-      <dc:creator>OpenAI News</dc:creator>
-      <description>Cisco 結合網路智慧與 OpenAI 模型來強化企業資安。了解它如何建立更具適應性的防禦。</description>
     </item>
     <item>
       <title>Apple 公布第四季度財報</title>
