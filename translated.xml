@@ -5,7 +5,7 @@
     <link>https://zhis-dylan.github.io/rss-t/translated.xml</link>
     <description>多來源 RSS 的繁體中文（台灣）翻譯</description>
     <language>zh-TW</language>
-    <lastBuildDate>Thu, 10 Dec 2026 17:04:40 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 10 Dec 2026 17:19:52 GMT</lastBuildDate>
     <item>
       <title>透過 Gemini 的新連結應用程式，交辦更多待辦事項。</title>
       <link>https://blog.google/innovation-and-ai/products/gemini-app/connected-apps/</link>
@@ -17,6 +17,30 @@
       <media:content url="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Gemini_Connected_Apps_social.max-600x600.format-webp.webp" medium="image" type="image/webp" width="540" height="540"/>
       <media:thumbnail url="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Gemini_Connected_Apps_social.max-600x600.format-webp.webp"/>
       <content:encoded><![CDATA[<p><img src="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Gemini_Connected_Apps_social.max-600x600.format-webp.webp" alt=""></p><p>我們至今已在 Gemini 推出超過 70 個連結應用程式，讓你更容易把雜務交出去，完成更多事情。你不必在不同應用程式之間切換，而是可以…</p>]]></content:encoded>
+    </item>
+    <item>
+      <title>真實世界音訊的準確、穩健轉錄</title>
+      <link>https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/</link>
+      <guid isPermaLink="false">https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/</guid>
+      <pubDate>Thu, 10 Dec 2026 17:00:00 GMT</pubDate>
+      <source url="https://blog.google/rss/">The Keyword</source>
+      <dc:creator>The Keyword</dc:creator>
+      <description>Gemini Transcribe 1 和 Live 1 帶來更高準確度的語音代理串流、8 小時批次轉錄，以及 1,000 個術語偏向。</description>
+      <media:content url="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/gemini_transcribe_bundle__blog-.max-600x600.format-webp.webp" medium="image" type="image/webp" width="540" height="540"/>
+      <media:thumbnail url="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/gemini_transcribe_bundle__blog-.max-600x600.format-webp.webp"/>
+      <content:encoded><![CDATA[<p><img src="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/gemini_transcribe_bundle__blog-.max-600x600.format-webp.webp" alt=""></p><p>Gemini Transcribe 1 和 Live 1 帶來更高準確度的語音代理串流、8 小時批次轉錄，以及 1,000 個術語偏向。</p>]]></content:encoded>
+    </item>
+    <item>
+      <title>運用 12 月的 Demand Gen Drop，在 2027 年激發新的需求。</title>
+      <link>https://blog.google/products/ads-commerce/demand-gen-drop-december-2026/</link>
+      <guid isPermaLink="false">https://blog.google/products/ads-commerce/demand-gen-drop-december-2026/</guid>
+      <pubDate>Thu, 10 Dec 2026 17:00:00 GMT</pubDate>
+      <source url="https://blog.google/rss/">The Keyword</source>
+      <dc:creator>The Keyword</dc:creator>
+      <description>YouTube 12 月 Demand Gen Drop 讓你更容易透過可購物廣告、詳細成效報表等功能激發新需求。</description>
+      <media:content url="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Demand_Gen_Drop_-_December_2026.max-600x600.format-webp.webp" medium="image" type="image/webp" width="540" height="540"/>
+      <media:thumbnail url="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Demand_Gen_Drop_-_December_2026.max-600x600.format-webp.webp"/>
+      <content:encoded><![CDATA[<p><img src="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Demand_Gen_Drop_-_December_2026.max-600x600.format-webp.webp" alt=""></p><p>YouTube 12 月 Demand Gen Drop 讓你更容易透過可購物廣告、詳細成效報表等功能激發新需求。</p>]]></content:encoded>
     </item>
     <item>
       <title>SynthID Detector 的新更新</title>
@@ -43,18 +67,6 @@
       <content:encoded><![CDATA[<p><img src="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/UCP_checkout_hero.max-600x600.format-webp.webp" alt=""></p><p>了解 Universal Commerce Protocol（UCP）如何為 YouTube Ads、Shopify、BigCommerce 等平台帶來無摩擦的直接結帳。</p>]]></content:encoded>
     </item>
     <item>
-      <title>Playground 正在擴展到全球更多國家和語言。</title>
-      <link>https://blog.google/innovation-and-ai/technology/ai/playground-expansion/</link>
-      <guid isPermaLink="false">https://blog.google/innovation-and-ai/technology/ai/playground-expansion/</guid>
-      <pubDate>Thu, 10 Dec 2026 17:00:00 GMT</pubDate>
-      <source url="https://blog.google/rss/">The Keyword</source>
-      <dc:creator>The Keyword</dc:creator>
-      <description>Google Playground 擴展到 30 多個新國家與 40 多種語言。無需寫程式即可建立並分享瀏覽器遊戲。看看有哪些新功能。</description>
-      <media:content url="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/playgroundbanner.max-600x600.format-webp.webp" medium="image" type="image/webp" width="540" height="540"/>
-      <media:thumbnail url="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/playgroundbanner.max-600x600.format-webp.webp"/>
-      <content:encoded><![CDATA[<p><img src="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/playgroundbanner.max-600x600.format-webp.webp" alt=""></p><p>Google Playground 擴展到 30 多個新國家與 40 多種語言。無需寫程式即可建立並分享瀏覽器遊戲。看看有哪些新功能。</p>]]></content:encoded>
-    </item>
-    <item>
       <title>美國醫學會將我們的 AI 訓練帶給醫療專業人員。</title>
       <link>https://blog.google/company-news/outreach-and-initiatives/grow-with-google/american-medical-association-ai-certificate/</link>
       <guid isPermaLink="false">https://blog.google/company-news/outreach-and-initiatives/grow-with-google/american-medical-association-ai-certificate/</guid>
@@ -67,16 +79,16 @@
       <content:encoded><![CDATA[<p><img src="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Trailer_Thumbnail_Sohini_oeaDPX.max-600x600.format-webp.webp" alt=""></p><p>AMA 現在免費提供 Google AI for Healthcare Professionals Certificate，協助臨床人員取得 CME 學分。了解詳情。</p>]]></content:encoded>
     </item>
     <item>
-      <title>運用 12 月的 Demand Gen Drop，在 2027 年激發新的需求。</title>
-      <link>https://blog.google/products/ads-commerce/demand-gen-drop-december-2026/</link>
-      <guid isPermaLink="false">https://blog.google/products/ads-commerce/demand-gen-drop-december-2026/</guid>
+      <title>Playground 正在擴展到全球更多國家和語言。</title>
+      <link>https://blog.google/innovation-and-ai/technology/ai/playground-expansion/</link>
+      <guid isPermaLink="false">https://blog.google/innovation-and-ai/technology/ai/playground-expansion/</guid>
       <pubDate>Thu, 10 Dec 2026 17:00:00 GMT</pubDate>
       <source url="https://blog.google/rss/">The Keyword</source>
       <dc:creator>The Keyword</dc:creator>
-      <description>YouTube 12 月 Demand Gen Drop 讓你更容易透過可購物廣告、詳細成效報表等功能激發新需求。</description>
-      <media:content url="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Demand_Gen_Drop_-_December_2026.max-600x600.format-webp.webp" medium="image" type="image/webp" width="540" height="540"/>
-      <media:thumbnail url="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Demand_Gen_Drop_-_December_2026.max-600x600.format-webp.webp"/>
-      <content:encoded><![CDATA[<p><img src="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Demand_Gen_Drop_-_December_2026.max-600x600.format-webp.webp" alt=""></p><p>YouTube 12 月 Demand Gen Drop 讓你更容易透過可購物廣告、詳細成效報表等功能激發新需求。</p>]]></content:encoded>
+      <description>Google Playground 擴展到 30 多個新國家與 40 多種語言。無需寫程式即可建立並分享瀏覽器遊戲。看看有哪些新功能。</description>
+      <media:content url="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/playgroundbanner.max-600x600.format-webp.webp" medium="image" type="image/webp" width="540" height="540"/>
+      <media:thumbnail url="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/playgroundbanner.max-600x600.format-webp.webp"/>
+      <content:encoded><![CDATA[<p><img src="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/playgroundbanner.max-600x600.format-webp.webp" alt=""></p><p>Google Playground 擴展到 30 多個新國家與 40 多種語言。無需寫程式即可建立並分享瀏覽器遊戲。看看有哪些新功能。</p>]]></content:encoded>
     </item>
     <item>
       <title>更少瑣事，更多成長空間：Muse for Small Business 在澳洲推出</title>
@@ -92,18 +104,6 @@
       <content:encoded><![CDATA[<p><img src="https://about.fb.com/wp-content/uploads/2026/12/SMB.png?fit=1524%2C838" alt=""></p><p>Muse for Small Business 今天在澳洲推出，將整合的商務工具與 Meta 活動整合在一起，協助店主把事情做好。<br>這篇〈更少瑣事，更多成長空間：Muse for Small Business 在澳洲推出〉最早出現在 Meta Newsroom。</p>]]></content:encoded>
     </item>
     <item>
-      <title>我們與農業局合作以支持美國農民</title>
-      <link>https://blog.google/innovation-and-ai/infrastructure-and-cloud/global-network/american-farm-bureau-federation-partnership/</link>
-      <guid isPermaLink="false">https://blog.google/innovation-and-ai/infrastructure-and-cloud/global-network/american-farm-bureau-federation-partnership/</guid>
-      <pubDate>Thu, 10 Dec 2026 16:00:00 GMT</pubDate>
-      <source url="https://blog.google/rss/">The Keyword</source>
-      <dc:creator>The Keyword</dc:creator>
-      <description>我們正與美國農業局聯合會合作，支持鄉村新創、提供免費培訓，並直接聆聽農民的意見。</description>
-      <media:content url="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Indiana_Geo.max-600x600.format-webp.webp" medium="image" type="image/webp" width="540" height="540"/>
-      <media:thumbnail url="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Indiana_Geo.max-600x600.format-webp.webp"/>
-      <content:encoded><![CDATA[<p><img src="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Indiana_Geo.max-600x600.format-webp.webp" alt=""></p><p>我們正與美國農業局聯合會合作，支持鄉村新創、提供免費培訓，並直接聆聽農民的意見。</p>]]></content:encoded>
-    </item>
-    <item>
       <title>我們最新的詐騙與欺詐警示</title>
       <link>https://blog.google/innovation-and-ai/technology/safety-security/fraud-scams-advisory-december-2026/</link>
       <guid isPermaLink="false">https://blog.google/innovation-and-ai/technology/safety-security/fraud-scams-advisory-december-2026/</guid>
@@ -114,6 +114,18 @@
       <media:content url="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/OnlineScamsAdvisory.max-600x600.format-webp.webp" medium="image" type="image/webp" width="540" height="540"/>
       <media:thumbnail url="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/OnlineScamsAdvisory.max-600x600.format-webp.webp"/>
       <content:encoded><![CDATA[<p><img src="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/OnlineScamsAdvisory.max-600x600.format-webp.webp" alt=""></p><p>來自 Google 責任、信任與安全團隊的最新線上詐騙趨勢概覽。</p>]]></content:encoded>
+    </item>
+    <item>
+      <title>我們與農業局合作以支持美國農民</title>
+      <link>https://blog.google/innovation-and-ai/infrastructure-and-cloud/global-network/american-farm-bureau-federation-partnership/</link>
+      <guid isPermaLink="false">https://blog.google/innovation-and-ai/infrastructure-and-cloud/global-network/american-farm-bureau-federation-partnership/</guid>
+      <pubDate>Thu, 10 Dec 2026 16:00:00 GMT</pubDate>
+      <source url="https://blog.google/rss/">The Keyword</source>
+      <dc:creator>The Keyword</dc:creator>
+      <description>我們正與美國農業局聯合會合作，支持鄉村新創、提供免費培訓，並直接聆聽農民的意見。</description>
+      <media:content url="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Indiana_Geo.max-600x600.format-webp.webp" medium="image" type="image/webp" width="540" height="540"/>
+      <media:thumbnail url="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Indiana_Geo.max-600x600.format-webp.webp"/>
+      <content:encoded><![CDATA[<p><img src="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Indiana_Geo.max-600x600.format-webp.webp" alt=""></p><p>我們正與美國農業局聯合會合作，支持鄉村新創、提供免費培訓，並直接聆聽農民的意見。</p>]]></content:encoded>
     </item>
     <item>
       <title>投資舊金山</title>
@@ -241,16 +253,16 @@
       <content:encoded><![CDATA[<p><img src="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/DSC_4849.max-600x600.format-webp.webp" alt=""></p><p>Google DeepMind 和 Cancer Research UK 推出一項資料科學獎學金，打造用於癌症研究的 agentic AI 工具。詳情請見。</p>]]></content:encoded>
     </item>
     <item>
-      <title>我們正在共同設計一款供政策制定者使用的 AI 研究助理。</title>
-      <link>https://blog.google/innovation-and-ai/models-and-research/google-research/policy-compass-south-africa-ai-research/</link>
-      <guid isPermaLink="false">https://blog.google/innovation-and-ai/models-and-research/google-research/policy-compass-south-africa-ai-research/</guid>
+      <title>與科學家和臨床醫師合作推進癌症研究</title>
+      <link>https://blog.google/innovation-and-ai/technology/health/ai-cancer-research-partnerships/</link>
+      <guid isPermaLink="false">https://blog.google/innovation-and-ai/technology/health/ai-cancer-research-partnerships/</guid>
       <pubDate>Wed, 09 Dec 2026 17:00:00 GMT</pubDate>
       <source url="https://blog.google/rss/">The Keyword</source>
       <dc:creator>The Keyword</dc:creator>
-      <description>Google 正在共同設計 Policy Compass，這是一款 AI 助理，可協助南非的政策制定者測試政策草案。了解詳情。</description>
-      <media:content url="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/01_Body_Photo_-_Policy_Compass_.max-600x600.format-webp.webp" medium="image" type="image/webp" width="540" height="540"/>
-      <media:thumbnail url="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/01_Body_Photo_-_Policy_Compass_.max-600x600.format-webp.webp"/>
-      <content:encoded><![CDATA[<p><img src="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/01_Body_Photo_-_Policy_Compass_.max-600x600.format-webp.webp" alt=""></p><p>Google 正在共同設計 Policy Compass，這是一款 AI 助理，可協助南非的政策制定者測試政策草案。了解詳情。</p>]]></content:encoded>
+      <description>研究人員和臨床醫師如何使用 Google 的 AI 工具來研究腫瘤 DNA、探索更早期的偵測，以及應對治療抗藥性。</description>
+      <media:content url="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/aneod_breast_lung_blog_hero_tri.max-600x600.format-webp.webp" medium="image" type="image/webp" width="540" height="540"/>
+      <media:thumbnail url="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/aneod_breast_lung_blog_hero_tri.max-600x600.format-webp.webp"/>
+      <content:encoded><![CDATA[<p><img src="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/aneod_breast_lung_blog_hero_tri.max-600x600.format-webp.webp" alt=""></p><p>研究人員和臨床醫師如何使用 Google 的 AI 工具來研究腫瘤 DNA、探索更早期的偵測，以及應對治療抗藥性。</p>]]></content:encoded>
     </item>
     <item>
       <title>探索 2026 年 Google TV 上最受歡迎的電影和節目</title>
@@ -277,6 +289,18 @@
       <content:encoded><![CDATA[<p><img src="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Gemini_Wedding_hero.max-600x600.format-webp.webp" alt=""></p><p>讓 Gemini 幫你減輕婚禮籌備的壓力。以下是如何把繁瑣雜務交出去，從場地研究到座位表都可以。</p>]]></content:encoded>
     </item>
     <item>
+      <title>我們正在共同設計一款供政策制定者使用的 AI 研究助理。</title>
+      <link>https://blog.google/innovation-and-ai/models-and-research/google-research/policy-compass-south-africa-ai-research/</link>
+      <guid isPermaLink="false">https://blog.google/innovation-and-ai/models-and-research/google-research/policy-compass-south-africa-ai-research/</guid>
+      <pubDate>Wed, 09 Dec 2026 17:00:00 GMT</pubDate>
+      <source url="https://blog.google/rss/">The Keyword</source>
+      <dc:creator>The Keyword</dc:creator>
+      <description>Google 正在共同設計 Policy Compass，這是一款 AI 助理，可協助南非的政策制定者測試政策草案。了解詳情。</description>
+      <media:content url="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/01_Body_Photo_-_Policy_Compass_.max-600x600.format-webp.webp" medium="image" type="image/webp" width="540" height="540"/>
+      <media:thumbnail url="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/01_Body_Photo_-_Policy_Compass_.max-600x600.format-webp.webp"/>
+      <content:encoded><![CDATA[<p><img src="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/01_Body_Photo_-_Policy_Compass_.max-600x600.format-webp.webp" alt=""></p><p>Google 正在共同設計 Policy Compass，這是一款 AI 助理，可協助南非的政策制定者測試政策草案。了解詳情。</p>]]></content:encoded>
+    </item>
+    <item>
       <title>Search Live 為你的語音對話新增視覺回應。</title>
       <link>https://blog.google/products-and-platforms/products/search/search-live-visual-responses-gemini-4-live/</link>
       <guid isPermaLink="false">https://blog.google/products-and-platforms/products/search/search-live-visual-responses-gemini-4-live/</guid>
@@ -289,18 +313,6 @@
       <content:encoded><![CDATA[<p><img src="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/SearchLive_socialshare.max-600x600.format-webp.webp" alt=""></p><p>Google Search Live 現在提供視覺回應，支援語音對話。了解詳情。</p>]]></content:encoded>
     </item>
     <item>
-      <title>與科學家和臨床醫師合作推進癌症研究</title>
-      <link>https://blog.google/innovation-and-ai/technology/health/ai-cancer-research-partnerships/</link>
-      <guid isPermaLink="false">https://blog.google/innovation-and-ai/technology/health/ai-cancer-research-partnerships/</guid>
-      <pubDate>Wed, 09 Dec 2026 17:00:00 GMT</pubDate>
-      <source url="https://blog.google/rss/">The Keyword</source>
-      <dc:creator>The Keyword</dc:creator>
-      <description>研究人員和臨床醫師如何使用 Google 的 AI 工具來研究腫瘤 DNA、探索更早期的偵測，以及應對治療抗藥性。</description>
-      <media:content url="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/aneod_breast_lung_blog_hero_tri.max-600x600.format-webp.webp" medium="image" type="image/webp" width="540" height="540"/>
-      <media:thumbnail url="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/aneod_breast_lung_blog_hero_tri.max-600x600.format-webp.webp"/>
-      <content:encoded><![CDATA[<p><img src="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/aneod_breast_lung_blog_hero_tri.max-600x600.format-webp.webp" alt=""></p><p>研究人員和臨床醫師如何使用 Google 的 AI 工具來研究腫瘤 DNA、探索更早期的偵測，以及應對治療抗藥性。</p>]]></content:encoded>
-    </item>
-    <item>
       <title>Mazda 和 OpenAI 如何透過 Astra 重新思考汽車設計</title>
       <link>https://openai.com/index/mazda-openai-automotive-design-astra</link>
       <guid isPermaLink="false">https://openai.com/index/mazda-openai-automotive-design-astra</guid>
@@ -308,18 +320,6 @@
       <source url="https://openai.com/news/rss.xml">OpenAI News</source>
       <dc:creator>OpenAI News</dc:creator>
       <description>Mazda 和 OpenAI 探索用於汽車設計的 AI 代理，利用模擬來測試碰撞零件、改善空氣力學，並為未來研究提供參考。</description>
-    </item>
-    <item>
-      <title>將 Gemini 代理帶給各地企業</title>
-      <link>https://blog.google/company-news/inside-google/message-ceo/gemini-agent-expansion/</link>
-      <guid isPermaLink="false">https://blog.google/company-news/inside-google/message-ceo/gemini-agent-expansion/</guid>
-      <pubDate>Wed, 09 Dec 2026 14:30:00 GMT</pubDate>
-      <source url="https://blog.google/rss/">The Keyword</source>
-      <dc:creator>The Keyword</dc:creator>
-      <description>Gemini 代理可以回答問題、執行知識型工作，並且只要透過單一提示框就能產生程式碼。</description>
-      <media:content url="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/gemini-agent-hero-enterprise-th.max-600x600.format-webp.webp" medium="image" type="image/webp" width="540" height="540"/>
-      <media:thumbnail url="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/gemini-agent-hero-enterprise-th.max-600x600.format-webp.webp"/>
-      <content:encoded><![CDATA[<p><img src="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/gemini-agent-hero-enterprise-th.max-600x600.format-webp.webp" alt=""></p><p>Gemini 代理可以回答問題、執行知識型工作，並且只要透過單一提示框就能產生程式碼。</p>]]></content:encoded>
     </item>
     <item>
       <title>協助年長者遠離詐騙風險</title>
