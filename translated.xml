@@ -5,7 +5,7 @@
     <link>https://zhis-dylan.github.io/rss-t/translated.xml</link>
     <description>多來源 RSS 的繁體中文（台灣）翻譯</description>
     <language>zh-TW</language>
-    <lastBuildDate>Thu, 10 Dec 2026 20:51:22 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 10 Dec 2026 21:06:33 GMT</lastBuildDate>
     <item>
       <title>在 Chrome 中透過 3 項技能更新完成更多工作</title>
       <link>https://blog.google/products-and-platforms/products/chrome/gemini-chrome-skills-update/</link>
@@ -183,6 +183,15 @@
       <content:encoded><![CDATA[<p><img src="https://about.fb.com/wp-content/uploads/2026/12/Museum-Of-Ordinary-Things-poster-Instagrams-microdrama-series-2026.jpg.jpeg?fit=8000%2C4500" alt=""></p><p>今天，Instagram 在印度推出了第二部微短劇系列。這個系列旨在突顯連結如何經常促使人們勇於嘗試創意冒險。<br>這篇〈Instagram 推出即時微短劇，慶祝創意協作背後的連結〉最早刊登於 Meta Newsroom。</p>]]></content:encoded>
     </item>
     <item>
+      <title>澳洲使用者的額外隱私資訊</title>
+      <link>https://openai.com/policies/au-privacy-information</link>
+      <guid isPermaLink="false">https://openai.com/policies/au-privacy-information</guid>
+      <pubDate>Thu, 10 Dec 2026 12:00:00 GMT</pubDate>
+      <source url="https://openai.com/news/rss.xml">OpenAI News</source>
+      <dc:creator>OpenAI News</dc:creator>
+      <description>了解 OpenAI 的電腦程式可能如何使用個人資訊來管理帳戶，並為澳洲使用者個人化服務。</description>
+    </item>
+    <item>
       <title>我們如何在伊利諾州培育可應對量子時代的人才。</title>
       <link>https://blog.google/company-news/outreach-and-initiatives/google-org/quantum-ready-workforce-illinois/</link>
       <guid isPermaLink="false">https://blog.google/company-news/outreach-and-initiatives/google-org/quantum-ready-workforce-illinois/</guid>
@@ -193,6 +202,15 @@
       <media:content url="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/ss_in_line_cryostatcollaboratio.max-600x600.format-webp.webp" medium="image" type="image/webp" width="540" height="540"/>
       <media:thumbnail url="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/ss_in_line_cryostatcollaboratio.max-600x600.format-webp.webp"/>
       <content:encoded><![CDATA[<p><img src="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/ss_in_line_cryostatcollaboratio.max-600x600.format-webp.webp" alt=""></p><p>Google 正在投資 300 萬美元，在新的伊利諾州量子園區培訓超過 18,000 名伊利諾州居民，為量子與科技職缺做準備。了解詳情。</p>]]></content:encoded>
+    </item>
+    <item>
+      <title>使用 AI 重建分子結構</title>
+      <link>https://openai.com/index/reconstructing-molecular-structures-with-ai</link>
+      <guid isPermaLink="false">https://openai.com/index/reconstructing-molecular-structures-with-ai</guid>
+      <pubDate>Thu, 10 Dec 2026 08:00:00 GMT</pubDate>
+      <source url="https://openai.com/news/rss.xml">OpenAI News</source>
+      <dc:creator>OpenAI News</dc:creator>
+      <description>OpenAI 和 Ligo Biosciences 建立了 CryoAnalysisBench，用於測試 AI 在 100 項 cryo-EM 任務上的表現。GPT-6.2 Astra 在某些較簡單的分子結構上表現與專家結果相當。</description>
     </item>
     <item>
       <title>這些組織正將 AI 應用於氣候與自然解決方案</title>
@@ -694,15 +712,6 @@
       <description>GoDaddy 使用 OpenAI Daybreak 來加速程式碼審查和漏洞分流、強化紅隊演練，並將安全測試整合到產品開發中。</description>
     </item>
     <item>
-      <title>Momentic 打造可隨產品變動而調整的軟體測試</title>
-      <link>https://openai.com/business/customer-stories/momentic</link>
-      <guid isPermaLink="false">https://openai.com/business/customer-stories/momentic</guid>
-      <pubDate>Wed, 02 Dec 2026 00:00:00 GMT</pubDate>
-      <source url="https://openai.com/news/rss.xml">OpenAI News</source>
-      <dc:creator>OpenAI News</dc:creator>
-      <description>Momentic 使用 GPT-6.2 Sol 和 GPT-6 Luna，其代理可測試工作流程、進行 bug bash 應用程式、診斷故障等，讓工程師能專注於開發。</description>
-    </item>
-    <item>
       <title>讓更多人在 ChatGPT 中使用 Dots</title>
       <link>https://openai.com/index/bringing-dots-to-more-people-in-chatgpt</link>
       <guid isPermaLink="false">https://openai.com/index/bringing-dots-to-more-people-in-chatgpt</guid>
@@ -710,6 +719,15 @@
       <source url="https://openai.com/news/rss.xml">OpenAI News</source>
       <dc:creator>OpenAI News</dc:creator>
       <description>Dots 現已於全球的 ChatGPT Plus 提供。取得一個能處理日常工作、跨你的應用程式運作，並在家中與工作場合都能提供協助的主動式助理。</description>
+    </item>
+    <item>
+      <title>Momentic 打造可隨產品變動而調整的軟體測試</title>
+      <link>https://openai.com/business/customer-stories/momentic</link>
+      <guid isPermaLink="false">https://openai.com/business/customer-stories/momentic</guid>
+      <pubDate>Wed, 02 Dec 2026 00:00:00 GMT</pubDate>
+      <source url="https://openai.com/news/rss.xml">OpenAI News</source>
+      <dc:creator>OpenAI News</dc:creator>
+      <description>Momentic 使用 GPT-6.2 Sol 和 GPT-6 Luna，其代理可測試工作流程、進行 bug bash 應用程式、診斷故障等，讓工程師能專注於開發。</description>
     </item>
     <item>
       <title>NVIDIA 的 Kari Briski：開放模型正在推動「開發與建構軟體的根本性轉變」</title>
@@ -1030,15 +1048,6 @@
       <description>了解 OpenAI 如何打造 Performance Factory，這是一套由 Codex 驅動的工作流程系統，能找出並修正效能問題，協助維持 ChatGPT 的速度。</description>
     </item>
     <item>
-      <title>探索 Codex 安全外掛</title>
-      <link>https://openai.com/business/learn/codex-security-plugin-demo</link>
-      <guid isPermaLink="false">https://openai.com/business/learn/codex-security-plugin-demo</guid>
-      <pubDate>Thu, 19 Nov 2026 00:00:00 GMT</pubDate>
-      <source url="https://openai.com/news/rss.xml">OpenAI News</source>
-      <dc:creator>OpenAI News</dc:creator>
-      <description>觀看 Codex 安全外掛的示範，看看實際工作流程，從開始使用到檢視錄影中顯示的結果。</description>
-    </item>
-    <item>
       <title>部署 Daybreak Red</title>
       <link>https://openai.com/business/learn/deploying-daybreak-red</link>
       <guid isPermaLink="false">https://openai.com/business/learn/deploying-daybreak-red</guid>
@@ -1048,13 +1057,13 @@
       <description>探索 Daybreak Red 的監督式安全調查參考架構，包括安全控制、設定和監控。</description>
     </item>
     <item>
-      <title>實際查看 PR 掃描</title>
-      <link>https://openai.com/business/learn/pr-scans-demo</link>
-      <guid isPermaLink="false">https://openai.com/business/learn/pr-scans-demo</guid>
+      <title>探索 Codex 安全外掛</title>
+      <link>https://openai.com/business/learn/codex-security-plugin-demo</link>
+      <guid isPermaLink="false">https://openai.com/business/learn/codex-security-plugin-demo</guid>
       <pubDate>Thu, 19 Nov 2026 00:00:00 GMT</pubDate>
       <source url="https://openai.com/news/rss.xml">OpenAI News</source>
       <dc:creator>OpenAI News</dc:creator>
-      <description>觀看 PR 掃描的導覽，看看簡報者如何在 pull request 工作流程中檢視掃描結果。</description>
+      <description>觀看 Codex 安全外掛的示範，看看實際工作流程，從開始使用到檢視錄影中顯示的結果。</description>
     </item>
     <item>
       <title>開始使用 Daybreak Blue</title>
@@ -1066,6 +1075,15 @@
       <description>觀看 Daybreak Blue 的入門導覽，深入了解設定體驗以及如何開始使用。</description>
     </item>
     <item>
+      <title>實際查看 PR 掃描</title>
+      <link>https://openai.com/business/learn/pr-scans-demo</link>
+      <guid isPermaLink="false">https://openai.com/business/learn/pr-scans-demo</guid>
+      <pubDate>Thu, 19 Nov 2026 00:00:00 GMT</pubDate>
+      <source url="https://openai.com/news/rss.xml">OpenAI News</source>
+      <dc:creator>OpenAI News</dc:creator>
+      <description>觀看 PR 掃描的導覽，看看簡報者如何在 pull request 工作流程中檢視掃描結果。</description>
+    </item>
+    <item>
       <title>認識 2026 App Store Awards 入圍名單</title>
       <link>https://www.apple.com/newsroom/2026/11/meet-the-2026-app-store-award-finalists/</link>
       <guid isPermaLink="false">https://www.apple.com/newsroom/2026/11/meet-the-2026-app-store-award-finalists/</guid>
@@ -1075,15 +1093,6 @@
       <description>Apple 公布 2026 App Store Awards 的入圍名單，表揚來自世界各地的 45 位開發者，肯定他們推出的優秀 App 與遊戲。</description>
     </item>
     <item>
-      <title>住友生命的領導者如何協助團隊採用 ChatGPT Enterprise</title>
-      <link>https://openai.com/business/customer-stories/sumitomo-life</link>
-      <guid isPermaLink="false">https://openai.com/business/customer-stories/sumitomo-life</guid>
-      <pubDate>Wed, 18 Nov 2026 08:00:00 GMT</pubDate>
-      <source url="https://openai.com/news/rss.xml">OpenAI News</source>
-      <dc:creator>OpenAI News</dc:creator>
-      <description>住友生命使用 ChatGPT Enterprise 來研究保險公司、準備提案，以及為投資分析起草程式碼。高層的早期使用有助於推動採用。</description>
-    </item>
-    <item>
       <title>研究加速：崎嶇的前沿</title>
       <link>https://openai.com/index/research-acceleration-jagged-frontier</link>
       <guid isPermaLink="false">https://openai.com/index/research-acceleration-jagged-frontier</guid>
@@ -1091,6 +1100,15 @@
       <source url="https://openai.com/news/rss.xml">OpenAI News</source>
       <dc:creator>OpenAI News</dc:creator>
       <description>OpenAI 衡量程式編碼代理如何加速 AI 研究、它們的表現在哪些地方仍然不均，以及這對遞迴式自我改進意味著什麼。</description>
+    </item>
+    <item>
+      <title>住友生命的領導者如何協助團隊採用 ChatGPT Enterprise</title>
+      <link>https://openai.com/business/customer-stories/sumitomo-life</link>
+      <guid isPermaLink="false">https://openai.com/business/customer-stories/sumitomo-life</guid>
+      <pubDate>Wed, 18 Nov 2026 08:00:00 GMT</pubDate>
+      <source url="https://openai.com/news/rss.xml">OpenAI News</source>
+      <dc:creator>OpenAI News</dc:creator>
+      <description>住友生命使用 ChatGPT Enterprise 來研究保險公司、準備提案，以及為投資分析起草程式碼。高層的早期使用有助於推動採用。</description>
     </item>
     <item>
       <title>深入了解 Codex 沙箱</title>
@@ -1120,15 +1138,6 @@
       <description>OpenAI 戰略未來主管 Dean Ball 探討更強大的 AI 可能如何重塑社會，以及人們如何維持對自身制度的掌控。</description>
     </item>
     <item>
-      <title>Le Groupe Figaro 與 OpenAI 合作，將《費加洛報》的新聞帶到 ChatGPT</title>
-      <link>https://openai.com/index/le-groupe-figaro-and-openai-announce-partnership</link>
-      <guid isPermaLink="false">https://openai.com/index/le-groupe-figaro-and-openai-announce-partnership</guid>
-      <pubDate>Wed, 18 Nov 2026 00:00:00 GMT</pubDate>
-      <source url="https://openai.com/news/rss.xml">OpenAI News</source>
-      <dc:creator>OpenAI News</dc:creator>
-      <description>Le Groupe Figaro 與 OpenAI 合作，透過摘要和節錄將《費加洛報》的新聞帶到 ChatGPT，並附上原始報導連結。</description>
-    </item>
-    <item>
       <title>使用 OpenAI 模型推進晶片設計</title>
       <link>https://openai.com/index/advancing-chip-design-with-our-models</link>
       <guid isPermaLink="false">https://openai.com/index/advancing-chip-design-with-our-models</guid>
@@ -1136,6 +1145,15 @@
       <source url="https://openai.com/news/rss.xml">OpenAI News</source>
       <dc:creator>OpenAI News</dc:creator>
       <description>OpenAI 模型最佳化了 Jalapeño 矽晶片中使用的電路，並改良了 RISC‑V 核心設計，展示了以 GPT‑6 Astra 進行 AI 輔助晶片設計的進展。</description>
+    </item>
+    <item>
+      <title>Le Groupe Figaro 與 OpenAI 合作，將《費加洛報》的新聞帶到 ChatGPT</title>
+      <link>https://openai.com/index/le-groupe-figaro-and-openai-announce-partnership</link>
+      <guid isPermaLink="false">https://openai.com/index/le-groupe-figaro-and-openai-announce-partnership</guid>
+      <pubDate>Wed, 18 Nov 2026 00:00:00 GMT</pubDate>
+      <source url="https://openai.com/news/rss.xml">OpenAI News</source>
+      <dc:creator>OpenAI News</dc:creator>
+      <description>Le Groupe Figaro 與 OpenAI 合作，透過摘要和節錄將《費加洛報》的新聞帶到 ChatGPT，並附上原始報導連結。</description>
     </item>
     <item>
       <title>Ignite 2026：打造前沿生態系統</title>
@@ -1846,15 +1864,6 @@
       <description>OpenAI 將收購 Pierre Computer Company，擴展 Codex 用於建構、理解與審查程式碼的工具。</description>
     </item>
     <item>
-      <title>少了上千條通往 root 的路徑</title>
-      <link>https://openai.com/index/a-thousand-fewer-paths-to-root</link>
-      <guid isPermaLink="false">https://openai.com/index/a-thousand-fewer-paths-to-root</guid>
-      <pubDate>Wed, 04 Nov 2026 08:00:00 GMT</pubDate>
-      <source url="https://openai.com/news/rss.xml">OpenAI News</source>
-      <dc:creator>OpenAI News</dc:creator>
-      <description>OpenAI 建立了一條自主化 pipeline，找出、驗證並產生了 Linux kernel 中 948 個本機權限提升漏洞的修補程式。</description>
-    </item>
-    <item>
       <title>Daybreak Red 現已可在 AWS GovCloud（美國東部）使用</title>
       <link>https://openai.com/index/daybreak-red-aws-govcloud</link>
       <guid isPermaLink="false">https://openai.com/index/daybreak-red-aws-govcloud</guid>
@@ -1862,15 +1871,6 @@
       <source url="https://openai.com/news/rss.xml">OpenAI News</source>
       <dc:creator>OpenAI News</dc:creator>
       <description>Daybreak Red 透過 Amazon Bedrock，將 GPT-5.6 Cyber 帶給 AWS GovCloud（美國東部）中經核准的客戶，用於授權的資安工作。</description>
-    </item>
-    <item>
-      <title>介紹 Images 2.6</title>
-      <link>https://openai.com/index/introducing-images-2-6</link>
-      <guid isPermaLink="false">https://openai.com/index/introducing-images-2-6</guid>
-      <pubDate>Wed, 04 Nov 2026 00:00:00 GMT</pubDate>
-      <source url="https://openai.com/news/rss.xml">OpenAI News</source>
-      <dc:creator>OpenAI News</dc:creator>
-      <description>Images 2.6 帶來更快的圖片生成、GIF 製作、更精準的編輯，以及在 ChatGPT、Codex 和 API 中新增的 API 控制項。</description>
     </item>
     <item>
       <title>重新設計的健康 App 擴大語言支援</title>
