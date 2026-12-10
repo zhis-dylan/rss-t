@@ -5,7 +5,19 @@
     <link>https://zhis-dylan.github.io/rss-t/translated.xml</link>
     <description>多來源 RSS 的繁體中文（台灣）翻譯</description>
     <language>zh-TW</language>
-    <lastBuildDate>Thu, 10 Dec 2026 01:58:06 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 10 Dec 2026 02:13:15 GMT</lastBuildDate>
+    <item>
+      <title>這些組織正將 AI 應用於氣候與自然解決方案</title>
+      <link>https://blog.google/innovation-and-ai/models-and-research/google-deepmind/ai-planet-accelerator-demo-day-2026/</link>
+      <guid isPermaLink="false">https://blog.google/innovation-and-ai/models-and-research/google-deepmind/ai-planet-accelerator-demo-day-2026/</guid>
+      <pubDate>Thu, 10 Dec 2026 02:00:00 GMT</pubDate>
+      <source url="https://blog.google/rss/">The Keyword</source>
+      <dc:creator>The Keyword</dc:creator>
+      <description>從減少肥料使用到追蹤紅樹林，16 支亞太團隊在 Google DeepMind Demo Day 分享氣候與自然工具。</description>
+      <media:content url="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/AI_Climate_Nature_hero.max-600x600.format-webp.webp" medium="image" type="image/webp" width="540" height="540"/>
+      <media:thumbnail url="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/AI_Climate_Nature_hero.max-600x600.format-webp.webp"/>
+      <content:encoded><![CDATA[<p><img src="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/AI_Climate_Nature_hero.max-600x600.format-webp.webp" alt=""></p><p>從減少肥料使用到追蹤紅樹林，16 支亞太團隊在 Google DeepMind Demo Day 分享氣候與自然工具。</p>]]></content:encoded>
+    </item>
     <item>
       <title>提升 Gemini Notebook 的品質標準</title>
       <link>https://blog.google/innovation-and-ai/products/gemini-notebook/better-quality-speed-gemini-notebook/</link>
@@ -168,18 +180,6 @@
       <description>新的研究估算了用於回應 ChatGPT 和 Codex 查詢所消耗的能源、水資源與排放量。了解研究結果、方法與限制。</description>
     </item>
     <item>
-      <title>人們在 2026 年如何以新的方式搜尋</title>
-      <link>https://blog.google/products-and-platforms/products/search/search-ai-transformation-2026/</link>
-      <guid isPermaLink="false">https://blog.google/products-and-platforms/products/search/search-ai-transformation-2026/</guid>
-      <pubDate>Wed, 09 Dec 2026 08:01:00 GMT</pubDate>
-      <source url="https://blog.google/rss/">The Keyword</source>
-      <dc:creator>The Keyword</dc:creator>
-      <description>從更長的後續追問、視覺搜尋，到協助把事情完成，來看看人們在 2026 年如何使用 Google 搜尋。</description>
-      <media:content url="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Blog_Header_1.max-600x600.format-webp_tucLIqv.webp" medium="image" type="image/webp" width="540" height="540"/>
-      <media:thumbnail url="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Blog_Header_1.max-600x600.format-webp_tucLIqv.webp"/>
-      <content:encoded><![CDATA[<p><img src="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Blog_Header_1.max-600x600.format-webp_tucLIqv.webp" alt=""></p><p>從更長的後續追問、視覺搜尋，到協助把事情完成，來看看人們在 2026 年如何使用 Google 搜尋。</p>]]></content:encoded>
-    </item>
-    <item>
       <title>2026 年搜尋年終回顧：探索今年最熱門的搜尋趨勢。</title>
       <link>https://blog.google/products-and-platforms/products/search/year-in-search-2026/</link>
       <guid isPermaLink="false">https://blog.google/products-and-platforms/products/search/year-in-search-2026/</guid>
@@ -190,6 +190,18 @@
       <media:content url="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Blog_Header_2.max-600x600.format-webp_jkAVPMO.webp" medium="image" type="image/webp" width="540" height="540"/>
       <media:thumbnail url="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Blog_Header_2.max-600x600.format-webp_jkAVPMO.webp"/>
       <content:encoded><![CDATA[<p><img src="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Blog_Header_2.max-600x600.format-webp_jkAVPMO.webp" alt=""></p><p>Google 2026 年搜尋年終回顧揭露最熱門的查詢，從全球體育時刻到爆紅問題都有。</p>]]></content:encoded>
+    </item>
+    <item>
+      <title>人們在 2026 年如何以新的方式搜尋</title>
+      <link>https://blog.google/products-and-platforms/products/search/search-ai-transformation-2026/</link>
+      <guid isPermaLink="false">https://blog.google/products-and-platforms/products/search/search-ai-transformation-2026/</guid>
+      <pubDate>Wed, 09 Dec 2026 08:01:00 GMT</pubDate>
+      <source url="https://blog.google/rss/">The Keyword</source>
+      <dc:creator>The Keyword</dc:creator>
+      <description>從更長的後續追問、視覺搜尋，到協助把事情完成，來看看人們在 2026 年如何使用 Google 搜尋。</description>
+      <media:content url="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Blog_Header_1.max-600x600.format-webp_tucLIqv.webp" medium="image" type="image/webp" width="540" height="540"/>
+      <media:thumbnail url="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Blog_Header_1.max-600x600.format-webp_tucLIqv.webp"/>
+      <content:encoded><![CDATA[<p><img src="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Blog_Header_1.max-600x600.format-webp_tucLIqv.webp" alt=""></p><p>從更長的後續追問、視覺搜尋，到協助把事情完成，來看看人們在 2026 年如何使用 Google 搜尋。</p>]]></content:encoded>
     </item>
     <item>
       <title>我們歡迎新的鄰居進駐倫敦 Platform 37 辦公室。</title>
@@ -295,18 +307,6 @@
       <media:content url="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/NB3Flow_Thumbnail.max-600x600.format-webp.webp" medium="image" type="image/webp" width="540" height="540"/>
       <media:thumbnail url="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/NB3Flow_Thumbnail.max-600x600.format-webp.webp"/>
       <content:encoded><![CDATA[<p><img src="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/NB3Flow_Thumbnail.max-600x600.format-webp.webp" alt=""></p><p>今天我們將 Nano Banana 3 帶入 Google Flow，並推出全新的圖片編輯器和專屬的圖片編輯 Flow 工具，協助創作者和視覺設計師精緻調整……</p>]]></content:encoded>
-    </item>
-    <item>
-      <title>在規劃 2027 之前，先用 Google Analytics 的 Ask Advisor 查看 2026 哪些策略有效。</title>
-      <link>https://blog.google/products/marketingplatform/analytics/end-of-year-analytics/</link>
-      <guid isPermaLink="false">https://blog.google/products/marketingplatform/analytics/end-of-year-analytics/</guid>
-      <pubDate>Tue, 08 Dec 2026 17:00:00 GMT</pubDate>
-      <source url="https://blog.google/rss/">The Keyword</source>
-      <dc:creator>The Keyword</dc:creator>
-      <description>使用 Google Analytics 中的 Ask Advisor 檢視你的 2026 成果。運用對話式 Gemini 洞察來診斷成效。了解詳情。</description>
-      <media:content url="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Trends_and_Holiday_Google_Analy.max-600x600.format-webp.webp" medium="image" type="image/webp" width="540" height="540"/>
-      <media:thumbnail url="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Trends_and_Holiday_Google_Analy.max-600x600.format-webp.webp"/>
-      <content:encoded><![CDATA[<p><img src="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Trends_and_Holiday_Google_Analy.max-600x600.format-webp.webp" alt=""></p><p>使用 Google Analytics 中的 Ask Advisor 檢視你的 2026 成果。運用對話式 Gemini 洞察來診斷成效。了解詳情。</p>]]></content:encoded>
     </item>
     <item>
       <title>Perplexity Computer 採用 NVIDIA 加速運算，在 NVIDIA 加速提升生產力</title>
