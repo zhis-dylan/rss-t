@@ -5,7 +5,19 @@
     <link>https://zhis-dylan.github.io/rss-t/translated.xml</link>
     <description>多來源 RSS 的繁體中文（台灣）翻譯</description>
     <language>zh-TW</language>
-    <lastBuildDate>Fri, 11 Dec 2026 02:53:53 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 11 Dec 2026 03:09:03 GMT</lastBuildDate>
+    <item>
+      <title>Dispatch、REPLACED、OKU 和更多獨立遊戲在 Googlebooks 和更多裝置上推出。</title>
+      <link>https://blog.google/products-and-platforms/platforms/google-play/googlebook-indie-games/</link>
+      <guid isPermaLink="false">https://blog.google/products-and-platforms/platforms/google-play/googlebook-indie-games/</guid>
+      <pubDate>Fri, 11 Dec 2026 03:00:00 GMT</pubDate>
+      <source url="https://blog.google/rss/">The Keyword</source>
+      <dc:creator>The Keyword</dc:creator>
+      <description>在 Google Play 和 Googlebook 上暢玩 Dispatch 和 REPLACED 等熱門獨立遊戲，並支援跨裝置儲存。了解詳情，今天就先行登記。</description>
+      <media:content url="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/10_New_Games_social_share.max-600x600.format-webp.webp" medium="image" type="image/webp" width="540" height="540"/>
+      <media:thumbnail url="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/10_New_Games_social_share.max-600x600.format-webp.webp"/>
+      <content:encoded><![CDATA[<p><img src="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/10_New_Games_social_share.max-600x600.format-webp.webp" alt=""></p><p>在 Google Play 和 Googlebook 上暢玩 Dispatch 和 REPLACED 等熱門獨立遊戲，並支援跨裝置儲存。了解詳情，今天就先行登記。</p>]]></content:encoded>
+    </item>
     <item>
       <title>Fitbit Air 新增 12 種新訓練、游泳心率追蹤等功能</title>
       <link>https://blog.google/products-and-platforms/devices/fitbit/fitbit-air-december-updates/</link>
@@ -67,18 +79,6 @@
       <content:encoded><![CDATA[<p><img src="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/UCP_checkout_hero.max-600x600.format-webp.webp" alt=""></p><p>了解 Universal Commerce Protocol（UCP）如何為 YouTube Ads、Shopify、BigCommerce 等平台帶來無摩擦的直接結帳。</p>]]></content:encoded>
     </item>
     <item>
-      <title>透過 Gemini 的新連結應用程式，交辦更多待辦事項。</title>
-      <link>https://blog.google/innovation-and-ai/products/gemini-app/connected-apps/</link>
-      <guid isPermaLink="false">https://blog.google/innovation-and-ai/products/gemini-app/connected-apps/</guid>
-      <pubDate>Thu, 10 Dec 2026 17:00:00 GMT</pubDate>
-      <source url="https://blog.google/rss/">The Keyword</source>
-      <dc:creator>The Keyword</dc:creator>
-      <description>我們至今已在 Gemini 推出超過 70 個連結應用程式，讓你更容易把雜務交出去，完成更多事情。你不必在不同應用程式之間切換，而是可以…</description>
-      <media:content url="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Gemini_Connected_Apps_social.max-600x600.format-webp.webp" medium="image" type="image/webp" width="540" height="540"/>
-      <media:thumbnail url="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Gemini_Connected_Apps_social.max-600x600.format-webp.webp"/>
-      <content:encoded><![CDATA[<p><img src="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Gemini_Connected_Apps_social.max-600x600.format-webp.webp" alt=""></p><p>我們至今已在 Gemini 推出超過 70 個連結應用程式，讓你更容易把雜務交出去，完成更多事情。你不必在不同應用程式之間切換，而是可以…</p>]]></content:encoded>
-    </item>
-    <item>
       <title>Playground 正在擴展到全球更多國家和語言。</title>
       <link>https://blog.google/innovation-and-ai/technology/ai/playground-expansion/</link>
       <guid isPermaLink="false">https://blog.google/innovation-and-ai/technology/ai/playground-expansion/</guid>
@@ -113,6 +113,18 @@
       <media:content url="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Demand_Gen_Drop_-_December_2026.max-600x600.format-webp.webp" medium="image" type="image/webp" width="540" height="540"/>
       <media:thumbnail url="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Demand_Gen_Drop_-_December_2026.max-600x600.format-webp.webp"/>
       <content:encoded><![CDATA[<p><img src="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Demand_Gen_Drop_-_December_2026.max-600x600.format-webp.webp" alt=""></p><p>YouTube 12 月 Demand Gen Drop 讓你更容易透過可購物廣告、詳細成效報表等功能激發新需求。</p>]]></content:encoded>
+    </item>
+    <item>
+      <title>透過 Gemini 的新連結應用程式，交辦更多待辦事項。</title>
+      <link>https://blog.google/innovation-and-ai/products/gemini-app/connected-apps/</link>
+      <guid isPermaLink="false">https://blog.google/innovation-and-ai/products/gemini-app/connected-apps/</guid>
+      <pubDate>Thu, 10 Dec 2026 17:00:00 GMT</pubDate>
+      <source url="https://blog.google/rss/">The Keyword</source>
+      <dc:creator>The Keyword</dc:creator>
+      <description>我們至今已在 Gemini 推出超過 70 個連結應用程式，讓你更容易把雜務交出去，完成更多事情。你不必在不同應用程式之間切換，而是可以…</description>
+      <media:content url="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Gemini_Connected_Apps_social.max-600x600.format-webp.webp" medium="image" type="image/webp" width="540" height="540"/>
+      <media:thumbnail url="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Gemini_Connected_Apps_social.max-600x600.format-webp.webp"/>
+      <content:encoded><![CDATA[<p><img src="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Gemini_Connected_Apps_social.max-600x600.format-webp.webp" alt=""></p><p>我們至今已在 Gemini 推出超過 70 個連結應用程式，讓你更容易把雜務交出去，完成更多事情。你不必在不同應用程式之間切換，而是可以…</p>]]></content:encoded>
     </item>
     <item>
       <title>更少瑣事，更多成長空間：Muse for Small Business 在澳洲推出</title>
@@ -295,18 +307,6 @@
       <content:encoded><![CDATA[<p><img src="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/SearchLive_socialshare.max-600x600.format-webp.webp" alt=""></p><p>Google Search Live 現在提供視覺回應，支援語音對話。了解詳情。</p>]]></content:encoded>
     </item>
     <item>
-      <title>Google DeepMind 和 Cancer Research UK 正在推出新的資料科學獎學金。</title>
-      <link>https://blog.google/innovation-and-ai/models-and-research/google-deepmind/cancer-research-uk-fellowship/</link>
-      <guid isPermaLink="false">https://blog.google/innovation-and-ai/models-and-research/google-deepmind/cancer-research-uk-fellowship/</guid>
-      <pubDate>Wed, 09 Dec 2026 17:00:00 GMT</pubDate>
-      <source url="https://blog.google/rss/">The Keyword</source>
-      <dc:creator>The Keyword</dc:creator>
-      <description>Google DeepMind 和 Cancer Research UK 推出一項資料科學獎學金，打造用於癌症研究的 agentic AI 工具。詳情請見。</description>
-      <media:content url="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/DSC_4849.max-600x600.format-webp.webp" medium="image" type="image/webp" width="540" height="540"/>
-      <media:thumbnail url="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/DSC_4849.max-600x600.format-webp.webp"/>
-      <content:encoded><![CDATA[<p><img src="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/DSC_4849.max-600x600.format-webp.webp" alt=""></p><p>Google DeepMind 和 Cancer Research UK 推出一項資料科學獎學金，打造用於癌症研究的 agentic AI 工具。詳情請見。</p>]]></content:encoded>
-    </item>
-    <item>
       <title>我們正在共同設計一款供政策制定者使用的 AI 研究助理。</title>
       <link>https://blog.google/innovation-and-ai/models-and-research/google-research/policy-compass-south-africa-ai-research/</link>
       <guid isPermaLink="false">https://blog.google/innovation-and-ai/models-and-research/google-research/policy-compass-south-africa-ai-research/</guid>
@@ -319,16 +319,16 @@
       <content:encoded><![CDATA[<p><img src="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/01_Body_Photo_-_Policy_Compass_.max-600x600.format-webp.webp" alt=""></p><p>Google 正在共同設計 Policy Compass，這是一款 AI 助理，可協助南非的政策制定者測試政策草案。了解詳情。</p>]]></content:encoded>
     </item>
     <item>
-      <title>用 Gemini 減輕婚禮籌備壓力的 7 種方式</title>
-      <link>https://blog.google/products-and-platforms/products/gemini/wedding-planning-gemini/</link>
-      <guid isPermaLink="false">https://blog.google/products-and-platforms/products/gemini/wedding-planning-gemini/</guid>
+      <title>探索 2026 年 Google TV 上最受歡迎的電影和節目</title>
+      <link>https://blog.google/products-and-platforms/platforms/google-tv/google-tv-annual-recap-2026/</link>
+      <guid isPermaLink="false">https://blog.google/products-and-platforms/platforms/google-tv/google-tv-annual-recap-2026/</guid>
       <pubDate>Wed, 09 Dec 2026 17:00:00 GMT</pubDate>
       <source url="https://blog.google/rss/">The Keyword</source>
       <dc:creator>The Keyword</dc:creator>
-      <description>讓 Gemini 幫你減輕婚禮籌備的壓力。以下是如何把繁瑣雜務交出去，從場地研究到座位表都可以。</description>
-      <media:content url="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Gemini_Wedding_hero.max-600x600.format-webp.webp" medium="image" type="image/webp" width="540" height="540"/>
-      <media:thumbnail url="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Gemini_Wedding_hero.max-600x600.format-webp.webp"/>
-      <content:encoded><![CDATA[<p><img src="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Gemini_Wedding_hero.max-600x600.format-webp.webp" alt=""></p><p>讓 Gemini 幫你減輕婚禮籌備的壓力。以下是如何把繁瑣雜務交出去，從場地研究到座位表都可以。</p>]]></content:encoded>
+      <description>Google TV 的年度回顧已經登場，將 2026 年最受歡迎的電影、節目和音樂一次匯集在同一個地方。</description>
+      <media:content url="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Best_of_2026_-_blog_header.max-600x600.format-webp.webp" medium="image" type="image/webp" width="540" height="540"/>
+      <media:thumbnail url="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Best_of_2026_-_blog_header.max-600x600.format-webp.webp"/>
+      <content:encoded><![CDATA[<p><img src="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Best_of_2026_-_blog_header.max-600x600.format-webp.webp" alt=""></p><p>Google TV 的年度回顧已經登場，將 2026 年最受歡迎的電影、節目和音樂一次匯集在同一個地方。</p>]]></content:encoded>
     </item>
     <item>
       <title>Mazda 和 OpenAI 如何透過 Astra 重新思考汽車設計</title>
