@@ -5,7 +5,7 @@
     <link>https://zhis-dylan.github.io/rss-t/translated.xml</link>
     <description>多來源 RSS 的繁體中文（台灣）翻譯</description>
     <language>zh-TW</language>
-    <lastBuildDate>Mon, 14 Dec 2026 18:05:48 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 14 Dec 2026 18:21:01 GMT</lastBuildDate>
     <item>
       <title>OpenAI 和 NORAD 為「NORAD 追蹤聖誕老人」帶來更多節日魔法</title>
       <link>https://openai.com/index/norad-tracks-santa-2026</link>
@@ -14,6 +14,33 @@
       <source url="https://openai.com/news/rss.xml">OpenAI News</source>
       <dc:creator>OpenAI News</dc:creator>
       <description>在 ChatGPT 中探索來自 OpenAI 和 NORAD 的三項節日活動。設計精靈服裝、把玩具點子變成著色頁，或創作一則節日故事。</description>
+    </item>
+    <item>
+      <title>Apple 透過 27.3 軟體更新讓 Siri AI 更加好用</title>
+      <link>https://www.apple.com/newsroom/2026/12/apple-expands-siri-ai-to-be-even-more-helpful-with-27-3-software-updates/</link>
+      <guid isPermaLink="false">https://www.apple.com/newsroom/2026/12/apple-expands-siri-ai-to-be-even-more-helpful-with-27-3-software-updates/</guid>
+      <pubDate>Mon, 14 Dec 2026 18:17:32 GMT</pubDate>
+      <source url="https://www.apple.com/newsroom/rss-feed.rss">Apple Newsroom</source>
+      <dc:creator>Apple Newsroom</dc:creator>
+      <description>27.3 軟體更新現已推出，讓 Siri AI 更加強大，能協助處理 Apple app 中更複雜的任務，並支援更多語言。</description>
+    </item>
+    <item>
+      <title>Siri AI 10 個可以試試看的功能</title>
+      <link>https://www.apple.com/newsroom/2026/12/things-to-try-with-siri-ai/</link>
+      <guid isPermaLink="false">https://www.apple.com/newsroom/2026/12/things-to-try-with-siri-ai/</guid>
+      <pubDate>Mon, 14 Dec 2026 18:16:52 GMT</pubDate>
+      <source url="https://www.apple.com/newsroom/rss-feed.rss">Apple Newsroom</source>
+      <dc:creator>Apple Newsroom</dc:creator>
+      <description>搭配今日推出的 27.3 軟體更新，Siri AI 變得更加好用，讓你比以往更輕鬆在各種 Apple 產品上完成事情。</description>
+    </item>
+    <item>
+      <title>重新設計的 Apple Health app 現已推出</title>
+      <link>https://www.apple.com/newsroom/2026/12/the-redesigned-apple-health-app-is-now-available/</link>
+      <guid isPermaLink="false">https://www.apple.com/newsroom/2026/12/the-redesigned-apple-health-app-is-now-available/</guid>
+      <pubDate>Mon, 14 Dec 2026 18:16:05 GMT</pubDate>
+      <source url="https://www.apple.com/newsroom/rss-feed.rss">Apple Newsroom</source>
+      <dc:creator>Apple Newsroom</dc:creator>
+      <description>全新的健康與健身功能和體驗，現已隨 iOS 27.3 和 iPadOS 27.3 提供，協助使用者一路邁向 2027 年及之後。</description>
     </item>
     <item>
       <title>當 AI 模型持續變得更好時，企業應該投資什麼？</title>
@@ -1888,15 +1915,6 @@
       <description>Apple 今天公布其截至 2026 年 9 月 26 日的 2026 會計年度第四季度財務結果。</description>
     </item>
     <item>
-      <title>Apple 發表搭載 PROLED XDR 顯示器的突破性 MacBook Pro</title>
-      <link>https://www.apple.com/newsroom/2026/10/apple-unveils-groundbreaking-macbook-pro-with-proled-xdr-display/</link>
-      <guid isPermaLink="false">https://www.apple.com/newsroom/2026/10/apple-unveils-groundbreaking-macbook-pro-with-proled-xdr-display/</guid>
-      <pubDate>Wed, 28 Oct 2026 17:09:28 GMT</pubDate>
-      <source url="https://www.apple.com/newsroom/rss-feed.rss">Apple Newsroom</source>
-      <dc:creator>Apple Newsroom</dc:creator>
-      <description>Apple 今日推出全新 MacBook Pro，搭載 PROLED XDR 顯示器，採用突破性的雙層 OLED 技術。</description>
-    </item>
-    <item>
       <title>介紹 Microsoft Copilot harness：釋放真正多模型代理式工作的潛力</title>
       <link>https://blogs.microsoft.com/blog/2026/10/28/introducing-the-microsoft-copilot-harness-unlocking-the-potential-of-truly-multi-model-agentic-work/</link>
       <guid isPermaLink="false">https://blogs.microsoft.com/?p=52563236</guid>
@@ -1918,24 +1936,6 @@ The post 成為 Frontier 的平台方法 appeared first on The Official Microsof
       <media:content url="https://blogs.microsoft.com/wp-content/uploads/2026/10/OMB-FY27Q1-Image-1-FINAL.png" medium="image" type="image/png"/>
       <media:thumbnail url="https://blogs.microsoft.com/wp-content/uploads/2026/10/OMB-FY27Q1-Image-1-FINAL.png"/>
       <content:encoded><![CDATA[<p><img src="https://blogs.microsoft.com/wp-content/uploads/2026/10/OMB-FY27Q1-Image-1-FINAL.png" alt=""></p><p>去年在 Ignite，我們介紹了 Frontier 轉型的概念，以及它和任何以技術為主的追求有何不同，因為這要求我們先聚焦於商業成果。這一切從一個簡單的想法開始：科技是為了服務人類而發明的，不是反過來。沒有任何路徑能讓這個觀念的... <br>The post 成為 Frontier 的平台方法 appeared first on The Official Microsoft Blog.</p>]]></content:encoded>
-    </item>
-    <item>
-      <title>Apple 推出搭載 M6 的全新 14 吋 MacBook Pro</title>
-      <link>https://www.apple.com/newsroom/2026/10/apple-introduces-the-new-14-inch-macbook-pro-with-m6/</link>
-      <guid isPermaLink="false">https://www.apple.com/newsroom/2026/10/apple-introduces-the-new-14-inch-macbook-pro-with-m6/</guid>
-      <pubDate>Tue, 27 Oct 2026 12:59:39 GMT</pubDate>
-      <source url="https://www.apple.com/newsroom/rss-feed.rss">Apple Newsroom</source>
-      <dc:creator>Apple Newsroom</dc:creator>
-      <description>Apple 今日發表全新 14 吋 MacBook Pro，搭載 M6，帶來更強的效能、更強大的裝置端 AI 功能，以及更快速的連線能力。</description>
-    </item>
-    <item>
-      <title>Apple 發表搭載 M6 的全新 iMac</title>
-      <link>https://www.apple.com/newsroom/2026/10/apple-unveils-new-imac-with-m6/</link>
-      <guid isPermaLink="false">https://www.apple.com/newsroom/2026/10/apple-unveils-new-imac-with-m6/</guid>
-      <pubDate>Tue, 27 Oct 2026 12:59:15 GMT</pubDate>
-      <source url="https://www.apple.com/newsroom/rss-feed.rss">Apple Newsroom</source>
-      <dc:creator>Apple Newsroom</dc:creator>
-      <description>Apple 今日發表全新 iMac，搭載超快的 M6，帶來更強的效能和更強大的 AI 功能。</description>
     </item>
     <item>
       <title>推出自願離職方案</title>
