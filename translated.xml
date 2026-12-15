@@ -5,7 +5,28 @@
     <link>https://zhis-dylan.github.io/rss-t/translated.xml</link>
     <description>多來源 RSS 的繁體中文（台灣）翻譯</description>
     <language>zh-TW</language>
-    <lastBuildDate>Tue, 15 Dec 2026 14:59:19 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 15:14:30 GMT</lastBuildDate>
+    <item>
+      <title>根據新數據，科學家實際上如何使用 AI</title>
+      <link>https://blog.google/innovation-and-ai/technology/ai/ai-science-research-december-2026/</link>
+      <guid isPermaLink="false">https://blog.google/innovation-and-ai/technology/ai/ai-science-research-december-2026/</guid>
+      <pubDate>Tue, 15 Dec 2026 15:00:00 GMT</pubDate>
+      <source url="https://blog.google/rss/">The Keyword</source>
+      <dc:creator>The Keyword</dc:creator>
+      <description>Google、Google DeepMind 和 MIT FutureTech 的新研究顯示科學家如何使用 AI 來節省時間並回答新問題。</description>
+      <media:content url="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Blog_Hero-ais-dark.max-600x600.format-webp.webp" medium="image" type="image/webp" width="540" height="540"/>
+      <media:thumbnail url="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Blog_Hero-ais-dark.max-600x600.format-webp.webp"/>
+      <content:encoded><![CDATA[<p><img src="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Blog_Hero-ais-dark.max-600x600.format-webp.webp" alt=""></p><p>Google、Google DeepMind 和 MIT FutureTech 的新研究顯示科學家如何使用 AI 來節省時間並回答新問題。</p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Apple Music 推出 Selfie Sing</title>
+      <link>https://www.apple.com/newsroom/2026/12/apple-music-introduces-selfie-sing/</link>
+      <guid isPermaLink="false">https://www.apple.com/newsroom/2026/12/apple-music-introduces-selfie-sing/</guid>
+      <pubDate>Tue, 15 Dec 2026 14:59:07 GMT</pubDate>
+      <source url="https://www.apple.com/newsroom/rss-feed.rss">Apple Newsroom</source>
+      <dc:creator>Apple Newsroom</dc:creator>
+      <description>Apple Music 推出了備受期待的 Selfie Sing 功能，讓使用者可以演唱精選曲目、捕捉這一刻，並與朋友分享。</description>
+    </item>
     <item>
       <title>我們從 6,000 萬次 AI 互動中學到的 3 件事</title>
       <link>https://blog.google/innovation-and-ai/technology/ai/ai-economy-atlas-december-2026/</link>
@@ -382,18 +403,6 @@
       <media:content url="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Indiana_Geo.max-600x600.format-webp.webp" medium="image" type="image/webp" width="540" height="540"/>
       <media:thumbnail url="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Indiana_Geo.max-600x600.format-webp.webp"/>
       <content:encoded><![CDATA[<p><img src="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Indiana_Geo.max-600x600.format-webp.webp" alt=""></p><p>我們正與美國農業局聯合會合作，支持鄉村新創、提供免費培訓，並直接聆聽農民的意見。</p>]]></content:encoded>
-    </item>
-    <item>
-      <title>我們最新的詐騙與欺詐警示</title>
-      <link>https://blog.google/innovation-and-ai/technology/safety-security/fraud-scams-advisory-december-2026/</link>
-      <guid isPermaLink="false">https://blog.google/innovation-and-ai/technology/safety-security/fraud-scams-advisory-december-2026/</guid>
-      <pubDate>Thu, 10 Dec 2026 16:00:00 GMT</pubDate>
-      <source url="https://blog.google/rss/">The Keyword</source>
-      <dc:creator>The Keyword</dc:creator>
-      <description>來自 Google 責任、信任與安全團隊的最新線上詐騙趨勢概覽。</description>
-      <media:content url="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/OnlineScamsAdvisory.max-600x600.format-webp.webp" medium="image" type="image/webp" width="540" height="540"/>
-      <media:thumbnail url="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/OnlineScamsAdvisory.max-600x600.format-webp.webp"/>
-      <content:encoded><![CDATA[<p><img src="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/OnlineScamsAdvisory.max-600x600.format-webp.webp" alt=""></p><p>來自 Google 責任、信任與安全團隊的最新線上詐騙趨勢概覽。</p>]]></content:encoded>
     </item>
     <item>
       <title>投資舊金山</title>
@@ -1905,15 +1914,6 @@
       <source url="https://openai.com/news/rss.xml">OpenAI News</source>
       <dc:creator>OpenAI News</dc:creator>
       <description>OpenAI 正與 Hacktron 合作，找出漏洞、測試與第三方服務的連線，並以前沿 AI 強化防禦。</description>
-    </item>
-    <item>
-      <title>重新設計的健康 App 擴大語言支援</title>
-      <link>https://www.apple.com/newsroom/2026/11/redesigned-health-app-expands-language-support/</link>
-      <guid isPermaLink="false">https://www.apple.com/newsroom/2026/11/redesigned-health-app-expands-language-support/</guid>
-      <pubDate>Tue, 03 Nov 2026 18:24:58 GMT</pubDate>
-      <source url="https://www.apple.com/newsroom/rss-feed.rss">Apple Newsroom</source>
-      <dc:creator>Apple Newsroom</dc:creator>
-      <description>Apple 宣布重新設計的健康 App 擴大語言支援，為全球數百萬人帶來個人化健康洞察。</description>
     </item>
     <item>
       <title>介紹 Microsoft Copilot harness：釋放真正多模型代理式工作的潛力</title>
