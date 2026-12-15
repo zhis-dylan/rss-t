@@ -5,7 +5,19 @@
     <link>https://zhis-dylan.github.io/rss-t/translated.xml</link>
     <description>多來源 RSS 的繁體中文（台灣）翻譯</description>
     <language>zh-TW</language>
-    <lastBuildDate>Tue, 15 Dec 2026 17:15:21 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 17:30:33 GMT</lastBuildDate>
+    <item>
+      <title>Gemini 4 如何幫助科學家加速研究</title>
+      <link>https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-4-accelerating-science/</link>
+      <guid isPermaLink="false">https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-4-accelerating-science/</guid>
+      <pubDate>Tue, 15 Dec 2026 17:30:00 GMT</pubDate>
+      <source url="https://blog.google/rss/">The Keyword</source>
+      <dc:creator>The Keyword</dc:creator>
+      <description>看看 Gemini 4 和 Google Antigravity 如何加速量子物理、蛋白質生物學與科學模擬的發現。</description>
+      <media:content url="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/accelerating-science__header__1.max-600x600.format-webp.webp" medium="image" type="image/webp" width="540" height="540"/>
+      <media:thumbnail url="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/accelerating-science__header__1.max-600x600.format-webp.webp"/>
+      <content:encoded><![CDATA[<p><img src="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/accelerating-science__header__1.max-600x600.format-webp.webp" alt=""></p><p>看看 Gemini 4 和 Google Antigravity 如何加速量子物理、蛋白質生物學與科學模擬的發現。</p>]]></content:encoded>
+    </item>
     <item>
       <title>協助 AI 以人們自己的語言與文化理解人類</title>
       <link>https://blog.google/company-news/outreach-and-initiatives/google-org/cultureseeds/</link>
@@ -84,6 +96,15 @@
       <media:content url="https://about.fb.com/wp-content/uploads/2026/12/Scam-Se-Bacho_Adad-Sami_header-image.png?fit=1280%2C720" medium="image" type="image/png"/>
       <media:thumbnail url="https://about.fb.com/wp-content/uploads/2026/12/Scam-Se-Bacho_Adad-Sami_header-image.png?fit=1280%2C720"/>
       <content:encoded><![CDATA[<p><img src="https://about.fb.com/wp-content/uploads/2026/12/Scam-Se-Bacho_Adad-Sami_header-image.png?fit=1280%2C720" alt=""></p><p>在 Meta「Scam se Bacho」倡議的最新篇章中，我們與 Yuvaa 以及歌手兼作曲家 Adnan Sami 合作，把防詐騙宣導變成一場音樂對決。<br>這篇〈Meta 的「Scam se Bacho」變身音樂秀，Adnan Sami 對上 Adnan Scammy〉最初刊登於 Meta Newsroom。</p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Meesho 如何讓 AI 處理低風險的 pull request</title>
+      <link>https://openai.com/business/customer-stories/meesho-code-review-codex</link>
+      <guid isPermaLink="false">https://openai.com/business/customer-stories/meesho-code-review-codex</guid>
+      <pubDate>Tue, 15 Dec 2026 08:00:00 GMT</pubDate>
+      <source url="https://openai.com/news/rss.xml">OpenAI News</source>
+      <dc:creator>OpenAI News</dc:creator>
+      <description>採用 GPT‑6.1 Sol 與 Codex SDK 打造，Meesho 的程式碼審查系統會檢查已知錯誤，並標記較高風險的變更交由人工審查。</description>
     </item>
     <item>
       <title>AI 使用正在加速。企業之間的差距也一樣。</title>
@@ -203,6 +224,15 @@
       <description>OpenAI 說明它打算如何讓 AI 研究仍由人類主導，以及為什麼它不會追求完全的遞迴式自我改進。</description>
     </item>
     <item>
+      <title>Ollive AI 透過 Decisions API 和 Codex 讓代理保持在可控範圍內</title>
+      <link>https://openai.com/business/customer-stories/ollive-ai-decisions-api</link>
+      <guid isPermaLink="false">https://openai.com/business/customer-stories/ollive-ai-decisions-api</guid>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 GMT</pubDate>
+      <source url="https://openai.com/news/rss.xml">OpenAI News</source>
+      <dc:creator>OpenAI News</dc:creator>
+      <description>Ollive AI 正在打造 AI 責任保險層，使用 Decisions API 標記潛在違規，並以 Codex 測試修正。</description>
+    </item>
+    <item>
       <title>MIXI 各團隊如何運用 Codex 開發軟體</title>
       <link>https://openai.com/business/customer-stories/mixi-codex</link>
       <guid isPermaLink="false">https://openai.com/business/customer-stories/mixi-codex</guid>
@@ -219,15 +249,6 @@
       <source url="https://openai.com/news/rss.xml">OpenAI News</source>
       <dc:creator>OpenAI News</dc:creator>
       <description>從她的第一個 pull request 到顧客喜愛的動畫，Isabella Wang 都用 Codex 把她的設計一路做到正式上線。</description>
-    </item>
-    <item>
-      <title>Ollive AI 透過 Decisions API 和 Codex 讓代理保持在可控範圍內</title>
-      <link>https://openai.com/business/customer-stories/ollive-ai-decisions-api</link>
-      <guid isPermaLink="false">https://openai.com/business/customer-stories/ollive-ai-decisions-api</guid>
-      <pubDate>Mon, 14 Dec 2026 00:00:00 GMT</pubDate>
-      <source url="https://openai.com/news/rss.xml">OpenAI News</source>
-      <dc:creator>OpenAI News</dc:creator>
-      <description>Ollive AI 正在打造 AI 責任保險層，使用 Decisions API 標記潛在違規，並以 Codex 測試修正。</description>
     </item>
     <item>
       <title>介紹 GPT‑6.3 Astra</title>
@@ -320,16 +341,16 @@
       <content:encoded><![CDATA[<p><img src="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/gemini_transcribe_bundle__blog-.max-600x600.format-webp.webp" alt=""></p><p>Gemini Transcribe 1 和 Live 1 帶來更高準確度的語音代理串流、8 小時批次轉錄，以及 1,000 個術語偏向。</p>]]></content:encoded>
     </item>
     <item>
-      <title>美國醫學會將我們的 AI 訓練帶給醫療專業人員。</title>
-      <link>https://blog.google/company-news/outreach-and-initiatives/grow-with-google/american-medical-association-ai-certificate/</link>
-      <guid isPermaLink="false">https://blog.google/company-news/outreach-and-initiatives/grow-with-google/american-medical-association-ai-certificate/</guid>
+      <title>透過 Gemini 的新連結應用程式，交辦更多待辦事項。</title>
+      <link>https://blog.google/innovation-and-ai/products/gemini-app/connected-apps/</link>
+      <guid isPermaLink="false">https://blog.google/innovation-and-ai/products/gemini-app/connected-apps/</guid>
       <pubDate>Thu, 10 Dec 2026 17:00:00 GMT</pubDate>
       <source url="https://blog.google/rss/">The Keyword</source>
       <dc:creator>The Keyword</dc:creator>
-      <description>AMA 現在免費提供 Google AI for Healthcare Professionals Certificate，協助臨床人員取得 CME 學分。了解詳情。</description>
-      <media:content url="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Trailer_Thumbnail_Sohini_oeaDPX.max-600x600.format-webp.webp" medium="image" type="image/webp" width="540" height="540"/>
-      <media:thumbnail url="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Trailer_Thumbnail_Sohini_oeaDPX.max-600x600.format-webp.webp"/>
-      <content:encoded><![CDATA[<p><img src="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Trailer_Thumbnail_Sohini_oeaDPX.max-600x600.format-webp.webp" alt=""></p><p>AMA 現在免費提供 Google AI for Healthcare Professionals Certificate，協助臨床人員取得 CME 學分。了解詳情。</p>]]></content:encoded>
+      <description>我們至今已在 Gemini 推出超過 70 個連結應用程式，讓你更容易把雜務交出去，完成更多事情。你不必在不同應用程式之間切換，而是可以…</description>
+      <media:content url="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Gemini_Connected_Apps_social.max-600x600.format-webp.webp" medium="image" type="image/webp" width="540" height="540"/>
+      <media:thumbnail url="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Gemini_Connected_Apps_social.max-600x600.format-webp.webp"/>
+      <content:encoded><![CDATA[<p><img src="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Gemini_Connected_Apps_social.max-600x600.format-webp.webp" alt=""></p><p>我們至今已在 Gemini 推出超過 70 個連結應用程式，讓你更容易把雜務交出去，完成更多事情。你不必在不同應用程式之間切換，而是可以…</p>]]></content:encoded>
     </item>
     <item>
       <title>SynthID Detector 的新更新</title>
@@ -368,28 +389,16 @@
       <content:encoded><![CDATA[<p><img src="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/playgroundbanner.max-600x600.format-webp.webp" alt=""></p><p>Google Playground 擴展到 30 多個新國家與 40 多種語言。無需寫程式即可建立並分享瀏覽器遊戲。看看有哪些新功能。</p>]]></content:encoded>
     </item>
     <item>
-      <title>運用 12 月的 Demand Gen Drop，在 2027 年激發新的需求。</title>
-      <link>https://blog.google/products/ads-commerce/demand-gen-drop-december-2026/</link>
-      <guid isPermaLink="false">https://blog.google/products/ads-commerce/demand-gen-drop-december-2026/</guid>
+      <title>美國醫學會將我們的 AI 訓練帶給醫療專業人員。</title>
+      <link>https://blog.google/company-news/outreach-and-initiatives/grow-with-google/american-medical-association-ai-certificate/</link>
+      <guid isPermaLink="false">https://blog.google/company-news/outreach-and-initiatives/grow-with-google/american-medical-association-ai-certificate/</guid>
       <pubDate>Thu, 10 Dec 2026 17:00:00 GMT</pubDate>
       <source url="https://blog.google/rss/">The Keyword</source>
       <dc:creator>The Keyword</dc:creator>
-      <description>YouTube 12 月 Demand Gen Drop 讓你更容易透過可購物廣告、詳細成效報表等功能激發新需求。</description>
-      <media:content url="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Demand_Gen_Drop_-_December_2026.max-600x600.format-webp.webp" medium="image" type="image/webp" width="540" height="540"/>
-      <media:thumbnail url="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Demand_Gen_Drop_-_December_2026.max-600x600.format-webp.webp"/>
-      <content:encoded><![CDATA[<p><img src="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Demand_Gen_Drop_-_December_2026.max-600x600.format-webp.webp" alt=""></p><p>YouTube 12 月 Demand Gen Drop 讓你更容易透過可購物廣告、詳細成效報表等功能激發新需求。</p>]]></content:encoded>
-    </item>
-    <item>
-      <title>透過 Gemini 的新連結應用程式，交辦更多待辦事項。</title>
-      <link>https://blog.google/innovation-and-ai/products/gemini-app/connected-apps/</link>
-      <guid isPermaLink="false">https://blog.google/innovation-and-ai/products/gemini-app/connected-apps/</guid>
-      <pubDate>Thu, 10 Dec 2026 17:00:00 GMT</pubDate>
-      <source url="https://blog.google/rss/">The Keyword</source>
-      <dc:creator>The Keyword</dc:creator>
-      <description>我們至今已在 Gemini 推出超過 70 個連結應用程式，讓你更容易把雜務交出去，完成更多事情。你不必在不同應用程式之間切換，而是可以…</description>
-      <media:content url="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Gemini_Connected_Apps_social.max-600x600.format-webp.webp" medium="image" type="image/webp" width="540" height="540"/>
-      <media:thumbnail url="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Gemini_Connected_Apps_social.max-600x600.format-webp.webp"/>
-      <content:encoded><![CDATA[<p><img src="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Gemini_Connected_Apps_social.max-600x600.format-webp.webp" alt=""></p><p>我們至今已在 Gemini 推出超過 70 個連結應用程式，讓你更容易把雜務交出去，完成更多事情。你不必在不同應用程式之間切換，而是可以…</p>]]></content:encoded>
+      <description>AMA 現在免費提供 Google AI for Healthcare Professionals Certificate，協助臨床人員取得 CME 學分。了解詳情。</description>
+      <media:content url="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Trailer_Thumbnail_Sohini_oeaDPX.max-600x600.format-webp.webp" medium="image" type="image/webp" width="540" height="540"/>
+      <media:thumbnail url="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Trailer_Thumbnail_Sohini_oeaDPX.max-600x600.format-webp.webp"/>
+      <content:encoded><![CDATA[<p><img src="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Trailer_Thumbnail_Sohini_oeaDPX.max-600x600.format-webp.webp" alt=""></p><p>AMA 現在免費提供 Google AI for Healthcare Professionals Certificate，協助臨床人員取得 CME 學分。了解詳情。</p>]]></content:encoded>
     </item>
     <item>
       <title>更少瑣事，更多成長空間：Muse for Small Business 在澳洲推出</title>
@@ -857,15 +866,6 @@
       <description>GoDaddy 使用 OpenAI Daybreak 來加速程式碼審查和漏洞分流、強化紅隊演練，並將安全測試整合到產品開發中。</description>
     </item>
     <item>
-      <title>Momentic 打造可隨產品變動而調整的軟體測試</title>
-      <link>https://openai.com/business/customer-stories/momentic</link>
-      <guid isPermaLink="false">https://openai.com/business/customer-stories/momentic</guid>
-      <pubDate>Wed, 02 Dec 2026 00:00:00 GMT</pubDate>
-      <source url="https://openai.com/news/rss.xml">OpenAI News</source>
-      <dc:creator>OpenAI News</dc:creator>
-      <description>Momentic 使用 GPT-6.2 Sol 和 GPT-6 Luna，其代理可測試工作流程、進行 bug bash 應用程式、診斷故障等，讓工程師能專注於開發。</description>
-    </item>
-    <item>
       <title>讓更多人在 ChatGPT 中使用 Dots</title>
       <link>https://openai.com/index/bringing-dots-to-more-people-in-chatgpt</link>
       <guid isPermaLink="false">https://openai.com/index/bringing-dots-to-more-people-in-chatgpt</guid>
@@ -873,6 +873,15 @@
       <source url="https://openai.com/news/rss.xml">OpenAI News</source>
       <dc:creator>OpenAI News</dc:creator>
       <description>Dots 現已於全球的 ChatGPT Plus 提供。取得一個能處理日常工作、跨你的應用程式運作，並在家中與工作場合都能提供協助的主動式助理。</description>
+    </item>
+    <item>
+      <title>Momentic 打造可隨產品變動而調整的軟體測試</title>
+      <link>https://openai.com/business/customer-stories/momentic</link>
+      <guid isPermaLink="false">https://openai.com/business/customer-stories/momentic</guid>
+      <pubDate>Wed, 02 Dec 2026 00:00:00 GMT</pubDate>
+      <source url="https://openai.com/news/rss.xml">OpenAI News</source>
+      <dc:creator>OpenAI News</dc:creator>
+      <description>Momentic 使用 GPT-6.2 Sol 和 GPT-6 Luna，其代理可測試工作流程、進行 bug bash 應用程式、診斷故障等，讓工程師能專注於開發。</description>
     </item>
     <item>
       <title>NVIDIA 的 Kari Briski：開放模型正在推動「開發與建構軟體的根本性轉變」</title>
@@ -1073,15 +1082,6 @@
       <description>看看兩位業餘天文學家如何使用 Codex 和 Astra，在 NASA 的 Kepler 與 TESS 太空望遠鏡公開資料中找出潛在的系外行星。</description>
     </item>
     <item>
-      <title>Clay 幫助銷售團隊運用 Codex 和 ChatGPT 拿下訂單</title>
-      <link>https://openai.com/business/customer-stories/clay-plugins-openai</link>
-      <guid isPermaLink="false">https://openai.com/business/customer-stories/clay-plugins-openai</guid>
-      <pubDate>Tue, 24 Nov 2026 00:00:00 GMT</pubDate>
-      <source url="https://openai.com/news/rss.xml">OpenAI News</source>
-      <dc:creator>OpenAI News</dc:creator>
-      <description>ChatGPT 和 Codex 整合協助 Clay 的使用者研究交易，並將資料轉化為 go-to-market 策略，由 GPT-6 模型負責推理。</description>
-    </item>
-    <item>
       <title>Intentful 如何運用 dots，騰出更多時間投入成長</title>
       <link>https://openai.com/business/customer-stories/intentful-dots</link>
       <guid isPermaLink="false">https://openai.com/business/customer-stories/intentful-dots</guid>
@@ -1089,6 +1089,15 @@
       <source url="https://openai.com/news/rss.xml">OpenAI News</source>
       <dc:creator>OpenAI News</dc:creator>
       <description>Marina Petrova 的 dot Aria 幫忙研究網站並撰寫提案，同時主動標記訊息並解決問題。</description>
+    </item>
+    <item>
+      <title>Clay 幫助銷售團隊運用 Codex 和 ChatGPT 拿下訂單</title>
+      <link>https://openai.com/business/customer-stories/clay-plugins-openai</link>
+      <guid isPermaLink="false">https://openai.com/business/customer-stories/clay-plugins-openai</guid>
+      <pubDate>Tue, 24 Nov 2026 00:00:00 GMT</pubDate>
+      <source url="https://openai.com/news/rss.xml">OpenAI News</source>
+      <dc:creator>OpenAI News</dc:creator>
+      <description>ChatGPT 和 Codex 整合協助 Clay 的使用者研究交易，並將資料轉化為 go-to-market 策略，由 GPT-6 模型負責推理。</description>
     </item>
     <item>
       <title>iFood 如何在 15,000 個儲存庫中擴展程式碼代理</title>
@@ -1181,15 +1190,6 @@
       <description>了解 OpenAI 如何打造 Performance Factory，這是一套由 Codex 驅動的工作流程系統，能找出並修正效能問題，協助維持 ChatGPT 的速度。</description>
     </item>
     <item>
-      <title>開始使用 Daybreak Blue</title>
-      <link>https://openai.com/business/learn/daybreak-blue-onboarding-demo</link>
-      <guid isPermaLink="false">https://openai.com/business/learn/daybreak-blue-onboarding-demo</guid>
-      <pubDate>Thu, 19 Nov 2026 00:00:00 GMT</pubDate>
-      <source url="https://openai.com/news/rss.xml">OpenAI News</source>
-      <dc:creator>OpenAI News</dc:creator>
-      <description>觀看 Daybreak Blue 的入門導覽，深入了解設定體驗以及如何開始使用。</description>
-    </item>
-    <item>
       <title>探索 Codex 安全外掛</title>
       <link>https://openai.com/business/learn/codex-security-plugin-demo</link>
       <guid isPermaLink="false">https://openai.com/business/learn/codex-security-plugin-demo</guid>
@@ -1206,6 +1206,15 @@
       <source url="https://openai.com/news/rss.xml">OpenAI News</source>
       <dc:creator>OpenAI News</dc:creator>
       <description>探索 Daybreak Red 的監督式安全調查參考架構，包括安全控制、設定和監控。</description>
+    </item>
+    <item>
+      <title>開始使用 Daybreak Blue</title>
+      <link>https://openai.com/business/learn/daybreak-blue-onboarding-demo</link>
+      <guid isPermaLink="false">https://openai.com/business/learn/daybreak-blue-onboarding-demo</guid>
+      <pubDate>Thu, 19 Nov 2026 00:00:00 GMT</pubDate>
+      <source url="https://openai.com/news/rss.xml">OpenAI News</source>
+      <dc:creator>OpenAI News</dc:creator>
+      <description>觀看 Daybreak Blue 的入門導覽，深入了解設定體驗以及如何開始使用。</description>
     </item>
     <item>
       <title>實際查看 PR 掃描</title>
@@ -1271,15 +1280,6 @@
       <description>OpenAI 戰略未來主管 Dean Ball 探討更強大的 AI 可能如何重塑社會，以及人們如何維持對自身制度的掌控。</description>
     </item>
     <item>
-      <title>使用 OpenAI 模型推進晶片設計</title>
-      <link>https://openai.com/index/advancing-chip-design-with-our-models</link>
-      <guid isPermaLink="false">https://openai.com/index/advancing-chip-design-with-our-models</guid>
-      <pubDate>Wed, 18 Nov 2026 00:00:00 GMT</pubDate>
-      <source url="https://openai.com/news/rss.xml">OpenAI News</source>
-      <dc:creator>OpenAI News</dc:creator>
-      <description>OpenAI 模型最佳化了 Jalapeño 矽晶片中使用的電路，並改良了 RISC‑V 核心設計，展示了以 GPT‑6 Astra 進行 AI 輔助晶片設計的進展。</description>
-    </item>
-    <item>
       <title>Le Groupe Figaro 與 OpenAI 合作，將《費加洛報》的新聞帶到 ChatGPT</title>
       <link>https://openai.com/index/le-groupe-figaro-and-openai-announce-partnership</link>
       <guid isPermaLink="false">https://openai.com/index/le-groupe-figaro-and-openai-announce-partnership</guid>
@@ -1287,6 +1287,15 @@
       <source url="https://openai.com/news/rss.xml">OpenAI News</source>
       <dc:creator>OpenAI News</dc:creator>
       <description>Le Groupe Figaro 與 OpenAI 合作，透過摘要和節錄將《費加洛報》的新聞帶到 ChatGPT，並附上原始報導連結。</description>
+    </item>
+    <item>
+      <title>使用 OpenAI 模型推進晶片設計</title>
+      <link>https://openai.com/index/advancing-chip-design-with-our-models</link>
+      <guid isPermaLink="false">https://openai.com/index/advancing-chip-design-with-our-models</guid>
+      <pubDate>Wed, 18 Nov 2026 00:00:00 GMT</pubDate>
+      <source url="https://openai.com/news/rss.xml">OpenAI News</source>
+      <dc:creator>OpenAI News</dc:creator>
+      <description>OpenAI 模型最佳化了 Jalapeño 矽晶片中使用的電路，並改良了 RISC‑V 核心設計，展示了以 GPT‑6 Astra 進行 AI 輔助晶片設計的進展。</description>
     </item>
     <item>
       <title>Ignite 2026：打造前沿生態系統</title>
@@ -1590,15 +1599,6 @@
       <description>LVMH 媒體部門與 OpenAI 宣布合作，以透過 AI 支持新聞業，並讓其出版內容能透過 ChatGPT 更容易取得。</description>
     </item>
     <item>
-      <title>推進醫療團隊的電腦使用代理</title>
-      <link>https://openai.com/index/advancing-computer-use-for-healthcare-teams</link>
-      <guid isPermaLink="false">https://openai.com/index/advancing-computer-use-for-healthcare-teams</guid>
-      <pubDate>Mon, 16 Nov 2026 06:00:00 GMT</pubDate>
-      <source url="https://openai.com/news/rss.xml">OpenAI News</source>
-      <dc:creator>OpenAI News</dc:creator>
-      <description/>
-    </item>
-    <item>
       <title>透過 ChatGPT for Healthcare 推動照護向前邁進的更多方式</title>
       <link>https://openai.com/index/more-ways-to-move-care-forward-with-chatgpt-for-healthcare</link>
       <guid isPermaLink="false">https://openai.com/index/more-ways-to-move-care-forward-with-chatgpt-for-healthcare</guid>
@@ -1606,6 +1606,15 @@
       <source url="https://openai.com/news/rss.xml">OpenAI News</source>
       <dc:creator>OpenAI News</dc:creator>
       <description>推出電腦使用代理、更完善的臨床回答，以及可跨醫療軟體運作、協助實際完成工作的全新醫療外掛程式。</description>
+    </item>
+    <item>
+      <title>推進醫療團隊的電腦使用代理</title>
+      <link>https://openai.com/index/advancing-computer-use-for-healthcare-teams</link>
+      <guid isPermaLink="false">https://openai.com/index/advancing-computer-use-for-healthcare-teams</guid>
+      <pubDate>Mon, 16 Nov 2026 06:00:00 GMT</pubDate>
+      <source url="https://openai.com/news/rss.xml">OpenAI News</source>
+      <dc:creator>OpenAI News</dc:creator>
+      <description/>
     </item>
     <item>
       <title>Apple 推出研究計畫，探索 AI 在健康領域的應用</title>
@@ -1905,15 +1914,6 @@
       <source url="https://openai.com/news/rss.xml">OpenAI News</source>
       <dc:creator>OpenAI News</dc:creator>
       <description>準備推出新產品或舉辦活動的小型企業主，往往在知道要印什麼之前，先知道自己想達成什麼目標。VistaPrint 使用 ChatGPT Ads 展示像招牌和品牌商品等產品，如何幫助他們把訊息傳出去。</description>
-    </item>
-    <item>
-      <title>與 Hacktron 合作，找出 OpenAI 系統中的漏洞</title>
-      <link>https://openai.com/index/partnering-with-hacktron</link>
-      <guid isPermaLink="false">https://openai.com/index/partnering-with-hacktron</guid>
-      <pubDate>Fri, 06 Nov 2026 08:00:00 GMT</pubDate>
-      <source url="https://openai.com/news/rss.xml">OpenAI News</source>
-      <dc:creator>OpenAI News</dc:creator>
-      <description>OpenAI 正與 Hacktron 合作，找出漏洞、測試與第三方服務的連線，並以前沿 AI 強化防禦。</description>
     </item>
     <item>
       <title>介紹 Microsoft Copilot harness：釋放真正多模型代理式工作的潛力</title>
