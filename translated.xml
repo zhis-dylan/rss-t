@@ -5,7 +5,19 @@
     <link>https://zhis-dylan.github.io/rss-t/translated.xml</link>
     <description>多來源 RSS 的繁體中文（台灣）翻譯</description>
     <language>zh-TW</language>
-    <lastBuildDate>Tue, 15 Dec 2026 18:00:52 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 18:16:01 GMT</lastBuildDate>
+    <item>
+      <title>Google Flow 中更有幫助的創意代理程式</title>
+      <link>https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-agent-preview/</link>
+      <guid isPermaLink="false">https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-agent-preview/</guid>
+      <pubDate>Tue, 15 Dec 2026 18:00:00 GMT</pubDate>
+      <source url="https://blog.google/rss/">The Keyword</source>
+      <dc:creator>The Keyword</dc:creator>
+      <description>Google Flow 代理程式進入 AI Ultra 的實驗性預覽版，協助在同一個工作區中將簡報轉化為完成的多鏡頭影片。</description>
+      <media:content url="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/GoogleFlowAgent_BlogHero_FINAL_.max-600x600.format-webp.webp" medium="image" type="image/webp" width="540" height="540"/>
+      <media:thumbnail url="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/GoogleFlowAgent_BlogHero_FINAL_.max-600x600.format-webp.webp"/>
+      <content:encoded><![CDATA[<p><img src="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/GoogleFlowAgent_BlogHero_FINAL_.max-600x600.format-webp.webp" alt=""></p><p>Google Flow 代理程式進入 AI Ultra 的實驗性預覽版，協助在同一個工作區中將簡報轉化為完成的多鏡頭影片。</p>]]></content:encoded>
+    </item>
     <item>
       <title>Lyria 4：將音樂生成進化為共同製作</title>
       <link>https://blog.google/innovation-and-ai/models-and-research/google-deepmind/lyria-4/</link>
@@ -399,18 +411,6 @@
       <media:content url="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/SynthID_Detector_-_Content_Cred.max-600x600.format-webp.webp" medium="image" type="image/webp" width="540" height="540"/>
       <media:thumbnail url="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/SynthID_Detector_-_Content_Cred.max-600x600.format-webp.webp"/>
       <content:encoded><![CDATA[<p><img src="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/SynthID_Detector_-_Content_Cred.max-600x600.format-webp.webp" alt=""></p><p>Google 更新 SynthID Detector，可檢查 C2PA 內容憑證，並推出 Verify AI API。看看有哪些新功能。</p>]]></content:encoded>
-    </item>
-    <item>
-      <title>UCP 結帳功能擴展至 Google 與更多平台</title>
-      <link>https://blog.google/products-and-platforms/products/shopping/ucp-checkout-expansion/</link>
-      <guid isPermaLink="false">https://blog.google/products-and-platforms/products/shopping/ucp-checkout-expansion/</guid>
-      <pubDate>Thu, 10 Dec 2026 17:00:00 GMT</pubDate>
-      <source url="https://blog.google/rss/">The Keyword</source>
-      <dc:creator>The Keyword</dc:creator>
-      <description>了解 Universal Commerce Protocol（UCP）如何為 YouTube Ads、Shopify、BigCommerce 等平台帶來無摩擦的直接結帳。</description>
-      <media:content url="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/UCP_checkout_hero.max-600x600.format-webp.webp" medium="image" type="image/webp" width="540" height="540"/>
-      <media:thumbnail url="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/UCP_checkout_hero.max-600x600.format-webp.webp"/>
-      <content:encoded><![CDATA[<p><img src="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/UCP_checkout_hero.max-600x600.format-webp.webp" alt=""></p><p>了解 Universal Commerce Protocol（UCP）如何為 YouTube Ads、Shopify、BigCommerce 等平台帶來無摩擦的直接結帳。</p>]]></content:encoded>
     </item>
     <item>
       <title>更少瑣事，更多成長空間：Muse for Small Business 在澳洲推出</title>
