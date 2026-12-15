@@ -5,7 +5,43 @@
     <link>https://zhis-dylan.github.io/rss-t/translated.xml</link>
     <description>多來源 RSS 的繁體中文（台灣）翻譯</description>
     <language>zh-TW</language>
-    <lastBuildDate>Tue, 15 Dec 2026 17:45:38 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 18:00:52 GMT</lastBuildDate>
+    <item>
+      <title>Lyria 4：將音樂生成進化為共同製作</title>
+      <link>https://blog.google/innovation-and-ai/models-and-research/google-deepmind/lyria-4/</link>
+      <guid isPermaLink="false">https://blog.google/innovation-and-ai/models-and-research/google-deepmind/lyria-4/</guid>
+      <pubDate>Tue, 15 Dec 2026 18:00:00 GMT</pubDate>
+      <source url="https://blog.google/rss/">The Keyword</source>
+      <dc:creator>The Keyword</dc:creator>
+      <description>Lyria 4 是我們迄今最好的音樂模型，帶來深厚的音樂理解、錄音室等級音質，以及針對性的編輯功能，讓音樂 AI 更進一步。</description>
+      <media:content url="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/lyria_blog_thumbnail.max-600x600.format-webp.webp" medium="image" type="image/webp" width="540" height="540"/>
+      <media:thumbnail url="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/lyria_blog_thumbnail.max-600x600.format-webp.webp"/>
+      <content:encoded><![CDATA[<p><img src="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/lyria_blog_thumbnail.max-600x600.format-webp.webp" alt=""></p><p>Lyria 4 是我們迄今最好的音樂模型，帶來深厚的音樂理解、錄音室等級音質，以及針對性的編輯功能，讓音樂 AI 更進一步。</p>]]></content:encoded>
+    </item>
+    <item>
+      <title>在 Google Flow Music 中介紹 Lyria 4</title>
+      <link>https://blog.google/innovation-and-ai/models-and-research/google-labs/introducing-lyria-4/</link>
+      <guid isPermaLink="false">https://blog.google/innovation-and-ai/models-and-research/google-labs/introducing-lyria-4/</guid>
+      <pubDate>Tue, 15 Dec 2026 18:00:00 GMT</pubDate>
+      <source url="https://blog.google/rss/">The Keyword</source>
+      <dc:creator>The Keyword</dc:creator>
+      <description>Lyria 4 在 Google Flow Music 推出，具備精準編輯、音訊參考、音軌分離、歌詞翻譯等更多功能。</description>
+      <media:content url="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Lyria_4_x_Flow_Music_copy.max-600x600.format-webp.webp" medium="image" type="image/webp" width="540" height="540"/>
+      <media:thumbnail url="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Lyria_4_x_Flow_Music_copy.max-600x600.format-webp.webp"/>
+      <content:encoded><![CDATA[<p><img src="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Lyria_4_x_Flow_Music_copy.max-600x600.format-webp.webp" alt=""></p><p>Lyria 4 在 Google Flow Music 推出，具備精準編輯、音訊參考、音軌分離、歌詞翻譯等更多功能。</p>]]></content:encoded>
+    </item>
+    <item>
+      <title>宣布首批獲選的 REPLIQA 研究計畫</title>
+      <link>https://blog.google/innovation-and-ai/models-and-research/quantum-computing/first-research-projects-selected-repliqa/</link>
+      <guid isPermaLink="false">https://blog.google/innovation-and-ai/models-and-research/quantum-computing/first-research-projects-selected-repliqa/</guid>
+      <pubDate>Tue, 15 Dec 2026 18:00:00 GMT</pubDate>
+      <source url="https://blog.google/rss/">The Keyword</source>
+      <dc:creator>The Keyword</dc:creator>
+      <description>今天我們宣布，REPLIQA 計畫首批研究專案已完成遴選。</description>
+      <media:content url="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/GQAI_REPLIQA_Blog_Hero.max-600x600.format-webp.webp" medium="image" type="image/webp" width="540" height="540"/>
+      <media:thumbnail url="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/GQAI_REPLIQA_Blog_Hero.max-600x600.format-webp.webp"/>
+      <content:encoded><![CDATA[<p><img src="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/GQAI_REPLIQA_Blog_Hero.max-600x600.format-webp.webp" alt=""></p><p>今天我們宣布，REPLIQA 計畫首批研究專案已完成遴選。</p>]]></content:encoded>
+    </item>
     <item>
       <title>Gemini 4 如何幫助科學家加速研究</title>
       <link>https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-4-accelerating-science/</link>
@@ -377,30 +413,6 @@
       <content:encoded><![CDATA[<p><img src="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/UCP_checkout_hero.max-600x600.format-webp.webp" alt=""></p><p>了解 Universal Commerce Protocol（UCP）如何為 YouTube Ads、Shopify、BigCommerce 等平台帶來無摩擦的直接結帳。</p>]]></content:encoded>
     </item>
     <item>
-      <title>Playground 正在擴展到全球更多國家和語言。</title>
-      <link>https://blog.google/innovation-and-ai/technology/ai/playground-expansion/</link>
-      <guid isPermaLink="false">https://blog.google/innovation-and-ai/technology/ai/playground-expansion/</guid>
-      <pubDate>Thu, 10 Dec 2026 17:00:00 GMT</pubDate>
-      <source url="https://blog.google/rss/">The Keyword</source>
-      <dc:creator>The Keyword</dc:creator>
-      <description>Google Playground 擴展到 30 多個新國家與 40 多種語言。無需寫程式即可建立並分享瀏覽器遊戲。看看有哪些新功能。</description>
-      <media:content url="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/playgroundbanner.max-600x600.format-webp.webp" medium="image" type="image/webp" width="540" height="540"/>
-      <media:thumbnail url="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/playgroundbanner.max-600x600.format-webp.webp"/>
-      <content:encoded><![CDATA[<p><img src="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/playgroundbanner.max-600x600.format-webp.webp" alt=""></p><p>Google Playground 擴展到 30 多個新國家與 40 多種語言。無需寫程式即可建立並分享瀏覽器遊戲。看看有哪些新功能。</p>]]></content:encoded>
-    </item>
-    <item>
-      <title>美國醫學會將我們的 AI 訓練帶給醫療專業人員。</title>
-      <link>https://blog.google/company-news/outreach-and-initiatives/grow-with-google/american-medical-association-ai-certificate/</link>
-      <guid isPermaLink="false">https://blog.google/company-news/outreach-and-initiatives/grow-with-google/american-medical-association-ai-certificate/</guid>
-      <pubDate>Thu, 10 Dec 2026 17:00:00 GMT</pubDate>
-      <source url="https://blog.google/rss/">The Keyword</source>
-      <dc:creator>The Keyword</dc:creator>
-      <description>AMA 現在免費提供 Google AI for Healthcare Professionals Certificate，協助臨床人員取得 CME 學分。了解詳情。</description>
-      <media:content url="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Trailer_Thumbnail_Sohini_oeaDPX.max-600x600.format-webp.webp" medium="image" type="image/webp" width="540" height="540"/>
-      <media:thumbnail url="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Trailer_Thumbnail_Sohini_oeaDPX.max-600x600.format-webp.webp"/>
-      <content:encoded><![CDATA[<p><img src="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Trailer_Thumbnail_Sohini_oeaDPX.max-600x600.format-webp.webp" alt=""></p><p>AMA 現在免費提供 Google AI for Healthcare Professionals Certificate，協助臨床人員取得 CME 學分。了解詳情。</p>]]></content:encoded>
-    </item>
-    <item>
       <title>更少瑣事，更多成長空間：Muse for Small Business 在澳洲推出</title>
       <link>https://about.fb.com/news/2026/12/muse-for-small-business-launches-in-australia/</link>
       <guid isPermaLink="false">https://about.fb.com/?p=51317</guid>
@@ -483,18 +495,6 @@
       <source url="https://openai.com/news/rss.xml">OpenAI News</source>
       <dc:creator>OpenAI News</dc:creator>
       <description>了解 OpenAI 和 Moonshot 如何透過聊天內警示與暫時停用帳號，強化 ChatGPT 的安全防護，以協助防止與暴力相關的傷害。</description>
-    </item>
-    <item>
-      <title>Search Live 為你的語音對話新增視覺回應。</title>
-      <link>https://blog.google/products-and-platforms/products/search/search-live-visual-responses-gemini-4-live/</link>
-      <guid isPermaLink="false">https://blog.google/products-and-platforms/products/search/search-live-visual-responses-gemini-4-live/</guid>
-      <pubDate>Wed, 09 Dec 2026 17:00:00 GMT</pubDate>
-      <source url="https://blog.google/rss/">The Keyword</source>
-      <dc:creator>The Keyword</dc:creator>
-      <description>Google Search Live 現在提供視覺回應，支援語音對話。了解詳情。</description>
-      <media:content url="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/SearchLive_socialshare.max-600x600.format-webp.webp" medium="image" type="image/webp" width="540" height="540"/>
-      <media:thumbnail url="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/SearchLive_socialshare.max-600x600.format-webp.webp"/>
-      <content:encoded><![CDATA[<p><img src="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/SearchLive_socialshare.max-600x600.format-webp.webp" alt=""></p><p>Google Search Live 現在提供視覺回應，支援語音對話。了解詳情。</p>]]></content:encoded>
     </item>
     <item>
       <title>Mazda 和 OpenAI 如何透過 Astra 重新思考汽車設計</title>
