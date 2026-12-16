@@ -5,7 +5,19 @@
     <link>https://zhis-dylan.github.io/rss-t/translated.xml</link>
     <description>多來源 RSS 的繁體中文（台灣）翻譯</description>
     <language>zh-TW</language>
-    <lastBuildDate>Wed, 16 Dec 2026 16:55:29 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 17:10:41 GMT</lastBuildDate>
+    <item>
+      <title>在 Google Vids 中使用 AI 影片生成功能至 1 月 31 日可產生更多影片</title>
+      <link>https://blog.google/products-and-platforms/products/workspace/vids-25-videos-offer/</link>
+      <guid isPermaLink="false">https://blog.google/products-and-platforms/products/workspace/vids-25-videos-offer/</guid>
+      <pubDate>Wed, 16 Dec 2026 17:00:00 GMT</pubDate>
+      <source url="https://blog.google/rss/">The Keyword</source>
+      <dc:creator>The Keyword</dc:creator>
+      <description>使用 Omni 和 Lyria 模型，在 1 月 31 日前於 Google Vids 中最多可免費生成 25 部 AI 影片。看看有哪些新功能，開始創作吧。</description>
+      <media:content url="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Keyword_Blog_Snippet.max-600x600.format-webp.webp" medium="image" type="image/webp" width="540" height="540"/>
+      <media:thumbnail url="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Keyword_Blog_Snippet.max-600x600.format-webp.webp"/>
+      <content:encoded><![CDATA[<p><img src="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Keyword_Blog_Snippet.max-600x600.format-webp.webp" alt=""></p><p>使用 Omni 和 Lyria 模型，在 1 月 31 日前於 Google Vids 中最多可免費生成 25 部 AI 影片。看看有哪些新功能，開始創作吧。</p>]]></content:encoded>
+    </item>
     <item>
       <title>為 AI 產品提供學校與家長控制權</title>
       <link>https://blog.google/products-and-platforms/products/education/ai-products-controls/</link>
@@ -105,6 +117,15 @@
       <source url="https://openai.com/news/rss.xml">OpenAI News</source>
       <dc:creator>OpenAI News</dc:creator>
       <description>了解德國電信如何運用 OpenAI 模型與 Codex，將即時 AI 翻譯導入電話通話中，打破語言隔閡並加速創新。</description>
+    </item>
+    <item>
+      <title>Brex 如何測試 Daybreak 以加快資安審查</title>
+      <link>https://openai.com/business/customer-stories/brex-daybreak-security-reviews</link>
+      <guid isPermaLink="false">https://openai.com/business/customer-stories/brex-daybreak-security-reviews</guid>
+      <pubDate>Wed, 16 Dec 2026 00:00:00 GMT</pubDate>
+      <source url="https://openai.com/news/rss.xml">OpenAI News</source>
+      <dc:creator>OpenAI News</dc:creator>
+      <description>Brex 正在應用程式安全中測試 Daybreak。其信任部門主管分享工程師在早期審查期間學到如何優先處理警示。</description>
     </item>
     <item>
       <title>Gemini Decision 2：一款前沿決策模型</title>
@@ -402,6 +423,15 @@
       <description>OpenAI 說明它打算如何讓 AI 研究仍由人類主導，以及為什麼它不會追求完全的遞迴式自我改進。</description>
     </item>
     <item>
+      <title>Ollive AI 透過 Decisions API 和 Codex 讓代理保持在可控範圍內</title>
+      <link>https://openai.com/business/customer-stories/ollive-ai-decisions-api</link>
+      <guid isPermaLink="false">https://openai.com/business/customer-stories/ollive-ai-decisions-api</guid>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 GMT</pubDate>
+      <source url="https://openai.com/news/rss.xml">OpenAI News</source>
+      <dc:creator>OpenAI News</dc:creator>
+      <description>Ollive AI 正在打造 AI 責任保險層，使用 Decisions API 標記潛在違規，並以 Codex 測試修正。</description>
+    </item>
+    <item>
       <title>MIXI 各團隊如何運用 Codex 開發軟體</title>
       <link>https://openai.com/business/customer-stories/mixi-codex</link>
       <guid isPermaLink="false">https://openai.com/business/customer-stories/mixi-codex</guid>
@@ -418,15 +448,6 @@
       <source url="https://openai.com/news/rss.xml">OpenAI News</source>
       <dc:creator>OpenAI News</dc:creator>
       <description>從她的第一個 pull request 到顧客喜愛的動畫，Isabella Wang 都用 Codex 把她的設計一路做到正式上線。</description>
-    </item>
-    <item>
-      <title>Ollive AI 透過 Decisions API 和 Codex 讓代理保持在可控範圍內</title>
-      <link>https://openai.com/business/customer-stories/ollive-ai-decisions-api</link>
-      <guid isPermaLink="false">https://openai.com/business/customer-stories/ollive-ai-decisions-api</guid>
-      <pubDate>Mon, 14 Dec 2026 00:00:00 GMT</pubDate>
-      <source url="https://openai.com/news/rss.xml">OpenAI News</source>
-      <dc:creator>OpenAI News</dc:creator>
-      <description>Ollive AI 正在打造 AI 責任保險層，使用 Decisions API 標記潛在違規，並以 Codex 測試修正。</description>
     </item>
     <item>
       <title>介紹 GPT‑6.3 Astra</title>
@@ -493,18 +514,6 @@
       <media:content url="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/image-1.max-600x600.format-webp.webp" medium="image" type="image/webp" width="540" height="540"/>
       <media:thumbnail url="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/image-1.max-600x600.format-webp.webp"/>
       <content:encoded><![CDATA[<p><img src="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/image-1.max-600x600.format-webp.webp" alt=""></p><p>Google Fitbit Air 新增游泳心率追蹤、12 種新訓練，以及更完善的統計資料，幫助你追蹤健身狀況。查看詳細資訊。</p>]]></content:encoded>
-    </item>
-    <item>
-      <title>在 Chrome 中透過 3 項技能更新完成更多工作</title>
-      <link>https://blog.google/products-and-platforms/products/chrome/gemini-chrome-skills-update/</link>
-      <guid isPermaLink="false">https://blog.google/products-and-platforms/products/chrome/gemini-chrome-skills-update/</guid>
-      <pubDate>Thu, 10 Dec 2026 18:00:00 GMT</pubDate>
-      <source url="https://blog.google/rss/">The Keyword</source>
-      <dc:creator>The Keyword</dc:creator>
-      <description>現在你可以與 Gemini 對話來建立技能、加入自己的檔案，並讓 Gemini 為你套用正確的技能。</description>
-      <media:content url="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Skills_Blog_Thumbnail.max-600x600.format-webp.webp" medium="image" type="image/webp" width="540" height="540"/>
-      <media:thumbnail url="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Skills_Blog_Thumbnail.max-600x600.format-webp.webp"/>
-      <content:encoded><![CDATA[<p><img src="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Skills_Blog_Thumbnail.max-600x600.format-webp.webp" alt=""></p><p>現在你可以與 Gemini 對話來建立技能、加入自己的檔案，並讓 Gemini 為你套用正確的技能。</p>]]></content:encoded>
     </item>
     <item>
       <title>更少瑣事，更多成長空間：Muse for Small Business 在澳洲推出</title>
@@ -1124,13 +1133,13 @@
       <description>看看兩位業餘天文學家如何使用 Codex 和 Astra，在 NASA 的 Kepler 與 TESS 太空望遠鏡公開資料中找出潛在的系外行星。</description>
     </item>
     <item>
-      <title>Intentful 如何運用 dots，騰出更多時間投入成長</title>
-      <link>https://openai.com/business/customer-stories/intentful-dots</link>
-      <guid isPermaLink="false">https://openai.com/business/customer-stories/intentful-dots</guid>
+      <title>Clay 幫助銷售團隊運用 Codex 和 ChatGPT 拿下訂單</title>
+      <link>https://openai.com/business/customer-stories/clay-plugins-openai</link>
+      <guid isPermaLink="false">https://openai.com/business/customer-stories/clay-plugins-openai</guid>
       <pubDate>Tue, 24 Nov 2026 00:00:00 GMT</pubDate>
       <source url="https://openai.com/news/rss.xml">OpenAI News</source>
       <dc:creator>OpenAI News</dc:creator>
-      <description>Marina Petrova 的 dot Aria 幫忙研究網站並撰寫提案，同時主動標記訊息並解決問題。</description>
+      <description>ChatGPT 和 Codex 整合協助 Clay 的使用者研究交易，並將資料轉化為 go-to-market 策略，由 GPT-6 模型負責推理。</description>
     </item>
     <item>
       <title>iFood 如何在 15,000 個儲存庫中擴展程式碼代理</title>
@@ -1142,13 +1151,13 @@
       <description/>
     </item>
     <item>
-      <title>Clay 幫助銷售團隊運用 Codex 和 ChatGPT 拿下訂單</title>
-      <link>https://openai.com/business/customer-stories/clay-plugins-openai</link>
-      <guid isPermaLink="false">https://openai.com/business/customer-stories/clay-plugins-openai</guid>
+      <title>Intentful 如何運用 dots，騰出更多時間投入成長</title>
+      <link>https://openai.com/business/customer-stories/intentful-dots</link>
+      <guid isPermaLink="false">https://openai.com/business/customer-stories/intentful-dots</guid>
       <pubDate>Tue, 24 Nov 2026 00:00:00 GMT</pubDate>
       <source url="https://openai.com/news/rss.xml">OpenAI News</source>
       <dc:creator>OpenAI News</dc:creator>
-      <description>ChatGPT 和 Codex 整合協助 Clay 的使用者研究交易，並將資料轉化為 go-to-market 策略，由 GPT-6 模型負責推理。</description>
+      <description>Marina Petrova 的 dot Aria 幫忙研究網站並撰寫提案，同時主動標記訊息並解決問題。</description>
     </item>
     <item>
       <title>OpenAI 與 Cisco 介紹 Shirudo</title>
@@ -1232,13 +1241,13 @@
       <description>了解 OpenAI 如何打造 Performance Factory，這是一套由 Codex 驅動的工作流程系統，能找出並修正效能問題，協助維持 ChatGPT 的速度。</description>
     </item>
     <item>
-      <title>部署 Daybreak Red</title>
-      <link>https://openai.com/business/learn/deploying-daybreak-red</link>
-      <guid isPermaLink="false">https://openai.com/business/learn/deploying-daybreak-red</guid>
+      <title>開始使用 Daybreak Blue</title>
+      <link>https://openai.com/business/learn/daybreak-blue-onboarding-demo</link>
+      <guid isPermaLink="false">https://openai.com/business/learn/daybreak-blue-onboarding-demo</guid>
       <pubDate>Thu, 19 Nov 2026 00:00:00 GMT</pubDate>
       <source url="https://openai.com/news/rss.xml">OpenAI News</source>
       <dc:creator>OpenAI News</dc:creator>
-      <description>探索 Daybreak Red 的監督式安全調查參考架構，包括安全控制、設定和監控。</description>
+      <description>觀看 Daybreak Blue 的入門導覽，深入了解設定體驗以及如何開始使用。</description>
     </item>
     <item>
       <title>實際查看 PR 掃描</title>
@@ -1250,13 +1259,13 @@
       <description>觀看 PR 掃描的導覽，看看簡報者如何在 pull request 工作流程中檢視掃描結果。</description>
     </item>
     <item>
-      <title>開始使用 Daybreak Blue</title>
-      <link>https://openai.com/business/learn/daybreak-blue-onboarding-demo</link>
-      <guid isPermaLink="false">https://openai.com/business/learn/daybreak-blue-onboarding-demo</guid>
+      <title>部署 Daybreak Red</title>
+      <link>https://openai.com/business/learn/deploying-daybreak-red</link>
+      <guid isPermaLink="false">https://openai.com/business/learn/deploying-daybreak-red</guid>
       <pubDate>Thu, 19 Nov 2026 00:00:00 GMT</pubDate>
       <source url="https://openai.com/news/rss.xml">OpenAI News</source>
       <dc:creator>OpenAI News</dc:creator>
-      <description>觀看 Daybreak Blue 的入門導覽，深入了解設定體驗以及如何開始使用。</description>
+      <description>探索 Daybreak Red 的監督式安全調查參考架構，包括安全控制、設定和監控。</description>
     </item>
     <item>
       <title>探索 Codex 安全外掛</title>
@@ -1322,15 +1331,6 @@
       <description>OpenAI 戰略未來主管 Dean Ball 探討更強大的 AI 可能如何重塑社會，以及人們如何維持對自身制度的掌控。</description>
     </item>
     <item>
-      <title>使用 OpenAI 模型推進晶片設計</title>
-      <link>https://openai.com/index/advancing-chip-design-with-our-models</link>
-      <guid isPermaLink="false">https://openai.com/index/advancing-chip-design-with-our-models</guid>
-      <pubDate>Wed, 18 Nov 2026 00:00:00 GMT</pubDate>
-      <source url="https://openai.com/news/rss.xml">OpenAI News</source>
-      <dc:creator>OpenAI News</dc:creator>
-      <description>OpenAI 模型最佳化了 Jalapeño 矽晶片中使用的電路，並改良了 RISC‑V 核心設計，展示了以 GPT‑6 Astra 進行 AI 輔助晶片設計的進展。</description>
-    </item>
-    <item>
       <title>Le Groupe Figaro 與 OpenAI 合作，將《費加洛報》的新聞帶到 ChatGPT</title>
       <link>https://openai.com/index/le-groupe-figaro-and-openai-announce-partnership</link>
       <guid isPermaLink="false">https://openai.com/index/le-groupe-figaro-and-openai-announce-partnership</guid>
@@ -1338,6 +1338,15 @@
       <source url="https://openai.com/news/rss.xml">OpenAI News</source>
       <dc:creator>OpenAI News</dc:creator>
       <description>Le Groupe Figaro 與 OpenAI 合作，透過摘要和節錄將《費加洛報》的新聞帶到 ChatGPT，並附上原始報導連結。</description>
+    </item>
+    <item>
+      <title>使用 OpenAI 模型推進晶片設計</title>
+      <link>https://openai.com/index/advancing-chip-design-with-our-models</link>
+      <guid isPermaLink="false">https://openai.com/index/advancing-chip-design-with-our-models</guid>
+      <pubDate>Wed, 18 Nov 2026 00:00:00 GMT</pubDate>
+      <source url="https://openai.com/news/rss.xml">OpenAI News</source>
+      <dc:creator>OpenAI News</dc:creator>
+      <description>OpenAI 模型最佳化了 Jalapeño 矽晶片中使用的電路，並改良了 RISC‑V 核心設計，展示了以 GPT‑6 Astra 進行 AI 輔助晶片設計的進展。</description>
     </item>
     <item>
       <title>Ignite 2026：打造前沿生態系統</title>
@@ -1515,15 +1524,6 @@
       <description>OpenAI 如何與北約及盟國的網路安全機構合作，協助受信任的防禦方找出漏洞、測試修補並保護關鍵系統。</description>
     </item>
     <item>
-      <title>為智利推出 OpenAI</title>
-      <link>https://openai.com/index/introducing-openai-for-chile</link>
-      <guid isPermaLink="false">https://openai.com/index/introducing-openai-for-chile</guid>
-      <pubDate>Tue, 17 Nov 2026 00:00:00 GMT</pubDate>
-      <source url="https://openai.com/news/rss.xml">OpenAI News</source>
-      <dc:creator>OpenAI News</dc:creator>
-      <description>OpenAI 與智利政府正合作，以支持負責任的 AI 採用、培養公部門技能，並協助當地新創公司開發 AI 應用程式。</description>
-    </item>
-    <item>
       <title>Astra for Law 在法律智能方面領先</title>
       <link>https://openai.com/index/astra-law-6-2</link>
       <guid isPermaLink="false">https://openai.com/index/astra-law-6-2</guid>
@@ -1531,6 +1531,15 @@
       <source url="https://openai.com/news/rss.xml">OpenAI News</source>
       <dc:creator>OpenAI News</dc:creator>
       <description>Astra for Law 在涵蓋 24 個法律領域的發佈評測中排名第一。每位 ChatGPT Enterprise 客戶現在都可以申請存取。</description>
+    </item>
+    <item>
+      <title>為智利推出 OpenAI</title>
+      <link>https://openai.com/index/introducing-openai-for-chile</link>
+      <guid isPermaLink="false">https://openai.com/index/introducing-openai-for-chile</guid>
+      <pubDate>Tue, 17 Nov 2026 00:00:00 GMT</pubDate>
+      <source url="https://openai.com/news/rss.xml">OpenAI News</source>
+      <dc:creator>OpenAI News</dc:creator>
+      <description>OpenAI 與智利政府正合作，以支持負責任的 AI 採用、培養公部門技能，並協助當地新創公司開發 AI 應用程式。</description>
     </item>
     <item>
       <title>資安 AI 新創 Corma 在約 3 個月內達到 10 億美元估值</title>
@@ -1902,15 +1911,6 @@
       <source url="https://openai.com/news/rss.xml">OpenAI News</source>
       <dc:creator>OpenAI News</dc:creator>
       <description>ChatGPT Enterprise 現已可透過 AWS Marketplace 使用，協助組織透過既有的 AWS 採購與計費關係簡化採購流程。</description>
-    </item>
-    <item>
-      <title>控制室：用於在我們的研究基礎設施中追蹤並停止模型工作負載的中央系統</title>
-      <link>https://openai.com/index/control-room</link>
-      <guid isPermaLink="false">https://openai.com/index/control-room</guid>
-      <pubDate>Mon, 09 Nov 2026 13:00:00 GMT</pubDate>
-      <source url="https://openai.com/news/rss.xml">OpenAI News</source>
-      <dc:creator>OpenAI News</dc:creator>
-      <description>了解 OpenAI 的控制室如何在我們的研究基礎設施中追蹤模型工作負載，並在出現安全或資安疑慮時迅速將其停止。</description>
     </item>
     <item>
       <title>介紹 Microsoft Copilot harness：釋放真正多模型代理式工作的潛力</title>
