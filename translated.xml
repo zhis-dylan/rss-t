@@ -5,7 +5,16 @@
     <link>https://zhis-dylan.github.io/rss-t/translated.xml</link>
     <description>多來源 RSS 的繁體中文（台灣）翻譯</description>
     <language>zh-TW</language>
-    <lastBuildDate>Wed, 16 Dec 2026 16:10:09 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 16:25:18 GMT</lastBuildDate>
+    <item>
+      <title>為 AI 產品提供學校與家長控制權</title>
+      <link>https://blog.google/products-and-platforms/products/education/ai-products-controls/</link>
+      <guid isPermaLink="false">https://blog.google/products-and-platforms/products/education/ai-products-controls/</guid>
+      <pubDate>Wed, 16 Dec 2026 16:16:00 GMT</pubDate>
+      <source url="https://blog.google/rss/">The Keyword</source>
+      <dc:creator>The Keyword</dc:creator>
+      <description>我們已清楚聽到來自教育工作者、家長和政策制定者的聲音：學校與家庭希望能更有效地掌控學生使用的 AI 產品。</description>
+    </item>
     <item>
       <title>運用 Gemini Titanium 推進前沿資安防禦</title>
       <link>https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/</link>
@@ -429,18 +438,6 @@
       <description>我們正在推出 GPT‑6.3 Astra，這是我們全新的旗艦模型，適合你最艱難的工作。</description>
     </item>
     <item>
-      <title>2026 年 14 個最熱門的 Nano Banana 趨勢</title>
-      <link>https://blog.google/products-and-platforms/products/gemini/nano-banana-trends-2026/</link>
-      <guid isPermaLink="false">https://blog.google/products-and-platforms/products/gemini/nano-banana-trends-2026/</guid>
-      <pubDate>Fri, 11 Dec 2026 17:00:00 GMT</pubDate>
-      <source url="https://blog.google/rss/">The Keyword</source>
-      <dc:creator>The Keyword</dc:creator>
-      <description>現在 Nano Banana 3 已經登場，回顧 2026 年 14 個最熱門的 Nano Banana 趨勢——像是微縮世界和旅遊海報。</description>
-      <media:content url="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/unnamed_2_ssSgq1S.max-600x600.format-webp.webp" medium="image" type="image/webp" width="540" height="540"/>
-      <media:thumbnail url="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/unnamed_2_ssSgq1S.max-600x600.format-webp.webp"/>
-      <content:encoded><![CDATA[<p><img src="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/unnamed_2_ssSgq1S.max-600x600.format-webp.webp" alt=""></p><p>現在 Nano Banana 3 已經登場，回顧 2026 年 14 個最熱門的 Nano Banana 趨勢——像是微縮世界和旅遊海報。</p>]]></content:encoded>
-    </item>
-    <item>
       <title>在健康與 AI 領域展示我們成果的 10 年</title>
       <link>https://blog.google/innovation-and-ai/technology/health/10-years-health-ai-research/</link>
       <guid isPermaLink="false">https://blog.google/innovation-and-ai/technology/health/10-years-health-ai-research/</guid>
@@ -451,6 +448,18 @@
       <media:content url="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/10_Years_Health_Research_hero.max-600x600.format-webp.webp" medium="image" type="image/webp" width="540" height="540"/>
       <media:thumbnail url="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/10_Years_Health_Research_hero.max-600x600.format-webp.webp"/>
       <content:encoded><![CDATA[<p><img src="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/10_Years_Health_Research_hero.max-600x600.format-webp.webp" alt=""></p><p>距離我們那篇關於偵測糖尿病視網膜病變的論文發表 10 年後，這十年經過同儕審查的健康研究，讓我們學到了什麼。</p>]]></content:encoded>
+    </item>
+    <item>
+      <title>2026 年 14 個最熱門的 Nano Banana 趨勢</title>
+      <link>https://blog.google/products-and-platforms/products/gemini/nano-banana-trends-2026/</link>
+      <guid isPermaLink="false">https://blog.google/products-and-platforms/products/gemini/nano-banana-trends-2026/</guid>
+      <pubDate>Fri, 11 Dec 2026 17:00:00 GMT</pubDate>
+      <source url="https://blog.google/rss/">The Keyword</source>
+      <dc:creator>The Keyword</dc:creator>
+      <description>現在 Nano Banana 3 已經登場，回顧 2026 年 14 個最熱門的 Nano Banana 趨勢——像是微縮世界和旅遊海報。</description>
+      <media:content url="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/unnamed_2_ssSgq1S.max-600x600.format-webp.webp" medium="image" type="image/webp" width="540" height="540"/>
+      <media:thumbnail url="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/unnamed_2_ssSgq1S.max-600x600.format-webp.webp"/>
+      <content:encoded><![CDATA[<p><img src="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/unnamed_2_ssSgq1S.max-600x600.format-webp.webp" alt=""></p><p>現在 Nano Banana 3 已經登場，回顧 2026 年 14 個最熱門的 Nano Banana 趨勢——像是微縮世界和旅遊海報。</p>]]></content:encoded>
     </item>
     <item>
       <title>Dispatch、REPLACED、OKU 和更多獨立遊戲在 Googlebooks 和更多裝置上推出。</title>
@@ -496,18 +505,6 @@
       <media:content url="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Skills_Blog_Thumbnail.max-600x600.format-webp.webp" medium="image" type="image/webp" width="540" height="540"/>
       <media:thumbnail url="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Skills_Blog_Thumbnail.max-600x600.format-webp.webp"/>
       <content:encoded><![CDATA[<p><img src="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Skills_Blog_Thumbnail.max-600x600.format-webp.webp" alt=""></p><p>現在你可以與 Gemini 對話來建立技能、加入自己的檔案，並讓 Gemini 為你套用正確的技能。</p>]]></content:encoded>
-    </item>
-    <item>
-      <title>真實世界音訊的準確、穩健轉錄</title>
-      <link>https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/</link>
-      <guid isPermaLink="false">https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/</guid>
-      <pubDate>Thu, 10 Dec 2026 17:00:00 GMT</pubDate>
-      <source url="https://blog.google/rss/">The Keyword</source>
-      <dc:creator>The Keyword</dc:creator>
-      <description>Gemini Transcribe 1 和 Live 1 帶來更高準確度的語音代理串流、8 小時批次轉錄，以及 1,000 個術語偏向。</description>
-      <media:content url="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/gemini_transcribe_bundle__blog-.max-600x600.format-webp.webp" medium="image" type="image/webp" width="540" height="540"/>
-      <media:thumbnail url="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/gemini_transcribe_bundle__blog-.max-600x600.format-webp.webp"/>
-      <content:encoded><![CDATA[<p><img src="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/gemini_transcribe_bundle__blog-.max-600x600.format-webp.webp" alt=""></p><p>Gemini Transcribe 1 和 Live 1 帶來更高準確度的語音代理串流、8 小時批次轉錄，以及 1,000 個術語偏向。</p>]]></content:encoded>
     </item>
     <item>
       <title>更少瑣事，更多成長空間：Muse for Small Business 在澳洲推出</title>
