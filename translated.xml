@@ -5,7 +5,7 @@
     <link>https://zhis-dylan.github.io/rss-t/translated.xml</link>
     <description>多來源 RSS 的繁體中文（台灣）翻譯</description>
     <language>zh-TW</language>
-    <lastBuildDate>Wed, 16 Dec 2026 21:12:23 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 21:27:34 GMT</lastBuildDate>
     <item>
       <title>以 Gemini Live 1 與 Gemini Live Duplex 1 推進自然對話的前沿</title>
       <link>https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/</link>
@@ -83,6 +83,18 @@
       <source url="https://www.apple.com/newsroom/rss-feed.rss">Apple Newsroom</source>
       <dc:creator>Apple Newsroom</dc:creator>
       <description>Micron Technology, Inc. 與 Apple 今日宣布一系列策略性協議，擴大雙方長期的合作夥伴關係。</description>
+    </item>
+    <item>
+      <title>透過 12 月的 Google Marketing Platform 釋出，在 2027 年創造更多 ROI</title>
+      <link>https://blog.google/products/marketingplatform/360/google-marketing-platform-drop-december-2026/</link>
+      <guid isPermaLink="false">https://blog.google/products/marketingplatform/360/google-marketing-platform-drop-december-2026/</guid>
+      <pubDate>Wed, 16 Dec 2026 14:00:00 GMT</pubDate>
+      <source url="https://blog.google/rss/">The Keyword</source>
+      <dc:creator>The Keyword</dc:creator>
+      <description>透過 2026 年的 Google Marketing Platform 新功能提升廣告活動 ROI，包括 Commerce Media Suite 和 Gemini 工具。看看有哪些新內容。</description>
+      <media:content url="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/0118-GMPWrapped_16x9-Frame01.max-600x600.format-webp.webp" medium="image" type="image/webp" width="540" height="540"/>
+      <media:thumbnail url="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/0118-GMPWrapped_16x9-Frame01.max-600x600.format-webp.webp"/>
+      <content:encoded><![CDATA[<p><img src="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/0118-GMPWrapped_16x9-Frame01.max-600x600.format-webp.webp" alt=""></p><p>透過 2026 年的 Google Marketing Platform 新功能提升廣告活動 ROI，包括 Commerce Media Suite 和 Gemini 工具。看看有哪些新內容。</p>]]></content:encoded>
     </item>
     <item>
       <title>Apple Home 系列今日起開放購買</title>
@@ -194,6 +206,18 @@
       <description>Hemanth Asirvatham 和 Elliott Mokski 探討，為什麼尋求建議的成本仍為人類判斷留有空間，即使有超級智慧 AI 也是如此。</description>
     </item>
     <item>
+      <title>宣布首批獲選的 REPLIQA 研究計畫</title>
+      <link>https://blog.google/innovation-and-ai/models-and-research/quantum-computing/first-research-projects-selected-repliqa/</link>
+      <guid isPermaLink="false">https://blog.google/innovation-and-ai/models-and-research/quantum-computing/first-research-projects-selected-repliqa/</guid>
+      <pubDate>Tue, 15 Dec 2026 18:00:00 GMT</pubDate>
+      <source url="https://blog.google/rss/">The Keyword</source>
+      <dc:creator>The Keyword</dc:creator>
+      <description>今天我們宣布，REPLIQA 計畫首批研究專案已完成遴選。</description>
+      <media:content url="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/GQAI_REPLIQA_Blog_Hero.max-600x600.format-webp.webp" medium="image" type="image/webp" width="540" height="540"/>
+      <media:thumbnail url="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/GQAI_REPLIQA_Blog_Hero.max-600x600.format-webp.webp"/>
+      <content:encoded><![CDATA[<p><img src="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/GQAI_REPLIQA_Blog_Hero.max-600x600.format-webp.webp" alt=""></p><p>今天我們宣布，REPLIQA 計畫首批研究專案已完成遴選。</p>]]></content:encoded>
+    </item>
+    <item>
       <title>Google Flow 中更有幫助的創意代理程式</title>
       <link>https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-agent-preview/</link>
       <guid isPermaLink="false">https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-agent-preview/</guid>
@@ -228,18 +252,6 @@
       <media:content url="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Lyria_4_x_Flow_Music_copy.max-600x600.format-webp.webp" medium="image" type="image/webp" width="540" height="540"/>
       <media:thumbnail url="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Lyria_4_x_Flow_Music_copy.max-600x600.format-webp.webp"/>
       <content:encoded><![CDATA[<p><img src="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Lyria_4_x_Flow_Music_copy.max-600x600.format-webp.webp" alt=""></p><p>Lyria 4 在 Google Flow Music 推出，具備精準編輯、音訊參考、音軌分離、歌詞翻譯等更多功能。</p>]]></content:encoded>
-    </item>
-    <item>
-      <title>宣布首批獲選的 REPLIQA 研究計畫</title>
-      <link>https://blog.google/innovation-and-ai/models-and-research/quantum-computing/first-research-projects-selected-repliqa/</link>
-      <guid isPermaLink="false">https://blog.google/innovation-and-ai/models-and-research/quantum-computing/first-research-projects-selected-repliqa/</guid>
-      <pubDate>Tue, 15 Dec 2026 18:00:00 GMT</pubDate>
-      <source url="https://blog.google/rss/">The Keyword</source>
-      <dc:creator>The Keyword</dc:creator>
-      <description>今天我們宣布，REPLIQA 計畫首批研究專案已完成遴選。</description>
-      <media:content url="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/GQAI_REPLIQA_Blog_Hero.max-600x600.format-webp.webp" medium="image" type="image/webp" width="540" height="540"/>
-      <media:thumbnail url="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/GQAI_REPLIQA_Blog_Hero.max-600x600.format-webp.webp"/>
-      <content:encoded><![CDATA[<p><img src="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/GQAI_REPLIQA_Blog_Hero.max-600x600.format-webp.webp" alt=""></p><p>今天我們宣布，REPLIQA 計畫首批研究專案已完成遴選。</p>]]></content:encoded>
     </item>
     <item>
       <title>Gemini 4 如何幫助科學家加速研究</title>
@@ -493,18 +505,6 @@
       <source url="https://openai.com/news/rss.xml">OpenAI News</source>
       <dc:creator>OpenAI News</dc:creator>
       <description>我們正在推出 GPT‑6.3 Astra，這是我們全新的旗艦模型，適合你最艱難的工作。</description>
-    </item>
-    <item>
-      <title>2026 年 14 個最熱門的 Nano Banana 趨勢</title>
-      <link>https://blog.google/products-and-platforms/products/gemini/nano-banana-trends-2026/</link>
-      <guid isPermaLink="false">https://blog.google/products-and-platforms/products/gemini/nano-banana-trends-2026/</guid>
-      <pubDate>Fri, 11 Dec 2026 17:00:00 GMT</pubDate>
-      <source url="https://blog.google/rss/">The Keyword</source>
-      <dc:creator>The Keyword</dc:creator>
-      <description>現在 Nano Banana 3 已經登場，回顧 2026 年 14 個最熱門的 Nano Banana 趨勢——像是微縮世界和旅遊海報。</description>
-      <media:content url="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/unnamed_2_ssSgq1S.max-600x600.format-webp.webp" medium="image" type="image/webp" width="540" height="540"/>
-      <media:thumbnail url="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/unnamed_2_ssSgq1S.max-600x600.format-webp.webp"/>
-      <content:encoded><![CDATA[<p><img src="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/unnamed_2_ssSgq1S.max-600x600.format-webp.webp" alt=""></p><p>現在 Nano Banana 3 已經登場，回顧 2026 年 14 個最熱門的 Nano Banana 趨勢——像是微縮世界和旅遊海報。</p>]]></content:encoded>
     </item>
     <item>
       <title>Mozilla 如何運用 GPT-6 Cyber 找出 146 個 Firefox 錯誤</title>
