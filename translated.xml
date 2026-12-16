@@ -5,7 +5,20 @@
     <link>https://zhis-dylan.github.io/rss-t/translated.xml</link>
     <description>多來源 RSS 的繁體中文（台灣）翻譯</description>
     <language>zh-TW</language>
-    <lastBuildDate>Wed, 16 Dec 2026 05:20:41 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 05:35:51 GMT</lastBuildDate>
+    <item>
+      <title>Muse 現已在印度推出，並讓人們與他們喜愛且每天使用的品牌連結起來</title>
+      <link>https://about.fb.com/news/2026/12/muse-is-now-in-india-and-connects-people-with-the-brands-they-love-and-use-daily/</link>
+      <guid isPermaLink="false">https://about.fb.com/?p=51394</guid>
+      <pubDate>Wed, 16 Dec 2026 05:24:13 GMT</pubDate>
+      <source url="https://about.fb.com/feed/">About Facebook</source>
+      <dc:creator>About Facebook</dc:creator>
+      <description>Connectors 和網站體驗現已於上市時提供。
+這篇〈Muse 現已在印度推出，並讓人們與他們喜愛且每天使用的品牌連結起來〉最先刊登於 Meta Newsroom。</description>
+      <media:content url="https://about.fb.com/wp-content/uploads/2026/11/Meta-logo.png?fit=2174%2C1216" medium="image" type="image/png"/>
+      <media:thumbnail url="https://about.fb.com/wp-content/uploads/2026/11/Meta-logo.png?fit=2174%2C1216"/>
+      <content:encoded><![CDATA[<p><img src="https://about.fb.com/wp-content/uploads/2026/11/Meta-logo.png?fit=2174%2C1216" alt=""></p><p>Connectors 和網站體驗現已於上市時提供。<br>這篇〈Muse 現已在印度推出，並讓人們與他們喜愛且每天使用的品牌連結起來〉最先刊登於 Meta Newsroom。</p>]]></content:encoded>
+    </item>
     <item>
       <title>Muse 現已在印度推出：全球首款為所有人打造的個人 AI 代理</title>
       <link>https://about.fb.com/news/2026/12/muse-is-now-available-in-india-the-worlds-first-personal-ai-agent-built-for-everyone/</link>
@@ -647,19 +660,6 @@
       <source url="https://openai.com/news/rss.xml">OpenAI News</source>
       <dc:creator>OpenAI News</dc:creator>
       <description>看看 Perplexity 使用者如何透過 GPT-6 Astra 和 GPT-6 Sol 完成複雜任務，同時其工程師也運用 Codex 和 Daybreak 開發軟體。</description>
-    </item>
-    <item>
-      <title>在 WhatsApp 推出詐騙警示</title>
-      <link>https://about.fb.com/news/2026/12/introducing-scam-alert-on-whatsapp/</link>
-      <guid isPermaLink="false">https://about.fb.com/?p=51244</guid>
-      <pubDate>Tue, 08 Dec 2026 05:00:30 GMT</pubDate>
-      <source url="https://about.fb.com/feed/">About Facebook</source>
-      <dc:creator>About Facebook</dc:creator>
-      <description>我們正在為 WhatsApp 增加另一層保護，推出詐騙警示，這項功能會在訊息可能是詐騙時提醒你。
-〈在 WhatsApp 推出詐騙警示〉一文最早刊登於 Meta Newsroom。</description>
-      <media:content url="https://about.fb.com/wp-content/uploads/2026/12/WA-Scam-Alert__Header.jpg?fit=1920%2C1080" medium="image" type="image/jpeg"/>
-      <media:thumbnail url="https://about.fb.com/wp-content/uploads/2026/12/WA-Scam-Alert__Header.jpg?fit=1920%2C1080"/>
-      <content:encoded><![CDATA[<p><img src="https://about.fb.com/wp-content/uploads/2026/12/WA-Scam-Alert__Header.jpg?fit=1920%2C1080" alt=""></p><p>我們正在為 WhatsApp 增加另一層保護，推出詐騙警示，這項功能會在訊息可能是詐騙時提醒你。<br>〈在 WhatsApp 推出詐騙警示〉一文最早刊登於 Meta Newsroom。</p>]]></content:encoded>
     </item>
     <item>
       <title>Millennium 擴大對 OpenAI 模型與專業知識的使用權</title>
