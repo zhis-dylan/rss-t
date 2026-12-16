@@ -5,7 +5,7 @@
     <link>https://zhis-dylan.github.io/rss-t/translated.xml</link>
     <description>多來源 RSS 的繁體中文（台灣）翻譯</description>
     <language>zh-TW</language>
-    <lastBuildDate>Wed, 16 Dec 2026 21:42:39 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 21:57:48 GMT</lastBuildDate>
     <item>
       <title>以 Gemini Live 1 與 Gemini Live Duplex 1 推進自然對話的前沿</title>
       <link>https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/</link>
@@ -29,6 +29,18 @@
       <media:content url="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/AdsDecoded-s2e9-Thumbnail-socia.max-600x600.format-webp.webp" medium="image" type="image/webp" width="540" height="540"/>
       <media:thumbnail url="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/AdsDecoded-s2e9-Thumbnail-socia.max-600x600.format-webp.webp"/>
       <content:encoded><![CDATA[<p><img src="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/AdsDecoded-s2e9-Thumbnail-socia.max-600x600.format-webp.webp" alt=""></p><p>在這一集 Ads Decoded 中，我們討論潛在客戶開發，包括如何平衡潛在客戶品質與潛在客戶量。</p>]]></content:encoded>
+    </item>
+    <item>
+      <title>我們如何協助社區與公共衛生團隊強化疫情韌性。</title>
+      <link>https://blog.google/innovation-and-ai/models-and-research/google-research/google-earth-ai-outbreak-resilience/</link>
+      <guid isPermaLink="false">https://blog.google/innovation-and-ai/models-and-research/google-research/google-earth-ai-outbreak-resilience/</guid>
+      <pubDate>Wed, 16 Dec 2026 18:00:00 GMT</pubDate>
+      <source url="https://blog.google/rss/">The Keyword</source>
+      <dc:creator>The Keyword</dc:creator>
+      <description>Google 推出 Outbreak Resilience，運用 Earth AI 協助醫療團隊預測疾病威脅並追蹤疫情爆發。了解詳情。</description>
+      <media:content url="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/EAI_ID_social_share.max-600x600.format-webp.webp" medium="image" type="image/webp" width="540" height="540"/>
+      <media:thumbnail url="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/EAI_ID_social_share.max-600x600.format-webp.webp"/>
+      <content:encoded><![CDATA[<p><img src="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/EAI_ID_social_share.max-600x600.format-webp.webp" alt=""></p><p>Google 推出 Outbreak Resilience，運用 Earth AI 協助醫療團隊預測疾病威脅並追蹤疫情爆發。了解詳情。</p>]]></content:encoded>
     </item>
     <item>
       <title>在 Google Vids 中使用 AI 影片生成功能至 1 月 31 日可產生更多影片</title>
@@ -206,16 +218,16 @@
       <description>Hemanth Asirvatham 和 Elliott Mokski 探討，為什麼尋求建議的成本仍為人類判斷留有空間，即使有超級智慧 AI 也是如此。</description>
     </item>
     <item>
-      <title>宣布首批獲選的 REPLIQA 研究計畫</title>
-      <link>https://blog.google/innovation-and-ai/models-and-research/quantum-computing/first-research-projects-selected-repliqa/</link>
-      <guid isPermaLink="false">https://blog.google/innovation-and-ai/models-and-research/quantum-computing/first-research-projects-selected-repliqa/</guid>
+      <title>在 Google Flow Music 中介紹 Lyria 4</title>
+      <link>https://blog.google/innovation-and-ai/models-and-research/google-labs/introducing-lyria-4/</link>
+      <guid isPermaLink="false">https://blog.google/innovation-and-ai/models-and-research/google-labs/introducing-lyria-4/</guid>
       <pubDate>Tue, 15 Dec 2026 18:00:00 GMT</pubDate>
       <source url="https://blog.google/rss/">The Keyword</source>
       <dc:creator>The Keyword</dc:creator>
-      <description>今天我們宣布，REPLIQA 計畫首批研究專案已完成遴選。</description>
-      <media:content url="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/GQAI_REPLIQA_Blog_Hero.max-600x600.format-webp.webp" medium="image" type="image/webp" width="540" height="540"/>
-      <media:thumbnail url="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/GQAI_REPLIQA_Blog_Hero.max-600x600.format-webp.webp"/>
-      <content:encoded><![CDATA[<p><img src="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/GQAI_REPLIQA_Blog_Hero.max-600x600.format-webp.webp" alt=""></p><p>今天我們宣布，REPLIQA 計畫首批研究專案已完成遴選。</p>]]></content:encoded>
+      <description>Lyria 4 在 Google Flow Music 推出，具備精準編輯、音訊參考、音軌分離、歌詞翻譯等更多功能。</description>
+      <media:content url="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Lyria_4_x_Flow_Music_copy.max-600x600.format-webp.webp" medium="image" type="image/webp" width="540" height="540"/>
+      <media:thumbnail url="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Lyria_4_x_Flow_Music_copy.max-600x600.format-webp.webp"/>
+      <content:encoded><![CDATA[<p><img src="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Lyria_4_x_Flow_Music_copy.max-600x600.format-webp.webp" alt=""></p><p>Lyria 4 在 Google Flow Music 推出，具備精準編輯、音訊參考、音軌分離、歌詞翻譯等更多功能。</p>]]></content:encoded>
     </item>
     <item>
       <title>Google Flow 中更有幫助的創意代理程式</title>
@@ -242,16 +254,16 @@
       <content:encoded><![CDATA[<p><img src="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/lyria_blog_thumbnail.max-600x600.format-webp.webp" alt=""></p><p>Lyria 4 是我們迄今最好的音樂模型，帶來深厚的音樂理解、錄音室等級音質，以及針對性的編輯功能，讓音樂 AI 更進一步。</p>]]></content:encoded>
     </item>
     <item>
-      <title>在 Google Flow Music 中介紹 Lyria 4</title>
-      <link>https://blog.google/innovation-and-ai/models-and-research/google-labs/introducing-lyria-4/</link>
-      <guid isPermaLink="false">https://blog.google/innovation-and-ai/models-and-research/google-labs/introducing-lyria-4/</guid>
+      <title>宣布首批獲選的 REPLIQA 研究計畫</title>
+      <link>https://blog.google/innovation-and-ai/models-and-research/quantum-computing/first-research-projects-selected-repliqa/</link>
+      <guid isPermaLink="false">https://blog.google/innovation-and-ai/models-and-research/quantum-computing/first-research-projects-selected-repliqa/</guid>
       <pubDate>Tue, 15 Dec 2026 18:00:00 GMT</pubDate>
       <source url="https://blog.google/rss/">The Keyword</source>
       <dc:creator>The Keyword</dc:creator>
-      <description>Lyria 4 在 Google Flow Music 推出，具備精準編輯、音訊參考、音軌分離、歌詞翻譯等更多功能。</description>
-      <media:content url="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Lyria_4_x_Flow_Music_copy.max-600x600.format-webp.webp" medium="image" type="image/webp" width="540" height="540"/>
-      <media:thumbnail url="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Lyria_4_x_Flow_Music_copy.max-600x600.format-webp.webp"/>
-      <content:encoded><![CDATA[<p><img src="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Lyria_4_x_Flow_Music_copy.max-600x600.format-webp.webp" alt=""></p><p>Lyria 4 在 Google Flow Music 推出，具備精準編輯、音訊參考、音軌分離、歌詞翻譯等更多功能。</p>]]></content:encoded>
+      <description>今天我們宣布，REPLIQA 計畫首批研究專案已完成遴選。</description>
+      <media:content url="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/GQAI_REPLIQA_Blog_Hero.max-600x600.format-webp.webp" medium="image" type="image/webp" width="540" height="540"/>
+      <media:thumbnail url="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/GQAI_REPLIQA_Blog_Hero.max-600x600.format-webp.webp"/>
+      <content:encoded><![CDATA[<p><img src="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/GQAI_REPLIQA_Blog_Hero.max-600x600.format-webp.webp" alt=""></p><p>今天我們宣布，REPLIQA 計畫首批研究專案已完成遴選。</p>]]></content:encoded>
     </item>
     <item>
       <title>Gemini 4 如何幫助科學家加速研究</title>
@@ -448,18 +460,6 @@
       <media:content url="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/thumbnail_gel-4_copy.max-600x600.format-webp.webp" medium="image" type="image/webp" width="540" height="540"/>
       <media:thumbnail url="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/thumbnail_gel-4_copy.max-600x600.format-webp.webp"/>
       <content:encoded><![CDATA[<p><img src="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/thumbnail_gel-4_copy.max-600x600.format-webp.webp" alt=""></p><p>Gemini Live 正從一個實用的語音助理，轉變為一個主動的個人 agent。</p>]]></content:encoded>
-    </item>
-    <item>
-      <title>2026 年英國如何搜尋 IRL 的愛情</title>
-      <link>https://blog.google/company-news/inside-google/around-the-globe/google-europe/united-kingdom/year-in-search-2026-uk-irl-dating-trends/</link>
-      <guid isPermaLink="false">https://blog.google/company-news/inside-google/around-the-globe/google-europe/united-kingdom/year-in-search-2026-uk-irl-dating-trends/</guid>
-      <pubDate>Mon, 14 Dec 2026 17:00:00 GMT</pubDate>
-      <source url="https://blog.google/rss/">The Keyword</source>
-      <dc:creator>The Keyword</dc:creator>
-      <description>2026 年英國 Google Trends 資料顯示，英國人正從交友應用程式轉向透過跑步社團、創意課程和單身旅行，在現實生活中認識彼此。</description>
-      <media:content url="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Blog_Header_1_1.max-600x600.format-webp.webp" medium="image" type="image/webp" width="540" height="540"/>
-      <media:thumbnail url="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Blog_Header_1_1.max-600x600.format-webp.webp"/>
-      <content:encoded><![CDATA[<p><img src="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Blog_Header_1_1.max-600x600.format-webp.webp" alt=""></p><p>2026 年英國 Google Trends 資料顯示，英國人正從交友應用程式轉向透過跑步社團、創意課程和單身旅行，在現實生活中認識彼此。</p>]]></content:encoded>
     </item>
     <item>
       <title>在超級智慧時代維持人類的理解</title>
