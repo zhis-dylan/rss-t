@@ -5,7 +5,16 @@
     <link>https://zhis-dylan.github.io/rss-t/translated.xml</link>
     <description>多來源 RSS 的繁體中文（台灣）翻譯</description>
     <language>zh-TW</language>
-    <lastBuildDate>Wed, 16 Dec 2026 13:54:04 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 14:09:13 GMT</lastBuildDate>
+    <item>
+      <title>Apple Home 系列今日起開放購買</title>
+      <link>https://www.apple.com/newsroom/2026/12/apple-home-collection-available-starting-today/</link>
+      <guid isPermaLink="false">https://www.apple.com/newsroom/2026/12/apple-home-collection-available-starting-today/</guid>
+      <pubDate>Wed, 16 Dec 2026 13:59:05 GMT</pubDate>
+      <source url="https://www.apple.com/newsroom/rss-feed.rss">Apple Newsroom</source>
+      <dc:creator>Apple Newsroom</dc:creator>
+      <description>與 LG Electronics 和 Schneider Electric 合作設計的精選 Apple Home 系列配件，現已可供購買。</description>
+    </item>
     <item>
       <title>推出 Instagram 和 Facebook 針對青少年的最強標準——並邀請同業一同加入</title>
       <link>https://about.fb.com/news/2026/12/introducing-strongest-standard-teens-instagram-and-facebook/</link>
@@ -1896,15 +1905,6 @@
       <source url="https://openai.com/news/rss.xml">OpenAI News</source>
       <dc:creator>OpenAI News</dc:creator>
       <description>ChatGPT Enterprise 現已可透過 AWS Marketplace 使用，協助組織透過既有的 AWS 採購與計費關係簡化採購流程。</description>
-    </item>
-    <item>
-      <title>Olivia Dean 獲選為 Apple Music 2026 年度藝人</title>
-      <link>https://www.apple.com/newsroom/2026/11/olivia-dean-is-apple-musics-artist-of-the-year-for-2026/</link>
-      <guid isPermaLink="false">https://www.apple.com/newsroom/2026/11/olivia-dean-is-apple-musics-artist-of-the-year-for-2026/</guid>
-      <pubDate>Mon, 09 Nov 2026 15:59:09 GMT</pubDate>
-      <source url="https://www.apple.com/newsroom/rss-feed.rss">Apple Newsroom</source>
-      <dc:creator>Apple Newsroom</dc:creator>
-      <description>Apple Music 將 Olivia Dean 評選為 2026 年度藝人，表彰她在過去一年中無可否認地躍升為巨星。</description>
     </item>
     <item>
       <title>控制室：用於在我們的研究基礎設施中追蹤並停止模型工作負載的中央系統</title>
