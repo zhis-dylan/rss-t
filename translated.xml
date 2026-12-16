@@ -5,7 +5,19 @@
     <link>https://zhis-dylan.github.io/rss-t/translated.xml</link>
     <description>多來源 RSS 的繁體中文（台灣）翻譯</description>
     <language>zh-TW</language>
-    <lastBuildDate>Wed, 16 Dec 2026 17:40:56 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 17:56:06 GMT</lastBuildDate>
+    <item>
+      <title>在你的 Google Ads 廣告活動中平衡潛在客戶量與潛在客戶品質。</title>
+      <link>https://blog.google/products/ads-commerce/ads-decoded-podcast-lead-gen/</link>
+      <guid isPermaLink="false">https://blog.google/products/ads-commerce/ads-decoded-podcast-lead-gen/</guid>
+      <pubDate>Wed, 16 Dec 2026 20:00:00 GMT</pubDate>
+      <source url="https://blog.google/rss/">The Keyword</source>
+      <dc:creator>The Keyword</dc:creator>
+      <description>在這一集 Ads Decoded 中，我們討論潛在客戶開發，包括如何平衡潛在客戶品質與潛在客戶量。</description>
+      <media:content url="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/AdsDecoded-s2e9-Thumbnail-socia.max-600x600.format-webp.webp" medium="image" type="image/webp" width="540" height="540"/>
+      <media:thumbnail url="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/AdsDecoded-s2e9-Thumbnail-socia.max-600x600.format-webp.webp"/>
+      <content:encoded><![CDATA[<p><img src="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/AdsDecoded-s2e9-Thumbnail-socia.max-600x600.format-webp.webp" alt=""></p><p>在這一集 Ads Decoded 中，我們討論潛在客戶開發，包括如何平衡潛在客戶品質與潛在客戶量。</p>]]></content:encoded>
+    </item>
     <item>
       <title>在 Google Vids 中使用 AI 影片生成功能至 1 月 31 日可產生更多影片</title>
       <link>https://blog.google/products-and-platforms/products/workspace/vids-25-videos-offer/</link>
@@ -263,18 +275,6 @@
       <description>Apple Music 推出了備受期待的 Selfie Sing 功能，讓使用者可以演唱精選曲目、捕捉這一刻，並與朋友分享。</description>
     </item>
     <item>
-      <title>我們從 6,000 萬次 AI 互動中學到的 3 件事</title>
-      <link>https://blog.google/innovation-and-ai/technology/ai/ai-economy-atlas-december-2026/</link>
-      <guid isPermaLink="false">https://blog.google/innovation-and-ai/technology/ai/ai-economy-atlas-december-2026/</guid>
-      <pubDate>Tue, 15 Dec 2026 14:00:00 GMT</pubDate>
-      <source url="https://blog.google/rss/">The Keyword</source>
-      <dc:creator>The Keyword</dc:creator>
-      <description>AI 現在已影響近 5 分之 4 的職業，但 10 次對話中有 9 次發生在工作之外。以下是我們最新 ATLAS 數據顯示的其他內容。</description>
-      <media:content url="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Blog_Hero-atlas-2.0-dark.max-600x600.format-webp.webp" medium="image" type="image/webp" width="540" height="540"/>
-      <media:thumbnail url="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Blog_Hero-atlas-2.0-dark.max-600x600.format-webp.webp"/>
-      <content:encoded><![CDATA[<p><img src="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Blog_Hero-atlas-2.0-dark.max-600x600.format-webp.webp" alt=""></p><p>AI 現在已影響近 5 分之 4 的職業，但 10 次對話中有 9 次發生在工作之外。以下是我們最新 ATLAS 數據顯示的其他內容。</p>]]></content:encoded>
-    </item>
-    <item>
       <title>我們正在支持喬治亞州的營林並以在地木材建造。</title>
       <link>https://blog.google/company-news/outreach-and-initiatives/google-org/georgia-forestry-foundation-mass-timber/</link>
       <guid isPermaLink="false">https://blog.google/company-news/outreach-and-initiatives/google-org/georgia-forestry-foundation-mass-timber/</guid>
@@ -285,6 +285,18 @@
       <media:content url="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Bird_Eye-View.max-600x600.format-webp.webp" medium="image" type="image/webp" width="540" height="540"/>
       <media:thumbnail url="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Bird_Eye-View.max-600x600.format-webp.webp"/>
       <content:encoded><![CDATA[<p><img src="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Bird_Eye-View.max-600x600.format-webp.webp" alt=""></p><p>Google 正在支持喬治亞州森林，並以在地大規模木材建造資料中心辦公室。了解這如何幫助當地地主。</p>]]></content:encoded>
+    </item>
+    <item>
+      <title>我們從 6,000 萬次 AI 互動中學到的 3 件事</title>
+      <link>https://blog.google/innovation-and-ai/technology/ai/ai-economy-atlas-december-2026/</link>
+      <guid isPermaLink="false">https://blog.google/innovation-and-ai/technology/ai/ai-economy-atlas-december-2026/</guid>
+      <pubDate>Tue, 15 Dec 2026 14:00:00 GMT</pubDate>
+      <source url="https://blog.google/rss/">The Keyword</source>
+      <dc:creator>The Keyword</dc:creator>
+      <description>AI 現在已影響近 5 分之 4 的職業，但 10 次對話中有 9 次發生在工作之外。以下是我們最新 ATLAS 數據顯示的其他內容。</description>
+      <media:content url="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Blog_Hero-atlas-2.0-dark.max-600x600.format-webp.webp" medium="image" type="image/webp" width="540" height="540"/>
+      <media:thumbnail url="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Blog_Hero-atlas-2.0-dark.max-600x600.format-webp.webp"/>
+      <content:encoded><![CDATA[<p><img src="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Blog_Hero-atlas-2.0-dark.max-600x600.format-webp.webp" alt=""></p><p>AI 現在已影響近 5 分之 4 的職業，但 10 次對話中有 9 次發生在工作之外。以下是我們最新 ATLAS 數據顯示的其他內容。</p>]]></content:encoded>
     </item>
     <item>
       <title>Apple開始在休士頓進行Mac mini最終組裝</title>
@@ -471,18 +483,6 @@
       <description>我們正在推出 GPT‑6.3 Astra，這是我們全新的旗艦模型，適合你最艱難的工作。</description>
     </item>
     <item>
-      <title>2026 年 14 個最熱門的 Nano Banana 趨勢</title>
-      <link>https://blog.google/products-and-platforms/products/gemini/nano-banana-trends-2026/</link>
-      <guid isPermaLink="false">https://blog.google/products-and-platforms/products/gemini/nano-banana-trends-2026/</guid>
-      <pubDate>Fri, 11 Dec 2026 17:00:00 GMT</pubDate>
-      <source url="https://blog.google/rss/">The Keyword</source>
-      <dc:creator>The Keyword</dc:creator>
-      <description>現在 Nano Banana 3 已經登場，回顧 2026 年 14 個最熱門的 Nano Banana 趨勢——像是微縮世界和旅遊海報。</description>
-      <media:content url="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/unnamed_2_ssSgq1S.max-600x600.format-webp.webp" medium="image" type="image/webp" width="540" height="540"/>
-      <media:thumbnail url="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/unnamed_2_ssSgq1S.max-600x600.format-webp.webp"/>
-      <content:encoded><![CDATA[<p><img src="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/unnamed_2_ssSgq1S.max-600x600.format-webp.webp" alt=""></p><p>現在 Nano Banana 3 已經登場，回顧 2026 年 14 個最熱門的 Nano Banana 趨勢——像是微縮世界和旅遊海報。</p>]]></content:encoded>
-    </item>
-    <item>
       <title>在健康與 AI 領域展示我們成果的 10 年</title>
       <link>https://blog.google/innovation-and-ai/technology/health/10-years-health-ai-research/</link>
       <guid isPermaLink="false">https://blog.google/innovation-and-ai/technology/health/10-years-health-ai-research/</guid>
@@ -495,16 +495,16 @@
       <content:encoded><![CDATA[<p><img src="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/10_Years_Health_Research_hero.max-600x600.format-webp.webp" alt=""></p><p>距離我們那篇關於偵測糖尿病視網膜病變的論文發表 10 年後，這十年經過同儕審查的健康研究，讓我們學到了什麼。</p>]]></content:encoded>
     </item>
     <item>
-      <title>Dispatch、REPLACED、OKU 和更多獨立遊戲在 Googlebooks 和更多裝置上推出。</title>
-      <link>https://blog.google/products-and-platforms/platforms/google-play/googlebook-indie-games/</link>
-      <guid isPermaLink="false">https://blog.google/products-and-platforms/platforms/google-play/googlebook-indie-games/</guid>
-      <pubDate>Fri, 11 Dec 2026 03:00:00 GMT</pubDate>
+      <title>2026 年 14 個最熱門的 Nano Banana 趨勢</title>
+      <link>https://blog.google/products-and-platforms/products/gemini/nano-banana-trends-2026/</link>
+      <guid isPermaLink="false">https://blog.google/products-and-platforms/products/gemini/nano-banana-trends-2026/</guid>
+      <pubDate>Fri, 11 Dec 2026 17:00:00 GMT</pubDate>
       <source url="https://blog.google/rss/">The Keyword</source>
       <dc:creator>The Keyword</dc:creator>
-      <description>在 Google Play 和 Googlebook 上暢玩 Dispatch 和 REPLACED 等熱門獨立遊戲，並支援跨裝置儲存。了解詳情，今天就先行登記。</description>
-      <media:content url="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/10_New_Games_social_share.max-600x600.format-webp.webp" medium="image" type="image/webp" width="540" height="540"/>
-      <media:thumbnail url="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/10_New_Games_social_share.max-600x600.format-webp.webp"/>
-      <content:encoded><![CDATA[<p><img src="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/10_New_Games_social_share.max-600x600.format-webp.webp" alt=""></p><p>在 Google Play 和 Googlebook 上暢玩 Dispatch 和 REPLACED 等熱門獨立遊戲，並支援跨裝置儲存。了解詳情，今天就先行登記。</p>]]></content:encoded>
+      <description>現在 Nano Banana 3 已經登場，回顧 2026 年 14 個最熱門的 Nano Banana 趨勢——像是微縮世界和旅遊海報。</description>
+      <media:content url="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/unnamed_2_ssSgq1S.max-600x600.format-webp.webp" medium="image" type="image/webp" width="540" height="540"/>
+      <media:thumbnail url="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/unnamed_2_ssSgq1S.max-600x600.format-webp.webp"/>
+      <content:encoded><![CDATA[<p><img src="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/unnamed_2_ssSgq1S.max-600x600.format-webp.webp" alt=""></p><p>現在 Nano Banana 3 已經登場，回顧 2026 年 14 個最熱門的 Nano Banana 趨勢——像是微縮世界和旅遊海報。</p>]]></content:encoded>
     </item>
     <item>
       <title>Mozilla 如何運用 GPT-6 Cyber 找出 146 個 Firefox 錯誤</title>
