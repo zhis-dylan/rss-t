@@ -5,7 +5,19 @@
     <link>https://zhis-dylan.github.io/rss-t/translated.xml</link>
     <description>多來源 RSS 的繁體中文（台灣）翻譯</description>
     <language>zh-TW</language>
-    <lastBuildDate>Thu, 17 Dec 2026 14:18:53 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 14:34:03 GMT</lastBuildDate>
+    <item>
+      <title>藝術家教會我們關於 2026 年創意工具的事</title>
+      <link>https://blog.google/innovation-and-ai/technology/ai/ai-creativity-artists-lessons-2026/</link>
+      <guid isPermaLink="false">https://blog.google/innovation-and-ai/technology/ai/ai-creativity-artists-lessons-2026/</guid>
+      <pubDate>Thu, 17 Dec 2026 14:00:00 GMT</pubDate>
+      <source url="https://blog.google/rss/">The Keyword</source>
+      <dc:creator>The Keyword</dc:creator>
+      <description>電影製作人、音樂人、設計師和策展人向我們展示了他們對創意工具的需求。以下是 2026 年的 4 個重點整理。</description>
+      <media:content url="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Blog_thumbnail.max-600x600.format-webp.webp" medium="image" type="image/webp" width="540" height="540"/>
+      <media:thumbnail url="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Blog_thumbnail.max-600x600.format-webp.webp"/>
+      <content:encoded><![CDATA[<p><img src="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Blog_thumbnail.max-600x600.format-webp.webp" alt=""></p><p>電影製作人、音樂人、設計師和策展人向我們展示了他們對創意工具的需求。以下是 2026 年的 4 個重點整理。</p>]]></content:encoded>
+    </item>
     <item>
       <title>PerfectTed 正在讓 AI 成為每個人的優勢</title>
       <link>https://openai.com/business/customer-stories/perfectted</link>
@@ -240,18 +252,6 @@
       <description>OpenAI 使用 GPT-6 Cyber 和動態怪異機器程式設計來評估 NGINX 的 HTTP/2 漏洞。有些缺陷的可利用性可能比先前認為的更高。</description>
     </item>
     <item>
-      <title>在 Google Flow Music 中介紹 Lyria 4</title>
-      <link>https://blog.google/innovation-and-ai/models-and-research/google-labs/introducing-lyria-4/</link>
-      <guid isPermaLink="false">https://blog.google/innovation-and-ai/models-and-research/google-labs/introducing-lyria-4/</guid>
-      <pubDate>Tue, 15 Dec 2026 18:00:00 GMT</pubDate>
-      <source url="https://blog.google/rss/">The Keyword</source>
-      <dc:creator>The Keyword</dc:creator>
-      <description>Lyria 4 在 Google Flow Music 推出，具備精準編輯、音訊參考、音軌分離、歌詞翻譯等更多功能。</description>
-      <media:content url="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Lyria_4_x_Flow_Music_copy.max-600x600.format-webp.webp" medium="image" type="image/webp" width="540" height="540"/>
-      <media:thumbnail url="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Lyria_4_x_Flow_Music_copy.max-600x600.format-webp.webp"/>
-      <content:encoded><![CDATA[<p><img src="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Lyria_4_x_Flow_Music_copy.max-600x600.format-webp.webp" alt=""></p><p>Lyria 4 在 Google Flow Music 推出，具備精準編輯、音訊參考、音軌分離、歌詞翻譯等更多功能。</p>]]></content:encoded>
-    </item>
-    <item>
       <title>Google Flow 中更有幫助的創意代理程式</title>
       <link>https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-agent-preview/</link>
       <guid isPermaLink="false">https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-agent-preview/</guid>
@@ -274,6 +274,18 @@
       <media:content url="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/lyria_blog_thumbnail.max-600x600.format-webp.webp" medium="image" type="image/webp" width="540" height="540"/>
       <media:thumbnail url="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/lyria_blog_thumbnail.max-600x600.format-webp.webp"/>
       <content:encoded><![CDATA[<p><img src="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/lyria_blog_thumbnail.max-600x600.format-webp.webp" alt=""></p><p>Lyria 4 是我們迄今最好的音樂模型，帶來深厚的音樂理解、錄音室等級音質，以及針對性的編輯功能，讓音樂 AI 更進一步。</p>]]></content:encoded>
+    </item>
+    <item>
+      <title>在 Google Flow Music 中介紹 Lyria 4</title>
+      <link>https://blog.google/innovation-and-ai/models-and-research/google-labs/introducing-lyria-4/</link>
+      <guid isPermaLink="false">https://blog.google/innovation-and-ai/models-and-research/google-labs/introducing-lyria-4/</guid>
+      <pubDate>Tue, 15 Dec 2026 18:00:00 GMT</pubDate>
+      <source url="https://blog.google/rss/">The Keyword</source>
+      <dc:creator>The Keyword</dc:creator>
+      <description>Lyria 4 在 Google Flow Music 推出，具備精準編輯、音訊參考、音軌分離、歌詞翻譯等更多功能。</description>
+      <media:content url="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Lyria_4_x_Flow_Music_copy.max-600x600.format-webp.webp" medium="image" type="image/webp" width="540" height="540"/>
+      <media:thumbnail url="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Lyria_4_x_Flow_Music_copy.max-600x600.format-webp.webp"/>
+      <content:encoded><![CDATA[<p><img src="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Lyria_4_x_Flow_Music_copy.max-600x600.format-webp.webp" alt=""></p><p>Lyria 4 在 Google Flow Music 推出，具備精準編輯、音訊參考、音軌分離、歌詞翻譯等更多功能。</p>]]></content:encoded>
     </item>
     <item>
       <title>宣布首批獲選的 REPLIQA 研究計畫</title>
@@ -470,18 +482,6 @@
       <media:content url="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/thumbnail_2784x1566_gemini-4-ac.max-600x600.format-webp.webp" medium="image" type="image/webp" width="540" height="540"/>
       <media:thumbnail url="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/thumbnail_2784x1566_gemini-4-ac.max-600x600.format-webp.webp"/>
       <content:encoded><![CDATA[<p><img src="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/thumbnail_2784x1566_gemini-4-ac.max-600x600.format-webp.webp" alt=""></p><p>我們正在全球免費為 Gemini Live 帶來全新的 agentic 功能，並在特定國家推出全新的 Gemini agent。</p>]]></content:encoded>
-    </item>
-    <item>
-      <title>Gemini Live 迄今最大的升級</title>
-      <link>https://blog.google/innovation-and-ai/products/gemini-app/new-gemini-live-agent/</link>
-      <guid isPermaLink="false">https://blog.google/innovation-and-ai/products/gemini-app/new-gemini-live-agent/</guid>
-      <pubDate>Mon, 14 Dec 2026 17:00:00 GMT</pubDate>
-      <source url="https://blog.google/rss/">The Keyword</source>
-      <dc:creator>The Keyword</dc:creator>
-      <description>Gemini Live 正從一個實用的語音助理，轉變為一個主動的個人 agent。</description>
-      <media:content url="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/thumbnail_gel-4_copy.max-600x600.format-webp.webp" medium="image" type="image/webp" width="540" height="540"/>
-      <media:thumbnail url="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/thumbnail_gel-4_copy.max-600x600.format-webp.webp"/>
-      <content:encoded><![CDATA[<p><img src="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/thumbnail_gel-4_copy.max-600x600.format-webp.webp" alt=""></p><p>Gemini Live 正從一個實用的語音助理，轉變為一個主動的個人 agent。</p>]]></content:encoded>
     </item>
     <item>
       <title>在超級智慧時代維持人類的理解</title>
