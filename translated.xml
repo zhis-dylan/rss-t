@@ -5,7 +5,7 @@
     <link>https://zhis-dylan.github.io/rss-t/translated.xml</link>
     <description>多來源 RSS 的繁體中文（台灣）翻譯</description>
     <language>zh-TW</language>
-    <lastBuildDate>Thu, 17 Dec 2026 17:35:30 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 17:50:41 GMT</lastBuildDate>
     <item>
       <title>全球選後報告</title>
       <link>https://openai.com/index/global-post-election-report</link>
@@ -14,6 +14,18 @@
       <source url="https://openai.com/news/rss.xml">OpenAI News</source>
       <dc:creator>OpenAI News</dc:creator>
       <description>OpenAI 回顧 ChatGPT 如何在 2026 年協助選民找到可靠資訊。這份報告涵蓋抑制 AI 誤用與保護選舉系統的努力。</description>
+    </item>
+    <item>
+      <title>Google.org 支持喬治亞州的兒童識字能力。</title>
+      <link>https://blog.google/company-news/outreach-and-initiatives/google-org/wellstar-small-talk-georgia-literacy/</link>
+      <guid isPermaLink="false">https://blog.google/company-news/outreach-and-initiatives/google-org/wellstar-small-talk-georgia-literacy/</guid>
+      <pubDate>Thu, 17 Dec 2026 17:00:00 GMT</pubDate>
+      <source url="https://blog.google/rss/">The Keyword</source>
+      <dc:creator>The Keyword</dc:creator>
+      <description>Google.org 將提供 200 萬美元資助，將 Wellstar 的 Small TALK 兒童識字計畫擴展至整個喬治亞州。了解這筆資金如何幫助家庭。</description>
+      <media:content url="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/ss_261216_067.max-600x600.format-webp.webp" medium="image" type="image/webp" width="540" height="540"/>
+      <media:thumbnail url="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/ss_261216_067.max-600x600.format-webp.webp"/>
+      <content:encoded><![CDATA[<p><img src="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/ss_261216_067.max-600x600.format-webp.webp" alt=""></p><p>Google.org 將提供 200 萬美元資助，將 Wellstar 的 Small TALK 兒童識字計畫擴展至整個喬治亞州。了解這筆資金如何幫助家庭。</p>]]></content:encoded>
     </item>
     <item>
       <title>Google Play 在 2026 年推出更多接觸、打造與成長的方法。</title>
@@ -118,18 +130,6 @@
       <content:encoded><![CDATA[<p><img src="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/EAI_ID_social_share.max-600x600.format-webp.webp" alt=""></p><p>Google 推出 Outbreak Resilience，運用 Earth AI 協助醫療團隊預測疾病威脅並追蹤疫情爆發。了解詳情。</p>]]></content:encoded>
     </item>
     <item>
-      <title>在 Google Vids 中使用 AI 影片生成功能至 1 月 31 日可產生更多影片</title>
-      <link>https://blog.google/products-and-platforms/products/workspace/vids-25-videos-offer/</link>
-      <guid isPermaLink="false">https://blog.google/products-and-platforms/products/workspace/vids-25-videos-offer/</guid>
-      <pubDate>Wed, 16 Dec 2026 17:00:00 GMT</pubDate>
-      <source url="https://blog.google/rss/">The Keyword</source>
-      <dc:creator>The Keyword</dc:creator>
-      <description>使用 Omni 和 Lyria 模型，在 1 月 31 日前於 Google Vids 中最多可免費生成 25 部 AI 影片。看看有哪些新功能，開始創作吧。</description>
-      <media:content url="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Keyword_Blog_Snippet.max-600x600.format-webp.webp" medium="image" type="image/webp" width="540" height="540"/>
-      <media:thumbnail url="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Keyword_Blog_Snippet.max-600x600.format-webp.webp"/>
-      <content:encoded><![CDATA[<p><img src="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Keyword_Blog_Snippet.max-600x600.format-webp.webp" alt=""></p><p>使用 Omni 和 Lyria 模型，在 1 月 31 日前於 Google Vids 中最多可免費生成 25 部 AI 影片。看看有哪些新功能，開始創作吧。</p>]]></content:encoded>
-    </item>
-    <item>
       <title>推出用於生醫領域的 EmbeddingGemma</title>
       <link>https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed/</link>
       <guid isPermaLink="false">https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed/</guid>
@@ -140,6 +140,18 @@
       <media:content url="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/FINAL__2_-__A__BLOG-IMG__Embedd.max-600x600.format-webp.webp" medium="image" type="image/webp" width="540" height="540"/>
       <media:thumbnail url="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/FINAL__2_-__A__BLOG-IMG__Embedd.max-600x600.format-webp.webp"/>
       <content:encoded><![CDATA[<p><img src="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/FINAL__2_-__A__BLOG-IMG__Embedd.max-600x600.format-webp.webp" alt=""></p><p>使用用於生醫領域的 EmbeddingGemma，在文字、圖片與單細胞資料之間打造私有的多模態搜尋與分類。</p>]]></content:encoded>
+    </item>
+    <item>
+      <title>在 Google Vids 中使用 AI 影片生成功能至 1 月 31 日可產生更多影片</title>
+      <link>https://blog.google/products-and-platforms/products/workspace/vids-25-videos-offer/</link>
+      <guid isPermaLink="false">https://blog.google/products-and-platforms/products/workspace/vids-25-videos-offer/</guid>
+      <pubDate>Wed, 16 Dec 2026 17:00:00 GMT</pubDate>
+      <source url="https://blog.google/rss/">The Keyword</source>
+      <dc:creator>The Keyword</dc:creator>
+      <description>使用 Omni 和 Lyria 模型，在 1 月 31 日前於 Google Vids 中最多可免費生成 25 部 AI 影片。看看有哪些新功能，開始創作吧。</description>
+      <media:content url="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Keyword_Blog_Snippet.max-600x600.format-webp.webp" medium="image" type="image/webp" width="540" height="540"/>
+      <media:thumbnail url="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Keyword_Blog_Snippet.max-600x600.format-webp.webp"/>
+      <content:encoded><![CDATA[<p><img src="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Keyword_Blog_Snippet.max-600x600.format-webp.webp" alt=""></p><p>使用 Omni 和 Lyria 模型，在 1 月 31 日前於 Google Vids 中最多可免費生成 25 部 AI 影片。看看有哪些新功能，開始創作吧。</p>]]></content:encoded>
     </item>
     <item>
       <title>透過 Gemini Notebook 中的沉浸式音訊總覽，讓學習更有吸引力。</title>
@@ -376,18 +388,6 @@
       <media:content url="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/accelerating-science__header__1.max-600x600.format-webp.webp" medium="image" type="image/webp" width="540" height="540"/>
       <media:thumbnail url="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/accelerating-science__header__1.max-600x600.format-webp.webp"/>
       <content:encoded><![CDATA[<p><img src="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/accelerating-science__header__1.max-600x600.format-webp.webp" alt=""></p><p>看看 Gemini 4 和 Google Antigravity 如何加速量子物理、蛋白質生物學與科學模擬的發現。</p>]]></content:encoded>
-    </item>
-    <item>
-      <title>協助 AI 以人們自己的語言與文化理解人類</title>
-      <link>https://blog.google/company-news/outreach-and-initiatives/google-org/cultureseeds/</link>
-      <guid isPermaLink="false">https://blog.google/company-news/outreach-and-initiatives/google-org/cultureseeds/</guid>
-      <pubDate>Tue, 15 Dec 2026 17:00:00 GMT</pubDate>
-      <source url="https://blog.google/rss/">The Keyword</source>
-      <dc:creator>The Keyword</dc:creator>
-      <description>Google.org 將提供 100 萬美元給 CultureSEEDS，這是一個開發以不同語言和文化為基礎的 AI 評估的團隊。</description>
-      <media:content url="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Helping_AI_understand_culture_h.max-600x600.format-webp.webp" medium="image" type="image/webp" width="540" height="540"/>
-      <media:thumbnail url="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Helping_AI_understand_culture_h.max-600x600.format-webp.webp"/>
-      <content:encoded><![CDATA[<p><img src="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Helping_AI_understand_culture_h.max-600x600.format-webp.webp" alt=""></p><p>Google.org 將提供 100 萬美元給 CultureSEEDS，這是一個開發以不同語言和文化為基礎的 AI 評估的團隊。</p>]]></content:encoded>
     </item>
     <item>
       <title>Apple Music 推出 Selfie Sing</title>
