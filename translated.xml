@@ -5,7 +5,7 @@
     <link>https://zhis-dylan.github.io/rss-t/translated.xml</link>
     <description>多來源 RSS 的繁體中文（台灣）翻譯</description>
     <language>zh-TW</language>
-    <lastBuildDate>Thu, 17 Dec 2026 20:06:38 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 20:21:47 GMT</lastBuildDate>
     <item>
       <title>全球選後報告</title>
       <link>https://openai.com/index/global-post-election-report</link>
@@ -14,6 +14,18 @@
       <source url="https://openai.com/news/rss.xml">OpenAI News</source>
       <dc:creator>OpenAI News</dc:creator>
       <description>OpenAI 回顧 ChatGPT 如何在 2026 年協助選民找到可靠資訊。這份報告涵蓋抑制 AI 誤用與保護選舉系統的努力。</description>
+    </item>
+    <item>
+      <title>我們如何協助城市調整紅綠燈時序以減少排放。</title>
+      <link>https://blog.google/innovation-and-ai/models-and-research/google-research/green-light-ask-a-scientist-video/</link>
+      <guid isPermaLink="false">https://blog.google/innovation-and-ai/models-and-research/google-research/green-light-ask-a-scientist-video/</guid>
+      <pubDate>Thu, 17 Dec 2026 17:00:00 GMT</pubDate>
+      <source url="https://blog.google/rss/">The Keyword</source>
+      <dc:creator>The Keyword</dc:creator>
+      <description>在我們的「Ask a Scientist」影片系列新一集中，Google Research 軟體工程師 Shai Ferster 解釋了我們的 Green Light 計畫如何協助城市調整交通號誌時序，以…</description>
+      <media:content url="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/ASK_TRAFFIC_Thumb.max-600x600.format-webp.webp" medium="image" type="image/webp" width="540" height="540"/>
+      <media:thumbnail url="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/ASK_TRAFFIC_Thumb.max-600x600.format-webp.webp"/>
+      <content:encoded><![CDATA[<p><img src="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/ASK_TRAFFIC_Thumb.max-600x600.format-webp.webp" alt=""></p><p>在我們的「Ask a Scientist」影片系列新一集中，Google Research 軟體工程師 Shai Ferster 解釋了我們的 Green Light 計畫如何協助城市調整交通號誌時序，以…</p>]]></content:encoded>
     </item>
     <item>
       <title>Google.org 支持喬治亞州的兒童識字能力。</title>
@@ -376,18 +388,6 @@
       <media:content url="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Lyria_4_x_Flow_Music_copy.max-600x600.format-webp.webp" medium="image" type="image/webp" width="540" height="540"/>
       <media:thumbnail url="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Lyria_4_x_Flow_Music_copy.max-600x600.format-webp.webp"/>
       <content:encoded><![CDATA[<p><img src="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Lyria_4_x_Flow_Music_copy.max-600x600.format-webp.webp" alt=""></p><p>Lyria 4 在 Google Flow Music 推出，具備精準編輯、音訊參考、音軌分離、歌詞翻譯等更多功能。</p>]]></content:encoded>
-    </item>
-    <item>
-      <title>宣布首批獲選的 REPLIQA 研究計畫</title>
-      <link>https://blog.google/innovation-and-ai/models-and-research/quantum-computing/first-research-projects-selected-repliqa/</link>
-      <guid isPermaLink="false">https://blog.google/innovation-and-ai/models-and-research/quantum-computing/first-research-projects-selected-repliqa/</guid>
-      <pubDate>Tue, 15 Dec 2026 18:00:00 GMT</pubDate>
-      <source url="https://blog.google/rss/">The Keyword</source>
-      <dc:creator>The Keyword</dc:creator>
-      <description>今天我們宣布，REPLIQA 計畫首批研究專案已完成遴選。</description>
-      <media:content url="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/GQAI_REPLIQA_Blog_Hero.max-600x600.format-webp.webp" medium="image" type="image/webp" width="540" height="540"/>
-      <media:thumbnail url="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/GQAI_REPLIQA_Blog_Hero.max-600x600.format-webp.webp"/>
-      <content:encoded><![CDATA[<p><img src="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/GQAI_REPLIQA_Blog_Hero.max-600x600.format-webp.webp" alt=""></p><p>今天我們宣布，REPLIQA 計畫首批研究專案已完成遴選。</p>]]></content:encoded>
     </item>
     <item>
       <title>Apple Music 推出 Selfie Sing</title>
