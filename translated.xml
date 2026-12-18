@@ -5,7 +5,7 @@
     <link>https://zhis-dylan.github.io/rss-t/translated.xml</link>
     <description>多來源 RSS 的繁體中文（台灣）翻譯</description>
     <language>zh-TW</language>
-    <lastBuildDate>Fri, 18 Dec 2026 22:47:08 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 23:02:17 GMT</lastBuildDate>
     <item>
       <title>Meta 的 2026 精選：Muse、AI 眼鏡，以及打造正向的 AI 未來</title>
       <link>https://about.fb.com/news/2026/12/meta-2026-highlights-ai-glasses-data-centers-muse-youth-well-being/</link>
@@ -69,6 +69,15 @@ The post Meta 的 2026 精選：Muse、AI 眼鏡，以及打造正向的 AI 未�
       <source url="https://openai.com/news/rss.xml">OpenAI News</source>
       <dc:creator>OpenAI News</dc:creator>
       <description>GPT-Live-1.2 將全雙工影片帶進 ChatGPT 和 OpenAI API。它能在聆聽並即時回應你的同時，看見你分享的內容。</description>
+    </item>
+    <item>
+      <title>從更好的模型到更快的推論，使用 Etched</title>
+      <link>https://openai.com/index/faster-inference-with-etched</link>
+      <guid isPermaLink="false">https://openai.com/index/faster-inference-with-etched</guid>
+      <pubDate>Fri, 18 Dec 2026 00:00:00 GMT</pubDate>
+      <source url="https://openai.com/news/rss.xml">OpenAI News</source>
+      <dc:creator>OpenAI News</dc:creator>
+      <description>OpenAI 模型在 Etched 晶片上的推論加速了。在 28 小時內，他們建構並最佳化了一個 Kimi-K3 核心，達到其估計效能上限的 97%。</description>
     </item>
     <item>
       <title>超越你預算的行銷</title>
@@ -569,15 +578,6 @@ The post Meta 的 2026 精選：Muse、AI 眼鏡，以及打造正向的 AI 未�
       <description>MIXI 使用 Codex 來測試手機遊戲，並在各團隊之間打造工具。一位從未寫過程式的員工，花了大約一週就把機器人連接到感測器，進行試驗。</description>
     </item>
     <item>
-      <title>在 CodeRabbit，設計師用 Codex 把想法變成軟體</title>
-      <link>https://openai.com/business/customer-stories/coderabbit-design-production-codex</link>
-      <guid isPermaLink="false">https://openai.com/business/customer-stories/coderabbit-design-production-codex</guid>
-      <pubDate>Mon, 14 Dec 2026 00:00:00 GMT</pubDate>
-      <source url="https://openai.com/news/rss.xml">OpenAI News</source>
-      <dc:creator>OpenAI News</dc:creator>
-      <description>從她的第一個 pull request 到顧客喜愛的動畫，Isabella Wang 都用 Codex 把她的設計一路做到正式上線。</description>
-    </item>
-    <item>
       <title>Ollive AI 透過 Decisions API 和 Codex 讓代理保持在可控範圍內</title>
       <link>https://openai.com/business/customer-stories/ollive-ai-decisions-api</link>
       <guid isPermaLink="false">https://openai.com/business/customer-stories/ollive-ai-decisions-api</guid>
@@ -585,6 +585,15 @@ The post Meta 的 2026 精選：Muse、AI 眼鏡，以及打造正向的 AI 未�
       <source url="https://openai.com/news/rss.xml">OpenAI News</source>
       <dc:creator>OpenAI News</dc:creator>
       <description>Ollive AI 正在打造 AI 責任保險層，使用 Decisions API 標記潛在違規，並以 Codex 測試修正。</description>
+    </item>
+    <item>
+      <title>在 CodeRabbit，設計師用 Codex 把想法變成軟體</title>
+      <link>https://openai.com/business/customer-stories/coderabbit-design-production-codex</link>
+      <guid isPermaLink="false">https://openai.com/business/customer-stories/coderabbit-design-production-codex</guid>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 GMT</pubDate>
+      <source url="https://openai.com/news/rss.xml">OpenAI News</source>
+      <dc:creator>OpenAI News</dc:creator>
+      <description>從她的第一個 pull request 到顧客喜愛的動畫，Isabella Wang 都用 Codex 把她的設計一路做到正式上線。</description>
     </item>
     <item>
       <title>介紹 GPT‑6.3 Astra</title>
@@ -981,15 +990,6 @@ The post Meta 的 2026 精選：Muse、AI 眼鏡，以及打造正向的 AI 未�
       <description>GoDaddy 使用 OpenAI Daybreak 來加速程式碼審查和漏洞分流、強化紅隊演練，並將安全測試整合到產品開發中。</description>
     </item>
     <item>
-      <title>讓更多人在 ChatGPT 中使用 Dots</title>
-      <link>https://openai.com/index/bringing-dots-to-more-people-in-chatgpt</link>
-      <guid isPermaLink="false">https://openai.com/index/bringing-dots-to-more-people-in-chatgpt</guid>
-      <pubDate>Wed, 02 Dec 2026 00:00:00 GMT</pubDate>
-      <source url="https://openai.com/news/rss.xml">OpenAI News</source>
-      <dc:creator>OpenAI News</dc:creator>
-      <description>Dots 現已於全球的 ChatGPT Plus 提供。取得一個能處理日常工作、跨你的應用程式運作，並在家中與工作場合都能提供協助的主動式助理。</description>
-    </item>
-    <item>
       <title>Momentic 打造可隨產品變動而調整的軟體測試</title>
       <link>https://openai.com/business/customer-stories/momentic</link>
       <guid isPermaLink="false">https://openai.com/business/customer-stories/momentic</guid>
@@ -997,6 +997,15 @@ The post Meta 的 2026 精選：Muse、AI 眼鏡，以及打造正向的 AI 未�
       <source url="https://openai.com/news/rss.xml">OpenAI News</source>
       <dc:creator>OpenAI News</dc:creator>
       <description>Momentic 使用 GPT-6.2 Sol 和 GPT-6 Luna，其代理可測試工作流程、進行 bug bash 應用程式、診斷故障等，讓工程師能專注於開發。</description>
+    </item>
+    <item>
+      <title>讓更多人在 ChatGPT 中使用 Dots</title>
+      <link>https://openai.com/index/bringing-dots-to-more-people-in-chatgpt</link>
+      <guid isPermaLink="false">https://openai.com/index/bringing-dots-to-more-people-in-chatgpt</guid>
+      <pubDate>Wed, 02 Dec 2026 00:00:00 GMT</pubDate>
+      <source url="https://openai.com/news/rss.xml">OpenAI News</source>
+      <dc:creator>OpenAI News</dc:creator>
+      <description>Dots 現已於全球的 ChatGPT Plus 提供。取得一個能處理日常工作、跨你的應用程式運作，並在家中與工作場合都能提供協助的主動式助理。</description>
     </item>
     <item>
       <title>NVIDIA 的 Kari Briski：開放模型正在推動「開發與建構軟體的根本性轉變」</title>
@@ -1206,15 +1215,6 @@ The post Meta 的 2026 精選：Muse、AI 眼鏡，以及打造正向的 AI 未�
       <description/>
     </item>
     <item>
-      <title>Clay 幫助銷售團隊運用 Codex 和 ChatGPT 拿下訂單</title>
-      <link>https://openai.com/business/customer-stories/clay-plugins-openai</link>
-      <guid isPermaLink="false">https://openai.com/business/customer-stories/clay-plugins-openai</guid>
-      <pubDate>Tue, 24 Nov 2026 00:00:00 GMT</pubDate>
-      <source url="https://openai.com/news/rss.xml">OpenAI News</source>
-      <dc:creator>OpenAI News</dc:creator>
-      <description>ChatGPT 和 Codex 整合協助 Clay 的使用者研究交易，並將資料轉化為 go-to-market 策略，由 GPT-6 模型負責推理。</description>
-    </item>
-    <item>
       <title>Intentful 如何運用 dots，騰出更多時間投入成長</title>
       <link>https://openai.com/business/customer-stories/intentful-dots</link>
       <guid isPermaLink="false">https://openai.com/business/customer-stories/intentful-dots</guid>
@@ -1222,6 +1222,15 @@ The post Meta 的 2026 精選：Muse、AI 眼鏡，以及打造正向的 AI 未�
       <source url="https://openai.com/news/rss.xml">OpenAI News</source>
       <dc:creator>OpenAI News</dc:creator>
       <description>Marina Petrova 的 dot Aria 幫忙研究網站並撰寫提案，同時主動標記訊息並解決問題。</description>
+    </item>
+    <item>
+      <title>Clay 幫助銷售團隊運用 Codex 和 ChatGPT 拿下訂單</title>
+      <link>https://openai.com/business/customer-stories/clay-plugins-openai</link>
+      <guid isPermaLink="false">https://openai.com/business/customer-stories/clay-plugins-openai</guid>
+      <pubDate>Tue, 24 Nov 2026 00:00:00 GMT</pubDate>
+      <source url="https://openai.com/news/rss.xml">OpenAI News</source>
+      <dc:creator>OpenAI News</dc:creator>
+      <description>ChatGPT 和 Codex 整合協助 Clay 的使用者研究交易，並將資料轉化為 go-to-market 策略，由 GPT-6 模型負責推理。</description>
     </item>
     <item>
       <title>OpenAI 與 Cisco 介紹 Shirudo</title>
@@ -1305,15 +1314,6 @@ The post Meta 的 2026 精選：Muse、AI 眼鏡，以及打造正向的 AI 未�
       <description>了解 OpenAI 如何打造 Performance Factory，這是一套由 Codex 驅動的工作流程系統，能找出並修正效能問題，協助維持 ChatGPT 的速度。</description>
     </item>
     <item>
-      <title>部署 Daybreak Red</title>
-      <link>https://openai.com/business/learn/deploying-daybreak-red</link>
-      <guid isPermaLink="false">https://openai.com/business/learn/deploying-daybreak-red</guid>
-      <pubDate>Thu, 19 Nov 2026 00:00:00 GMT</pubDate>
-      <source url="https://openai.com/news/rss.xml">OpenAI News</source>
-      <dc:creator>OpenAI News</dc:creator>
-      <description>探索 Daybreak Red 的監督式安全調查參考架構，包括安全控制、設定和監控。</description>
-    </item>
-    <item>
       <title>開始使用 Daybreak Blue</title>
       <link>https://openai.com/business/learn/daybreak-blue-onboarding-demo</link>
       <guid isPermaLink="false">https://openai.com/business/learn/daybreak-blue-onboarding-demo</guid>
@@ -1321,6 +1321,15 @@ The post Meta 的 2026 精選：Muse、AI 眼鏡，以及打造正向的 AI 未�
       <source url="https://openai.com/news/rss.xml">OpenAI News</source>
       <dc:creator>OpenAI News</dc:creator>
       <description>觀看 Daybreak Blue 的入門導覽，深入了解設定體驗以及如何開始使用。</description>
+    </item>
+    <item>
+      <title>實際查看 PR 掃描</title>
+      <link>https://openai.com/business/learn/pr-scans-demo</link>
+      <guid isPermaLink="false">https://openai.com/business/learn/pr-scans-demo</guid>
+      <pubDate>Thu, 19 Nov 2026 00:00:00 GMT</pubDate>
+      <source url="https://openai.com/news/rss.xml">OpenAI News</source>
+      <dc:creator>OpenAI News</dc:creator>
+      <description>觀看 PR 掃描的導覽，看看簡報者如何在 pull request 工作流程中檢視掃描結果。</description>
     </item>
     <item>
       <title>探索 Codex 安全外掛</title>
@@ -1332,13 +1341,13 @@ The post Meta 的 2026 精選：Muse、AI 眼鏡，以及打造正向的 AI 未�
       <description>觀看 Codex 安全外掛的示範，看看實際工作流程，從開始使用到檢視錄影中顯示的結果。</description>
     </item>
     <item>
-      <title>實際查看 PR 掃描</title>
-      <link>https://openai.com/business/learn/pr-scans-demo</link>
-      <guid isPermaLink="false">https://openai.com/business/learn/pr-scans-demo</guid>
+      <title>部署 Daybreak Red</title>
+      <link>https://openai.com/business/learn/deploying-daybreak-red</link>
+      <guid isPermaLink="false">https://openai.com/business/learn/deploying-daybreak-red</guid>
       <pubDate>Thu, 19 Nov 2026 00:00:00 GMT</pubDate>
       <source url="https://openai.com/news/rss.xml">OpenAI News</source>
       <dc:creator>OpenAI News</dc:creator>
-      <description>觀看 PR 掃描的導覽，看看簡報者如何在 pull request 工作流程中檢視掃描結果。</description>
+      <description>探索 Daybreak Red 的監督式安全調查參考架構，包括安全控制、設定和監控。</description>
     </item>
     <item>
       <title>認識 2026 App Store Awards 入圍名單</title>
@@ -1588,15 +1597,6 @@ The post Meta 的 2026 精選：Muse、AI 眼鏡，以及打造正向的 AI 未�
       <description>OpenAI 如何與北約及盟國的網路安全機構合作，協助受信任的防禦方找出漏洞、測試修補並保護關鍵系統。</description>
     </item>
     <item>
-      <title>Astra for Law 在法律智能方面領先</title>
-      <link>https://openai.com/index/astra-law-6-2</link>
-      <guid isPermaLink="false">https://openai.com/index/astra-law-6-2</guid>
-      <pubDate>Tue, 17 Nov 2026 00:00:00 GMT</pubDate>
-      <source url="https://openai.com/news/rss.xml">OpenAI News</source>
-      <dc:creator>OpenAI News</dc:creator>
-      <description>Astra for Law 在涵蓋 24 個法律領域的發佈評測中排名第一。每位 ChatGPT Enterprise 客戶現在都可以申請存取。</description>
-    </item>
-    <item>
       <title>為智利推出 OpenAI</title>
       <link>https://openai.com/index/introducing-openai-for-chile</link>
       <guid isPermaLink="false">https://openai.com/index/introducing-openai-for-chile</guid>
@@ -1604,6 +1604,15 @@ The post Meta 的 2026 精選：Muse、AI 眼鏡，以及打造正向的 AI 未�
       <source url="https://openai.com/news/rss.xml">OpenAI News</source>
       <dc:creator>OpenAI News</dc:creator>
       <description>OpenAI 與智利政府正合作，以支持負責任的 AI 採用、培養公部門技能，並協助當地新創公司開發 AI 應用程式。</description>
+    </item>
+    <item>
+      <title>Astra for Law 在法律智能方面領先</title>
+      <link>https://openai.com/index/astra-law-6-2</link>
+      <guid isPermaLink="false">https://openai.com/index/astra-law-6-2</guid>
+      <pubDate>Tue, 17 Nov 2026 00:00:00 GMT</pubDate>
+      <source url="https://openai.com/news/rss.xml">OpenAI News</source>
+      <dc:creator>OpenAI News</dc:creator>
+      <description>Astra for Law 在涵蓋 24 個法律領域的發佈評測中排名第一。每位 ChatGPT Enterprise 客戶現在都可以申請存取。</description>
     </item>
     <item>
       <title>資安 AI 新創 Corma 在約 3 個月內達到 10 億美元估值</title>
@@ -1903,15 +1912,6 @@ The post Meta 的 2026 精選：Muse、AI 眼鏡，以及打造正向的 AI 未�
       <source url="https://openai.com/news/rss.xml">OpenAI News</source>
       <dc:creator>OpenAI News</dc:creator>
       <description>JioStar 的 Vijay Seshadri 解釋在 5 億使用者規模下的 AI 發現。閱讀他關於評估、護欄，以及將 AI 推向正式環境的心得。</description>
-    </item>
-    <item>
-      <title>幫助照顧者在日常生活中使用 AI</title>
-      <link>https://openai.com/index/helping-caregivers-use-ai-in-everyday-life</link>
-      <guid isPermaLink="false">https://openai.com/index/helping-caregivers-use-ai-in-everyday-life</guid>
-      <pubDate>Tue, 10 Nov 2026 12:00:00 GMT</pubDate>
-      <source url="https://openai.com/news/rss.xml">OpenAI News</source>
-      <dc:creator>OpenAI News</dc:creator>
-      <description>OpenAI Academy 正在五個美國城市推出免費的 ChatGPT 實作工作坊，幫助照顧者培養日常生活所需的實用 AI 技能。</description>
     </item>
     <item>
       <title>介紹 Microsoft Copilot harness：釋放真正多模型代理式工作的潛力</title>
