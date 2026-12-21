@@ -5,7 +5,7 @@
     <link>https://zhis-dylan.github.io/rss-t/translated.xml</link>
     <description>多來源 RSS 的繁體中文（台灣）翻譯</description>
     <language>zh-TW</language>
-    <lastBuildDate>Mon, 21 Dec 2026 20:43:06 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 20:58:15 GMT</lastBuildDate>
     <item>
       <title>Muse Network：連結你的 Muse，和大家一起完成更多事情</title>
       <link>https://about.fb.com/news/2026/12/muse-network-connect-your-muses-and-get-more-done-together/</link>
@@ -30,6 +30,18 @@
       <media:content url="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/GA_AA_beta_social.max-600x600.format-webp.webp" medium="image" type="image/webp" width="540" height="540"/>
       <media:thumbnail url="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/GA_AA_beta_social.max-600x600.format-webp.webp"/>
       <content:encoded><![CDATA[<p><img src="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/GA_AA_beta_social.max-600x600.format-webp.webp" alt=""></p><p>在 Google Analytics 的 Ask Advisor 中使用 Google Trends 來掌握市場變化，分析搜尋興趣指標。查看最新功能。</p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Google 2026 年最實用的 70 個提示與指令</title>
+      <link>https://blog.google/innovation-and-ai/technology/ai/google-ai-tips-2026/</link>
+      <guid isPermaLink="false">https://blog.google/innovation-and-ai/technology/ai/google-ai-tips-2026/</guid>
+      <pubDate>Mon, 21 Dec 2026 16:00:00 GMT</pubDate>
+      <source url="https://blog.google/rss/">The Keyword</source>
+      <dc:creator>The Keyword</dc:creator>
+      <description>以下是 Google 2026 年針對 Gemini、Gemini Notebook、搜尋中的 AI 模式、Google 相簿等產品提供的 70 個最實用 AI 提示與指令。</description>
+      <media:content url="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/tips-2026-social-share-helpful-.max-600x600.format-webp.webp" medium="image" type="image/webp" width="540" height="540"/>
+      <media:thumbnail url="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/tips-2026-social-share-helpful-.max-600x600.format-webp.webp"/>
+      <content:encoded><![CDATA[<p><img src="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/tips-2026-social-share-helpful-.max-600x600.format-webp.webp" alt=""></p><p>以下是 Google 2026 年針對 Gemini、Gemini Notebook、搜尋中的 AI 模式、Google 相簿等產品提供的 70 個最實用 AI 提示與指令。</p>]]></content:encoded>
     </item>
     <item>
       <title>介紹 OpenAI Voyager</title>
@@ -474,18 +486,6 @@ The post Meta 的 2026 精選：Muse、AI 眼鏡，以及打造正向的 AI 未�
       <source url="https://openai.com/news/rss.xml">OpenAI News</source>
       <dc:creator>OpenAI News</dc:creator>
       <description>Brex 正在應用程式安全中測試 Daybreak。其信任部門主管分享工程師在早期審查期間學到如何優先處理警示。</description>
-    </item>
-    <item>
-      <title>Gemini Decision 2：一款前沿決策模型</title>
-      <link>https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/</link>
-      <guid isPermaLink="false">https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/</guid>
-      <pubDate>Tue, 15 Dec 2026 21:00:00 GMT</pubDate>
-      <source url="https://blog.google/rss/">The Keyword</source>
-      <dc:creator>The Keyword</dc:creator>
-      <description>Gemini Decision 2：更快速的前沿 Decisions API 升級，在長上下文、多模態與路由任務上有大幅提升。</description>
-      <media:content url="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/gemini-decision-2__key-artlocku.max-600x600.format-webp.webp" medium="image" type="image/webp" width="540" height="540"/>
-      <media:thumbnail url="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/gemini-decision-2__key-artlocku.max-600x600.format-webp.webp"/>
-      <content:encoded><![CDATA[<p><img src="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/gemini-decision-2__key-artlocku.max-600x600.format-webp.webp" alt=""></p><p>Gemini Decision 2：更快速的前沿 Decisions API 升級，在長上下文、多模態與路由任務上有大幅提升。</p>]]></content:encoded>
     </item>
     <item>
       <title>動態怪異機器程式設計</title>
