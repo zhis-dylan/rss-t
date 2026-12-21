@@ -5,7 +5,7 @@
     <link>https://zhis-dylan.github.io/rss-t/translated.xml</link>
     <description>多來源 RSS 的繁體中文（台灣）翻譯</description>
     <language>zh-TW</language>
-    <lastBuildDate>Mon, 21 Dec 2026 14:25:34 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 14:40:39 GMT</lastBuildDate>
     <item>
       <title>介紹 OpenAI Voyager</title>
       <link>https://openai.com/index/voyager</link>
@@ -98,13 +98,13 @@ The post Meta 的 2026 精選：Muse、AI 眼鏡，以及打造正向的 AI 未�
       <description>GPT-Live-1.2 將全雙工影片帶進 ChatGPT 和 OpenAI API。它能在聆聽並即時回應你的同時，看見你分享的內容。</description>
     </item>
     <item>
-      <title>Qodo 代碼審查速度快 1.5 倍，使用的 token 少 50%</title>
-      <link>https://openai.com/business/customer-stories/qodo</link>
-      <guid isPermaLink="false">https://openai.com/business/customer-stories/qodo</guid>
+      <title>超越你預算的行銷</title>
+      <link>https://openai.com/index/market-beyond-your-means</link>
+      <guid isPermaLink="false">https://openai.com/index/market-beyond-your-means</guid>
       <pubDate>Fri, 18 Dec 2026 00:00:00 GMT</pubDate>
       <source url="https://openai.com/news/rss.xml">OpenAI News</source>
       <dc:creator>OpenAI News</dc:creator>
-      <description>與 GPT-5.5 相比，GPT-5.6 可加快審查速度並減少 token 使用，而 GPT-6 則使使用者採納的 bug 發現比例提高 20%。</description>
+      <description>使用 ChatGPT for Marketing，透過新的 Marketing 外掛程式，將客戶研究轉化為活動簡報、符合品牌調性的電子郵件、廣告和影片。</description>
     </item>
     <item>
       <title>一家小型財富管理公司如何運用 ChatGPT、Codex 和 dots</title>
@@ -116,6 +116,15 @@ The post Meta 的 2026 精選：Muse、AI 眼鏡，以及打造正向的 AI 未�
       <description>Abundance Wealth Counselors 運用 AI 自動化文書作業、打造客製化工具，並在問題演變成麻煩之前先行發現。</description>
     </item>
     <item>
+      <title>Qodo 代碼審查速度快 1.5 倍，使用的 token 少 50%</title>
+      <link>https://openai.com/business/customer-stories/qodo</link>
+      <guid isPermaLink="false">https://openai.com/business/customer-stories/qodo</guid>
+      <pubDate>Fri, 18 Dec 2026 00:00:00 GMT</pubDate>
+      <source url="https://openai.com/news/rss.xml">OpenAI News</source>
+      <dc:creator>OpenAI News</dc:creator>
+      <description>與 GPT-5.5 相比，GPT-5.6 可加快審查速度並減少 token 使用，而 GPT-6 則使使用者採納的 bug 發現比例提高 20%。</description>
+    </item>
+    <item>
       <title>從更好的模型到更快的推論，使用 Etched</title>
       <link>https://openai.com/index/faster-inference-with-etched</link>
       <guid isPermaLink="false">https://openai.com/index/faster-inference-with-etched</guid>
@@ -123,15 +132,6 @@ The post Meta 的 2026 精選：Muse、AI 眼鏡，以及打造正向的 AI 未�
       <source url="https://openai.com/news/rss.xml">OpenAI News</source>
       <dc:creator>OpenAI News</dc:creator>
       <description>OpenAI 模型在 Etched 晶片上的推論加速了。在 28 小時內，他們建構並最佳化了一個 Kimi-K3 核心，達到其估計效能上限的 97%。</description>
-    </item>
-    <item>
-      <title>超越你預算的行銷</title>
-      <link>https://openai.com/index/market-beyond-your-means</link>
-      <guid isPermaLink="false">https://openai.com/index/market-beyond-your-means</guid>
-      <pubDate>Fri, 18 Dec 2026 00:00:00 GMT</pubDate>
-      <source url="https://openai.com/news/rss.xml">OpenAI News</source>
-      <dc:creator>OpenAI News</dc:creator>
-      <description>使用 ChatGPT for Marketing，透過新的 Marketing 外掛程式，將客戶研究轉化為活動簡報、符合品牌調性的電子郵件、廣告和影片。</description>
     </item>
     <item>
       <title>全球選後報告</title>
@@ -463,15 +463,6 @@ The post Meta 的 2026 精選：Muse、AI 眼鏡，以及打造正向的 AI 未�
       <content:encoded><![CDATA[<p><img src="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/gemini-decision-2__key-artlocku.max-600x600.format-webp.webp" alt=""></p><p>Gemini Decision 2：更快速的前沿 Decisions API 升級，在長上下文、多模態與路由任務上有大幅提升。</p>]]></content:encoded>
     </item>
     <item>
-      <title>判斷泡泡</title>
-      <link>https://openai.com/index/the-judgement-bubble</link>
-      <guid isPermaLink="false">https://openai.com/index/the-judgement-bubble</guid>
-      <pubDate>Tue, 15 Dec 2026 18:00:00 GMT</pubDate>
-      <source url="https://openai.com/news/rss.xml">OpenAI News</source>
-      <dc:creator>OpenAI News</dc:creator>
-      <description>Hemanth Asirvatham 和 Elliott Mokski 探討，為什麼尋求建議的成本仍為人類判斷留有空間，即使有超級智慧 AI 也是如此。</description>
-    </item>
-    <item>
       <title>動態怪異機器程式設計</title>
       <link>https://openai.com/index/dynamic-weird-machine-programming</link>
       <guid isPermaLink="false">https://openai.com/index/dynamic-weird-machine-programming</guid>
@@ -479,6 +470,15 @@ The post Meta 的 2026 精選：Muse、AI 眼鏡，以及打造正向的 AI 未�
       <source url="https://openai.com/news/rss.xml">OpenAI News</source>
       <dc:creator>OpenAI News</dc:creator>
       <description>OpenAI 使用 GPT-6 Cyber 和動態怪異機器程式設計來評估 NGINX 的 HTTP/2 漏洞。有些缺陷的可利用性可能比先前認為的更高。</description>
+    </item>
+    <item>
+      <title>判斷泡泡</title>
+      <link>https://openai.com/index/the-judgement-bubble</link>
+      <guid isPermaLink="false">https://openai.com/index/the-judgement-bubble</guid>
+      <pubDate>Tue, 15 Dec 2026 18:00:00 GMT</pubDate>
+      <source url="https://openai.com/news/rss.xml">OpenAI News</source>
+      <dc:creator>OpenAI News</dc:creator>
+      <description>Hemanth Asirvatham 和 Elliott Mokski 探討，為什麼尋求建議的成本仍為人類判斷留有空間，即使有超級智慧 AI 也是如此。</description>
     </item>
     <item>
       <title>Lyria 4：將音樂生成進化為共同製作</title>
@@ -623,15 +623,6 @@ The post Meta 的 2026 精選：Muse、AI 眼鏡，以及打造正向的 AI 未�
       <description>MIXI 使用 Codex 來測試手機遊戲，並在各團隊之間打造工具。一位從未寫過程式的員工，花了大約一週就把機器人連接到感測器，進行試驗。</description>
     </item>
     <item>
-      <title>Ollive AI 透過 Decisions API 和 Codex 讓代理保持在可控範圍內</title>
-      <link>https://openai.com/business/customer-stories/ollive-ai-decisions-api</link>
-      <guid isPermaLink="false">https://openai.com/business/customer-stories/ollive-ai-decisions-api</guid>
-      <pubDate>Mon, 14 Dec 2026 00:00:00 GMT</pubDate>
-      <source url="https://openai.com/news/rss.xml">OpenAI News</source>
-      <dc:creator>OpenAI News</dc:creator>
-      <description>Ollive AI 正在打造 AI 責任保險層，使用 Decisions API 標記潛在違規，並以 Codex 測試修正。</description>
-    </item>
-    <item>
       <title>在 CodeRabbit，設計師用 Codex 把想法變成軟體</title>
       <link>https://openai.com/business/customer-stories/coderabbit-design-production-codex</link>
       <guid isPermaLink="false">https://openai.com/business/customer-stories/coderabbit-design-production-codex</guid>
@@ -639,6 +630,15 @@ The post Meta 的 2026 精選：Muse、AI 眼鏡，以及打造正向的 AI 未�
       <source url="https://openai.com/news/rss.xml">OpenAI News</source>
       <dc:creator>OpenAI News</dc:creator>
       <description>從她的第一個 pull request 到顧客喜愛的動畫，Isabella Wang 都用 Codex 把她的設計一路做到正式上線。</description>
+    </item>
+    <item>
+      <title>Ollive AI 透過 Decisions API 和 Codex 讓代理保持在可控範圍內</title>
+      <link>https://openai.com/business/customer-stories/ollive-ai-decisions-api</link>
+      <guid isPermaLink="false">https://openai.com/business/customer-stories/ollive-ai-decisions-api</guid>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 GMT</pubDate>
+      <source url="https://openai.com/news/rss.xml">OpenAI News</source>
+      <dc:creator>OpenAI News</dc:creator>
+      <description>Ollive AI 正在打造 AI 責任保險層，使用 Decisions API 標記潛在違規，並以 Codex 測試修正。</description>
     </item>
     <item>
       <title>介紹 GPT‑6.3 Astra</title>
@@ -1035,15 +1035,6 @@ The post Meta 的 2026 精選：Muse、AI 眼鏡，以及打造正向的 AI 未�
       <description>GoDaddy 使用 OpenAI Daybreak 來加速程式碼審查和漏洞分流、強化紅隊演練，並將安全測試整合到產品開發中。</description>
     </item>
     <item>
-      <title>Momentic 打造可隨產品變動而調整的軟體測試</title>
-      <link>https://openai.com/business/customer-stories/momentic</link>
-      <guid isPermaLink="false">https://openai.com/business/customer-stories/momentic</guid>
-      <pubDate>Wed, 02 Dec 2026 00:00:00 GMT</pubDate>
-      <source url="https://openai.com/news/rss.xml">OpenAI News</source>
-      <dc:creator>OpenAI News</dc:creator>
-      <description>Momentic 使用 GPT-6.2 Sol 和 GPT-6 Luna，其代理可測試工作流程、進行 bug bash 應用程式、診斷故障等，讓工程師能專注於開發。</description>
-    </item>
-    <item>
       <title>讓更多人在 ChatGPT 中使用 Dots</title>
       <link>https://openai.com/index/bringing-dots-to-more-people-in-chatgpt</link>
       <guid isPermaLink="false">https://openai.com/index/bringing-dots-to-more-people-in-chatgpt</guid>
@@ -1051,6 +1042,15 @@ The post Meta 的 2026 精選：Muse、AI 眼鏡，以及打造正向的 AI 未�
       <source url="https://openai.com/news/rss.xml">OpenAI News</source>
       <dc:creator>OpenAI News</dc:creator>
       <description>Dots 現已於全球的 ChatGPT Plus 提供。取得一個能處理日常工作、跨你的應用程式運作，並在家中與工作場合都能提供協助的主動式助理。</description>
+    </item>
+    <item>
+      <title>Momentic 打造可隨產品變動而調整的軟體測試</title>
+      <link>https://openai.com/business/customer-stories/momentic</link>
+      <guid isPermaLink="false">https://openai.com/business/customer-stories/momentic</guid>
+      <pubDate>Wed, 02 Dec 2026 00:00:00 GMT</pubDate>
+      <source url="https://openai.com/news/rss.xml">OpenAI News</source>
+      <dc:creator>OpenAI News</dc:creator>
+      <description>Momentic 使用 GPT-6.2 Sol 和 GPT-6 Luna，其代理可測試工作流程、進行 bug bash 應用程式、診斷故障等，讓工程師能專注於開發。</description>
     </item>
     <item>
       <title>NVIDIA 的 Kari Briski：開放模型正在推動「開發與建構軟體的根本性轉變」</title>
@@ -1359,6 +1359,15 @@ The post Meta 的 2026 精選：Muse、AI 眼鏡，以及打造正向的 AI 未�
       <description>了解 OpenAI 如何打造 Performance Factory，這是一套由 Codex 驅動的工作流程系統，能找出並修正效能問題，協助維持 ChatGPT 的速度。</description>
     </item>
     <item>
+      <title>實際查看 PR 掃描</title>
+      <link>https://openai.com/business/learn/pr-scans-demo</link>
+      <guid isPermaLink="false">https://openai.com/business/learn/pr-scans-demo</guid>
+      <pubDate>Thu, 19 Nov 2026 00:00:00 GMT</pubDate>
+      <source url="https://openai.com/news/rss.xml">OpenAI News</source>
+      <dc:creator>OpenAI News</dc:creator>
+      <description>觀看 PR 掃描的導覽，看看簡報者如何在 pull request 工作流程中檢視掃描結果。</description>
+    </item>
+    <item>
       <title>探索 Codex 安全外掛</title>
       <link>https://openai.com/business/learn/codex-security-plugin-demo</link>
       <guid isPermaLink="false">https://openai.com/business/learn/codex-security-plugin-demo</guid>
@@ -1384,15 +1393,6 @@ The post Meta 的 2026 精選：Muse、AI 眼鏡，以及打造正向的 AI 未�
       <source url="https://openai.com/news/rss.xml">OpenAI News</source>
       <dc:creator>OpenAI News</dc:creator>
       <description>觀看 Daybreak Blue 的入門導覽，深入了解設定體驗以及如何開始使用。</description>
-    </item>
-    <item>
-      <title>實際查看 PR 掃描</title>
-      <link>https://openai.com/business/learn/pr-scans-demo</link>
-      <guid isPermaLink="false">https://openai.com/business/learn/pr-scans-demo</guid>
-      <pubDate>Thu, 19 Nov 2026 00:00:00 GMT</pubDate>
-      <source url="https://openai.com/news/rss.xml">OpenAI News</source>
-      <dc:creator>OpenAI News</dc:creator>
-      <description>觀看 PR 掃描的導覽，看看簡報者如何在 pull request 工作流程中檢視掃描結果。</description>
     </item>
     <item>
       <title>認識 2026 App Store Awards 入圍名單</title>
