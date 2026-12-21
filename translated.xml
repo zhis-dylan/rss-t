@@ -5,7 +5,19 @@
     <link>https://zhis-dylan.github.io/rss-t/translated.xml</link>
     <description>多來源 RSS 的繁體中文（台灣）翻譯</description>
     <language>zh-TW</language>
-    <lastBuildDate>Mon, 21 Dec 2026 16:56:32 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 17:11:41 GMT</lastBuildDate>
+    <item>
+      <title>透過 Ask Advisor 中的 Google Trends 更快掌握市場變化。</title>
+      <link>https://blog.google/products/marketingplatform/analytics/google-trends-ask-advisor/</link>
+      <guid isPermaLink="false">https://blog.google/products/marketingplatform/analytics/google-trends-ask-advisor/</guid>
+      <pubDate>Mon, 21 Dec 2026 17:00:00 GMT</pubDate>
+      <source url="https://blog.google/rss/">The Keyword</source>
+      <dc:creator>The Keyword</dc:creator>
+      <description>在 Google Analytics 的 Ask Advisor 中使用 Google Trends 來掌握市場變化，分析搜尋興趣指標。查看最新功能。</description>
+      <media:content url="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/GA_AA_beta_social.max-600x600.format-webp.webp" medium="image" type="image/webp" width="540" height="540"/>
+      <media:thumbnail url="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/GA_AA_beta_social.max-600x600.format-webp.webp"/>
+      <content:encoded><![CDATA[<p><img src="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/GA_AA_beta_social.max-600x600.format-webp.webp" alt=""></p><p>在 Google Analytics 的 Ask Advisor 中使用 Google Trends 來掌握市場變化，分析搜尋興趣指標。查看最新功能。</p>]]></content:encoded>
+    </item>
     <item>
       <title>介紹 OpenAI Voyager</title>
       <link>https://openai.com/index/voyager</link>
@@ -293,18 +305,6 @@ The post Meta 的 2026 精選：Muse、AI 眼鏡，以及打造正向的 AI 未�
       <content:encoded><![CDATA[<p><img src="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/FINAL__2_-__A__BLOG-IMG__Embedd.max-600x600.format-webp.webp" alt=""></p><p>使用用於生醫領域的 EmbeddingGemma，在文字、圖片與單細胞資料之間打造私有的多模態搜尋與分類。</p>]]></content:encoded>
     </item>
     <item>
-      <title>在 Google Vids 中使用 AI 影片生成功能至 1 月 31 日可產生更多影片</title>
-      <link>https://blog.google/products-and-platforms/products/workspace/vids-25-videos-offer/</link>
-      <guid isPermaLink="false">https://blog.google/products-and-platforms/products/workspace/vids-25-videos-offer/</guid>
-      <pubDate>Wed, 16 Dec 2026 17:00:00 GMT</pubDate>
-      <source url="https://blog.google/rss/">The Keyword</source>
-      <dc:creator>The Keyword</dc:creator>
-      <description>使用 Omni 和 Lyria 模型，在 1 月 31 日前於 Google Vids 中最多可免費生成 25 部 AI 影片。看看有哪些新功能，開始創作吧。</description>
-      <media:content url="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Keyword_Blog_Snippet.max-600x600.format-webp.webp" medium="image" type="image/webp" width="540" height="540"/>
-      <media:thumbnail url="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Keyword_Blog_Snippet.max-600x600.format-webp.webp"/>
-      <content:encoded><![CDATA[<p><img src="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Keyword_Blog_Snippet.max-600x600.format-webp.webp" alt=""></p><p>使用 Omni 和 Lyria 模型，在 1 月 31 日前於 Google Vids 中最多可免費生成 25 部 AI 影片。看看有哪些新功能，開始創作吧。</p>]]></content:encoded>
-    </item>
-    <item>
       <title>透過 Gemini Notebook 中的沉浸式音訊總覽，讓學習更有吸引力。</title>
       <link>https://blog.google/innovation-and-ai/products/gemini-notebook/immersive-audio-overviews-gemini-notebook/</link>
       <guid isPermaLink="false">https://blog.google/innovation-and-ai/products/gemini-notebook/immersive-audio-overviews-gemini-notebook/</guid>
@@ -315,6 +315,18 @@ The post Meta 的 2026 精選：Muse、AI 眼鏡，以及打造正向的 AI 未�
       <media:content url="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/blog_hero_IAO1_2784x1566.max-600x600.format-webp.webp" medium="image" type="image/webp" width="540" height="540"/>
       <media:thumbnail url="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/blog_hero_IAO1_2784x1566.max-600x600.format-webp.webp"/>
       <content:encoded><![CDATA[<p><img src="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/blog_hero_IAO1_2784x1566.max-600x600.format-webp.webp" alt=""></p><p>Google 在 Gemini Notebook 中推出沉浸式音訊總覽。可用音樂、音效和人聲自訂你的音訊。今天就試試看。</p>]]></content:encoded>
+    </item>
+    <item>
+      <title>在 Google Vids 中使用 AI 影片生成功能至 1 月 31 日可產生更多影片</title>
+      <link>https://blog.google/products-and-platforms/products/workspace/vids-25-videos-offer/</link>
+      <guid isPermaLink="false">https://blog.google/products-and-platforms/products/workspace/vids-25-videos-offer/</guid>
+      <pubDate>Wed, 16 Dec 2026 17:00:00 GMT</pubDate>
+      <source url="https://blog.google/rss/">The Keyword</source>
+      <dc:creator>The Keyword</dc:creator>
+      <description>使用 Omni 和 Lyria 模型，在 1 月 31 日前於 Google Vids 中最多可免費生成 25 部 AI 影片。看看有哪些新功能，開始創作吧。</description>
+      <media:content url="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Keyword_Blog_Snippet.max-600x600.format-webp.webp" medium="image" type="image/webp" width="540" height="540"/>
+      <media:thumbnail url="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Keyword_Blog_Snippet.max-600x600.format-webp.webp"/>
+      <content:encoded><![CDATA[<p><img src="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Keyword_Blog_Snippet.max-600x600.format-webp.webp" alt=""></p><p>使用 Omni 和 Lyria 模型，在 1 月 31 日前於 Google Vids 中最多可免費生成 25 部 AI 影片。看看有哪些新功能，開始創作吧。</p>]]></content:encoded>
     </item>
     <item>
       <title>為 AI 產品提供學校與家長控制權</title>
@@ -479,18 +491,6 @@ The post Meta 的 2026 精選：Muse、AI 眼鏡，以及打造正向的 AI 未�
       <source url="https://openai.com/news/rss.xml">OpenAI News</source>
       <dc:creator>OpenAI News</dc:creator>
       <description>Hemanth Asirvatham 和 Elliott Mokski 探討，為什麼尋求建議的成本仍為人類判斷留有空間，即使有超級智慧 AI 也是如此。</description>
-    </item>
-    <item>
-      <title>Lyria 4：將音樂生成進化為共同製作</title>
-      <link>https://blog.google/innovation-and-ai/models-and-research/google-deepmind/lyria-4/</link>
-      <guid isPermaLink="false">https://blog.google/innovation-and-ai/models-and-research/google-deepmind/lyria-4/</guid>
-      <pubDate>Tue, 15 Dec 2026 18:00:00 GMT</pubDate>
-      <source url="https://blog.google/rss/">The Keyword</source>
-      <dc:creator>The Keyword</dc:creator>
-      <description>Lyria 4 是我們迄今最好的音樂模型，帶來深厚的音樂理解、錄音室等級音質，以及針對性的編輯功能，讓音樂 AI 更進一步。</description>
-      <media:content url="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/lyria_blog_thumbnail.max-600x600.format-webp.webp" medium="image" type="image/webp" width="540" height="540"/>
-      <media:thumbnail url="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/lyria_blog_thumbnail.max-600x600.format-webp.webp"/>
-      <content:encoded><![CDATA[<p><img src="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/lyria_blog_thumbnail.max-600x600.format-webp.webp" alt=""></p><p>Lyria 4 是我們迄今最好的音樂模型，帶來深厚的音樂理解、錄音室等級音質，以及針對性的編輯功能，讓音樂 AI 更進一步。</p>]]></content:encoded>
     </item>
     <item>
       <title>Apple Music 推出 Selfie Sing</title>
