@@ -5,7 +5,16 @@
     <link>https://zhis-dylan.github.io/rss-t/translated.xml</link>
     <description>多來源 RSS 的繁體中文（台灣）翻譯</description>
     <language>zh-TW</language>
-    <lastBuildDate>Tue, 22 Dec 2026 14:20:28 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 14:35:38 GMT</lastBuildDate>
+    <item>
+      <title>為 AI 代理帶來即時安全監督</title>
+      <link>https://blog.google/innovation-and-ai/models-and-research/google-deepmind/security-oversight-ai-agents/</link>
+      <guid isPermaLink="false">https://blog.google/innovation-and-ai/models-and-research/google-deepmind/security-oversight-ai-agents/</guid>
+      <pubDate>Tue, 22 Dec 2026 14:30:00 GMT</pubDate>
+      <source url="https://blog.google/rss/">The Keyword</source>
+      <dc:creator>The Keyword</dc:creator>
+      <description>Google DeepMind 打造了一個安全監督代理，在 Gemini 上將提示注入減少了將近 3 倍。詳情請閱讀完整文章。</description>
+    </item>
     <item>
       <title>Muse Network：連結你的 Muse，和大家一起完成更多事情</title>
       <link>https://about.fb.com/news/2026/12/muse-network-connect-your-muses-and-get-more-done-together/</link>
@@ -348,18 +357,6 @@ The post Meta 的 2026 精選：Muse、AI 眼鏡，以及打造正向的 AI 未�
       <content:encoded><![CDATA[<p><img src="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/FINAL__2_-__A__BLOG-IMG__Embedd.max-600x600.format-webp.webp" alt=""></p><p>使用用於生醫領域的 EmbeddingGemma，在文字、圖片與單細胞資料之間打造私有的多模態搜尋與分類。</p>]]></content:encoded>
     </item>
     <item>
-      <title>透過 Gemini Notebook 中的沉浸式音訊總覽，讓學習更有吸引力。</title>
-      <link>https://blog.google/innovation-and-ai/products/gemini-notebook/immersive-audio-overviews-gemini-notebook/</link>
-      <guid isPermaLink="false">https://blog.google/innovation-and-ai/products/gemini-notebook/immersive-audio-overviews-gemini-notebook/</guid>
-      <pubDate>Wed, 16 Dec 2026 17:00:00 GMT</pubDate>
-      <source url="https://blog.google/rss/">The Keyword</source>
-      <dc:creator>The Keyword</dc:creator>
-      <description>Google 在 Gemini Notebook 中推出沉浸式音訊總覽。可用音樂、音效和人聲自訂你的音訊。今天就試試看。</description>
-      <media:content url="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/blog_hero_IAO1_2784x1566.max-600x600.format-webp.webp" medium="image" type="image/webp" width="540" height="540"/>
-      <media:thumbnail url="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/blog_hero_IAO1_2784x1566.max-600x600.format-webp.webp"/>
-      <content:encoded><![CDATA[<p><img src="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/blog_hero_IAO1_2784x1566.max-600x600.format-webp.webp" alt=""></p><p>Google 在 Gemini Notebook 中推出沉浸式音訊總覽。可用音樂、音效和人聲自訂你的音訊。今天就試試看。</p>]]></content:encoded>
-    </item>
-    <item>
       <title>在 Google Vids 中使用 AI 影片生成功能至 1 月 31 日可產生更多影片</title>
       <link>https://blog.google/products-and-platforms/products/workspace/vids-25-videos-offer/</link>
       <guid isPermaLink="false">https://blog.google/products-and-platforms/products/workspace/vids-25-videos-offer/</guid>
@@ -370,6 +367,18 @@ The post Meta 的 2026 精選：Muse、AI 眼鏡，以及打造正向的 AI 未�
       <media:content url="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Keyword_Blog_Snippet.max-600x600.format-webp.webp" medium="image" type="image/webp" width="540" height="540"/>
       <media:thumbnail url="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Keyword_Blog_Snippet.max-600x600.format-webp.webp"/>
       <content:encoded><![CDATA[<p><img src="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Keyword_Blog_Snippet.max-600x600.format-webp.webp" alt=""></p><p>使用 Omni 和 Lyria 模型，在 1 月 31 日前於 Google Vids 中最多可免費生成 25 部 AI 影片。看看有哪些新功能，開始創作吧。</p>]]></content:encoded>
+    </item>
+    <item>
+      <title>透過 Gemini Notebook 中的沉浸式音訊總覽，讓學習更有吸引力。</title>
+      <link>https://blog.google/innovation-and-ai/products/gemini-notebook/immersive-audio-overviews-gemini-notebook/</link>
+      <guid isPermaLink="false">https://blog.google/innovation-and-ai/products/gemini-notebook/immersive-audio-overviews-gemini-notebook/</guid>
+      <pubDate>Wed, 16 Dec 2026 17:00:00 GMT</pubDate>
+      <source url="https://blog.google/rss/">The Keyword</source>
+      <dc:creator>The Keyword</dc:creator>
+      <description>Google 在 Gemini Notebook 中推出沉浸式音訊總覽。可用音樂、音效和人聲自訂你的音訊。今天就試試看。</description>
+      <media:content url="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/blog_hero_IAO1_2784x1566.max-600x600.format-webp.webp" medium="image" type="image/webp" width="540" height="540"/>
+      <media:thumbnail url="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/blog_hero_IAO1_2784x1566.max-600x600.format-webp.webp"/>
+      <content:encoded><![CDATA[<p><img src="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/blog_hero_IAO1_2784x1566.max-600x600.format-webp.webp" alt=""></p><p>Google 在 Gemini Notebook 中推出沉浸式音訊總覽。可用音樂、音效和人聲自訂你的音訊。今天就試試看。</p>]]></content:encoded>
     </item>
     <item>
       <title>為 AI 產品提供學校與家長控制權</title>
@@ -400,18 +409,6 @@ The post Meta 的 2026 精選：Muse、AI 眼鏡，以及打造正向的 AI 未�
       <source url="https://www.apple.com/newsroom/rss-feed.rss">Apple Newsroom</source>
       <dc:creator>Apple Newsroom</dc:creator>
       <description>Micron Technology, Inc. 與 Apple 今日宣布一系列策略性協議，擴大雙方長期的合作夥伴關係。</description>
-    </item>
-    <item>
-      <title>透過 12 月的 Google Marketing Platform 釋出，在 2027 年創造更多 ROI</title>
-      <link>https://blog.google/products/marketingplatform/360/google-marketing-platform-drop-december-2026/</link>
-      <guid isPermaLink="false">https://blog.google/products/marketingplatform/360/google-marketing-platform-drop-december-2026/</guid>
-      <pubDate>Wed, 16 Dec 2026 14:00:00 GMT</pubDate>
-      <source url="https://blog.google/rss/">The Keyword</source>
-      <dc:creator>The Keyword</dc:creator>
-      <description>透過 2026 年的 Google Marketing Platform 新功能提升廣告活動 ROI，包括 Commerce Media Suite 和 Gemini 工具。看看有哪些新內容。</description>
-      <media:content url="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/0118-GMPWrapped_16x9-Frame01.max-600x600.format-webp.webp" medium="image" type="image/webp" width="540" height="540"/>
-      <media:thumbnail url="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/0118-GMPWrapped_16x9-Frame01.max-600x600.format-webp.webp"/>
-      <content:encoded><![CDATA[<p><img src="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/0118-GMPWrapped_16x9-Frame01.max-600x600.format-webp.webp" alt=""></p><p>透過 2026 年的 Google Marketing Platform 新功能提升廣告活動 ROI，包括 Commerce Media Suite 和 Gemini 工具。看看有哪些新內容。</p>]]></content:encoded>
     </item>
     <item>
       <title>Apple Home 系列今日起開放購買</title>
