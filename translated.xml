@@ -5,7 +5,19 @@
     <link>https://zhis-dylan.github.io/rss-t/translated.xml</link>
     <description>多來源 RSS 的繁體中文（台灣）翻譯</description>
     <language>zh-TW</language>
-    <lastBuildDate>Tue, 22 Dec 2026 15:51:12 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 16:06:21 GMT</lastBuildDate>
+    <item>
+      <title>GM 正以 Google Cloud 和 Gemini 打造全新車載 OnStar 助理</title>
+      <link>https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/gm-onstar-gemini-cadillac-lyriq/</link>
+      <guid isPermaLink="false">https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/gm-onstar-gemini-cadillac-lyriq/</guid>
+      <pubDate>Tue, 22 Dec 2026 16:00:00 GMT</pubDate>
+      <source url="https://blog.google/rss/">The Keyword</source>
+      <dc:creator>The Keyword</dc:creator>
+      <description>GM 正以 Google Cloud 和 Gemini 打造全新的 OnStar AI 助理，為更聰明、具情境感知能力的車輛控制提供支援。了解詳情。</description>
+      <media:content url="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/resized2_OSAI_LYRIQ-HERO_2.max-600x600.format-webp.webp" medium="image" type="image/webp" width="540" height="540"/>
+      <media:thumbnail url="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/resized2_OSAI_LYRIQ-HERO_2.max-600x600.format-webp.webp"/>
+      <content:encoded><![CDATA[<p><img src="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/resized2_OSAI_LYRIQ-HERO_2.max-600x600.format-webp.webp" alt=""></p><p>GM 正以 Google Cloud 和 Gemini 打造全新的 OnStar AI 助理，為更聰明、具情境感知能力的車輛控制提供支援。了解詳情。</p>]]></content:encoded>
+    </item>
     <item>
       <title>為 AI 代理帶來即時安全監督</title>
       <link>https://blog.google/innovation-and-ai/models-and-research/google-deepmind/security-oversight-ai-agents/</link>
@@ -400,18 +412,6 @@ The post Meta 的 2026 精選：Muse、AI 眼鏡，以及打造正向的 AI 未�
       <source url="https://blog.google/rss/">The Keyword</source>
       <dc:creator>The Keyword</dc:creator>
       <description>我們已清楚聽到來自教育工作者、家長和政策制定者的聲音：學校與家庭希望能更有效地掌控學生使用的 AI 產品。</description>
-    </item>
-    <item>
-      <title>運用 Gemini Titanium 推進前沿資安防禦</title>
-      <link>https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/</link>
-      <guid isPermaLink="false">https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/</guid>
-      <pubDate>Wed, 16 Dec 2026 16:00:00 GMT</pubDate>
-      <source url="https://blog.google/rss/">The Keyword</source>
-      <dc:creator>The Keyword</dc:creator>
-      <description>Gemini Titanium 是我們的前沿資安模型，具備最先進的資安防禦效能。</description>
-      <media:content url="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/gemini-titanium__blog-cover__16.max-600x600.format-webp.webp" medium="image" type="image/webp" width="540" height="540"/>
-      <media:thumbnail url="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/gemini-titanium__blog-cover__16.max-600x600.format-webp.webp"/>
-      <content:encoded><![CDATA[<p><img src="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/gemini-titanium__blog-cover__16.max-600x600.format-webp.webp" alt=""></p><p>Gemini Titanium 是我們的前沿資安模型，具備最先進的資安防禦效能。</p>]]></content:encoded>
     </item>
     <item>
       <title>Micron 與 Apple 擴大採用美國製造記憶體的合作夥伴關係</title>
