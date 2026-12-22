@@ -5,7 +5,19 @@
     <link>https://zhis-dylan.github.io/rss-t/translated.xml</link>
     <description>多來源 RSS 的繁體中文（台灣）翻譯</description>
     <language>zh-TW</language>
-    <lastBuildDate>Tue, 22 Dec 2026 19:22:47 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 19:38:00 GMT</lastBuildDate>
+    <item>
+      <title>我們如何讓 Gemini 重返前沿</title>
+      <link>https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-post-training-qa-melvin-johnson/</link>
+      <guid isPermaLink="false">https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-post-training-qa-melvin-johnson/</guid>
+      <pubDate>Tue, 22 Dec 2026 19:20:00 GMT</pubDate>
+      <source url="https://blog.google/rss/">The Keyword</source>
+      <dc:creator>The Keyword</dc:creator>
+      <description>Melvin Johnson 分享他的團隊如何重建 Gemini 的後訓練流程、打造安全的代理，並與 10 萬名 Google 工程師每天進行測試。</description>
+      <media:content url="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Thought_Leadership_Roundtable_O.max-600x600.format-webp.webp" medium="image" type="image/webp" width="540" height="540"/>
+      <media:thumbnail url="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Thought_Leadership_Roundtable_O.max-600x600.format-webp.webp"/>
+      <content:encoded><![CDATA[<p><img src="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Thought_Leadership_Roundtable_O.max-600x600.format-webp.webp" alt=""></p><p>Melvin Johnson 分享他的團隊如何重建 Gemini 的後訓練流程、打造安全的代理，並與 10 萬名 Google 工程師每天進行測試。</p>]]></content:encoded>
+    </item>
     <item>
       <title>全新的 ChatGPT 金融服務版搭載 GPT-6.3 Astra 後更聰明了</title>
       <link>https://openai.com/index/chatgpt-financial-services-updates</link>
@@ -38,6 +50,15 @@
       <media:content url="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/real_time_security_oversight_as.max-600x600.format-webp.webp" medium="image" type="image/webp" width="540" height="540"/>
       <media:thumbnail url="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/real_time_security_oversight_as.max-600x600.format-webp.webp"/>
       <content:encoded><![CDATA[<p><img src="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/real_time_security_oversight_as.max-600x600.format-webp.webp" alt=""></p><p>Google DeepMind 打造了一個安全監督代理，在 Gemini 上將提示注入減少了將近 3 倍。詳情請閱讀完整文章。</p>]]></content:encoded>
+    </item>
+    <item>
+      <title>OpenAI 對安全案例做法的更新</title>
+      <link>https://openai.com/index/openai-safety-cases-update</link>
+      <guid isPermaLink="false">https://openai.com/index/openai-safety-cases-update</guid>
+      <pubDate>Tue, 22 Dec 2026 12:00:00 GMT</pubDate>
+      <source url="https://openai.com/news/rss.xml">OpenAI News</source>
+      <dc:creator>OpenAI News</dc:creator>
+      <description>OpenAI 使用安全案例來決定何時開始或暫停訓練作業。我們說明團隊如何評估對齊、封存與監控。</description>
     </item>
     <item>
       <title>在加拿大開設 OpenAI 辦公室</title>
@@ -113,15 +134,6 @@
       <description>OpenAI 使用 GPT-Ada 在兩週內打造了兩款遊戲。我們與電影製作人一起改編了 CRITTERZ，並從零開始打造了 Bite Size Town。</description>
     </item>
     <item>
-      <title>介紹 GPT‑6.2 Cyber 與 Daybreak 中的 cyber-critical 模型</title>
-      <link>https://openai.com/index/introducing-gpt-6-2-cyber</link>
-      <guid isPermaLink="false">https://openai.com/index/introducing-gpt-6-2-cyber</guid>
-      <pubDate>Mon, 21 Dec 2026 00:00:00 GMT</pubDate>
-      <source url="https://openai.com/news/rss.xml">OpenAI News</source>
-      <dc:creator>OpenAI News</dc:creator>
-      <description>認識 GPT-6.2 Cyber，OpenAI 最新的資安模型，適用於漏洞研究與二進位逆向工程，並可透過 Daybreak Red 取得早期存取權限。</description>
-    </item>
-    <item>
       <title>Hebbia 使用 GPT-6.3 以少 40% 的步驟得到正確答案</title>
       <link>https://openai.com/business/customer-stories/hebbia-gpt-6-3-astra</link>
       <guid isPermaLink="false">https://openai.com/business/customer-stories/hebbia-gpt-6-3-astra</guid>
@@ -129,6 +141,15 @@
       <source url="https://openai.com/news/rss.xml">OpenAI News</source>
       <dc:creator>OpenAI News</dc:creator>
       <description>透過 GPT-6.3 Astra，Hebbia 幫助交易團隊減少花在拼湊數字上的時間，把更多時間用在衡量這些數字的意義。</description>
+    </item>
+    <item>
+      <title>介紹 GPT‑6.2 Cyber 與 Daybreak 中的 cyber-critical 模型</title>
+      <link>https://openai.com/index/introducing-gpt-6-2-cyber</link>
+      <guid isPermaLink="false">https://openai.com/index/introducing-gpt-6-2-cyber</guid>
+      <pubDate>Mon, 21 Dec 2026 00:00:00 GMT</pubDate>
+      <source url="https://openai.com/news/rss.xml">OpenAI News</source>
+      <dc:creator>OpenAI News</dc:creator>
+      <description>認識 GPT-6.2 Cyber，OpenAI 最新的資安模型，適用於漏洞研究與二進位逆向工程，並可透過 Daybreak Red 取得早期存取權限。</description>
     </item>
     <item>
       <title>Meta 的 2026 精選：Muse、AI 眼鏡，以及打造正向的 AI 未來</title>
@@ -195,6 +216,15 @@ The post Meta 的 2026 精選：Muse、AI 眼鏡，以及打造正向的 AI 未�
       <description>GPT-Live-1.2 將全雙工影片帶進 ChatGPT 和 OpenAI API。它能在聆聽並即時回應你的同時，看見你分享的內容。</description>
     </item>
     <item>
+      <title>從更好的模型到更快的推論，使用 Etched</title>
+      <link>https://openai.com/index/faster-inference-with-etched</link>
+      <guid isPermaLink="false">https://openai.com/index/faster-inference-with-etched</guid>
+      <pubDate>Fri, 18 Dec 2026 00:00:00 GMT</pubDate>
+      <source url="https://openai.com/news/rss.xml">OpenAI News</source>
+      <dc:creator>OpenAI News</dc:creator>
+      <description>OpenAI 模型在 Etched 晶片上的推論加速了。在 28 小時內，他們建構並最佳化了一個 Kimi-K3 核心，達到其估計效能上限的 97%。</description>
+    </item>
+    <item>
       <title>超越你預算的行銷</title>
       <link>https://openai.com/index/market-beyond-your-means</link>
       <guid isPermaLink="false">https://openai.com/index/market-beyond-your-means</guid>
@@ -220,15 +250,6 @@ The post Meta 的 2026 精選：Muse、AI 眼鏡，以及打造正向的 AI 未�
       <source url="https://openai.com/news/rss.xml">OpenAI News</source>
       <dc:creator>OpenAI News</dc:creator>
       <description>與 GPT-5.5 相比，GPT-5.6 可加快審查速度並減少 token 使用，而 GPT-6 則使使用者採納的 bug 發現比例提高 20%。</description>
-    </item>
-    <item>
-      <title>從更好的模型到更快的推論，使用 Etched</title>
-      <link>https://openai.com/index/faster-inference-with-etched</link>
-      <guid isPermaLink="false">https://openai.com/index/faster-inference-with-etched</guid>
-      <pubDate>Fri, 18 Dec 2026 00:00:00 GMT</pubDate>
-      <source url="https://openai.com/news/rss.xml">OpenAI News</source>
-      <dc:creator>OpenAI News</dc:creator>
-      <description>OpenAI 模型在 Etched 晶片上的推論加速了。在 28 小時內，他們建構並最佳化了一個 Kimi-K3 核心，達到其估計效能上限的 97%。</description>
     </item>
     <item>
       <title>全球選後報告</title>
@@ -342,18 +363,6 @@ The post Meta 的 2026 精選：Muse、AI 眼鏡，以及打造正向的 AI 未�
       <description>了解 PerfectTed 如何運用 ChatGPT、Codex 和 OpenAI API 來釋放創意、自動化工作流程，並賦能團隊以擴展全球抹茶品牌。</description>
     </item>
     <item>
-      <title>以 Gemini Live 1 與 Gemini Live Duplex 1 推進自然對話的前沿</title>
-      <link>https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/</link>
-      <guid isPermaLink="false">https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/</guid>
-      <pubDate>Wed, 16 Dec 2026 20:00:00 GMT</pubDate>
-      <source url="https://blog.google/rss/">The Keyword</source>
-      <dc:creator>The Keyword</dc:creator>
-      <description>今天，我們宣布 Gemini Live 1 和 Gemini Live Duplex 1，進一步推進自然、即時音訊與視訊對話的前沿。</description>
-      <media:content url="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/gemini-live-duplex-1-and-gemini.max-600x600.format-webp_jw3bj7r.webp" medium="image" type="image/webp" width="540" height="540"/>
-      <media:thumbnail url="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/gemini-live-duplex-1-and-gemini.max-600x600.format-webp_jw3bj7r.webp"/>
-      <content:encoded><![CDATA[<p><img src="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/gemini-live-duplex-1-and-gemini.max-600x600.format-webp_jw3bj7r.webp" alt=""></p><p>今天，我們宣布 Gemini Live 1 和 Gemini Live Duplex 1，進一步推進自然、即時音訊與視訊對話的前沿。</p>]]></content:encoded>
-    </item>
-    <item>
       <title>在你的 Google Ads 廣告活動中平衡潛在客戶量與潛在客戶品質。</title>
       <link>https://blog.google/products/ads-commerce/ads-decoded-podcast-lead-gen/</link>
       <guid isPermaLink="false">https://blog.google/products/ads-commerce/ads-decoded-podcast-lead-gen/</guid>
@@ -364,6 +373,18 @@ The post Meta 的 2026 精選：Muse、AI 眼鏡，以及打造正向的 AI 未�
       <media:content url="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/AdsDecoded-s2e9-Thumbnail-socia.max-600x600.format-webp.webp" medium="image" type="image/webp" width="540" height="540"/>
       <media:thumbnail url="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/AdsDecoded-s2e9-Thumbnail-socia.max-600x600.format-webp.webp"/>
       <content:encoded><![CDATA[<p><img src="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/AdsDecoded-s2e9-Thumbnail-socia.max-600x600.format-webp.webp" alt=""></p><p>在這一集 Ads Decoded 中，我們討論潛在客戶開發，包括如何平衡潛在客戶品質與潛在客戶量。</p>]]></content:encoded>
+    </item>
+    <item>
+      <title>以 Gemini Live 1 與 Gemini Live Duplex 1 推進自然對話的前沿</title>
+      <link>https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/</link>
+      <guid isPermaLink="false">https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/</guid>
+      <pubDate>Wed, 16 Dec 2026 20:00:00 GMT</pubDate>
+      <source url="https://blog.google/rss/">The Keyword</source>
+      <dc:creator>The Keyword</dc:creator>
+      <description>今天，我們宣布 Gemini Live 1 和 Gemini Live Duplex 1，進一步推進自然、即時音訊與視訊對話的前沿。</description>
+      <media:content url="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/gemini-live-duplex-1-and-gemini.max-600x600.format-webp_jw3bj7r.webp" medium="image" type="image/webp" width="540" height="540"/>
+      <media:thumbnail url="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/gemini-live-duplex-1-and-gemini.max-600x600.format-webp_jw3bj7r.webp"/>
+      <content:encoded><![CDATA[<p><img src="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/gemini-live-duplex-1-and-gemini.max-600x600.format-webp_jw3bj7r.webp" alt=""></p><p>今天，我們宣布 Gemini Live 1 和 Gemini Live Duplex 1，進一步推進自然、即時音訊與視訊對話的前沿。</p>]]></content:encoded>
     </item>
     <item>
       <title>我們如何協助社區與公共衛生團隊強化疫情韌性。</title>
@@ -390,18 +411,6 @@ The post Meta 的 2026 精選：Muse、AI 眼鏡，以及打造正向的 AI 未�
       <content:encoded><![CDATA[<p><img src="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/FINAL__2_-__A__BLOG-IMG__Embedd.max-600x600.format-webp.webp" alt=""></p><p>使用用於生醫領域的 EmbeddingGemma，在文字、圖片與單細胞資料之間打造私有的多模態搜尋與分類。</p>]]></content:encoded>
     </item>
     <item>
-      <title>在 Google Vids 中使用 AI 影片生成功能至 1 月 31 日可產生更多影片</title>
-      <link>https://blog.google/products-and-platforms/products/workspace/vids-25-videos-offer/</link>
-      <guid isPermaLink="false">https://blog.google/products-and-platforms/products/workspace/vids-25-videos-offer/</guid>
-      <pubDate>Wed, 16 Dec 2026 17:00:00 GMT</pubDate>
-      <source url="https://blog.google/rss/">The Keyword</source>
-      <dc:creator>The Keyword</dc:creator>
-      <description>使用 Omni 和 Lyria 模型，在 1 月 31 日前於 Google Vids 中最多可免費生成 25 部 AI 影片。看看有哪些新功能，開始創作吧。</description>
-      <media:content url="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Keyword_Blog_Snippet.max-600x600.format-webp.webp" medium="image" type="image/webp" width="540" height="540"/>
-      <media:thumbnail url="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Keyword_Blog_Snippet.max-600x600.format-webp.webp"/>
-      <content:encoded><![CDATA[<p><img src="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Keyword_Blog_Snippet.max-600x600.format-webp.webp" alt=""></p><p>使用 Omni 和 Lyria 模型，在 1 月 31 日前於 Google Vids 中最多可免費生成 25 部 AI 影片。看看有哪些新功能，開始創作吧。</p>]]></content:encoded>
-    </item>
-    <item>
       <title>透過 Gemini Notebook 中的沉浸式音訊總覽，讓學習更有吸引力。</title>
       <link>https://blog.google/innovation-and-ai/products/gemini-notebook/immersive-audio-overviews-gemini-notebook/</link>
       <guid isPermaLink="false">https://blog.google/innovation-and-ai/products/gemini-notebook/immersive-audio-overviews-gemini-notebook/</guid>
@@ -414,13 +423,16 @@ The post Meta 的 2026 精選：Muse、AI 眼鏡，以及打造正向的 AI 未�
       <content:encoded><![CDATA[<p><img src="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/blog_hero_IAO1_2784x1566.max-600x600.format-webp.webp" alt=""></p><p>Google 在 Gemini Notebook 中推出沉浸式音訊總覽。可用音樂、音效和人聲自訂你的音訊。今天就試試看。</p>]]></content:encoded>
     </item>
     <item>
-      <title>為 AI 產品提供學校與家長控制權</title>
-      <link>https://blog.google/products-and-platforms/products/education/ai-products-controls/</link>
-      <guid isPermaLink="false">https://blog.google/products-and-platforms/products/education/ai-products-controls/</guid>
-      <pubDate>Wed, 16 Dec 2026 16:16:00 GMT</pubDate>
+      <title>在 Google Vids 中使用 AI 影片生成功能至 1 月 31 日可產生更多影片</title>
+      <link>https://blog.google/products-and-platforms/products/workspace/vids-25-videos-offer/</link>
+      <guid isPermaLink="false">https://blog.google/products-and-platforms/products/workspace/vids-25-videos-offer/</guid>
+      <pubDate>Wed, 16 Dec 2026 17:00:00 GMT</pubDate>
       <source url="https://blog.google/rss/">The Keyword</source>
       <dc:creator>The Keyword</dc:creator>
-      <description>我們已清楚聽到來自教育工作者、家長和政策制定者的聲音：學校與家庭希望能更有效地掌控學生使用的 AI 產品。</description>
+      <description>使用 Omni 和 Lyria 模型，在 1 月 31 日前於 Google Vids 中最多可免費生成 25 部 AI 影片。看看有哪些新功能，開始創作吧。</description>
+      <media:content url="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Keyword_Blog_Snippet.max-600x600.format-webp.webp" medium="image" type="image/webp" width="540" height="540"/>
+      <media:thumbnail url="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Keyword_Blog_Snippet.max-600x600.format-webp.webp"/>
+      <content:encoded><![CDATA[<p><img src="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Keyword_Blog_Snippet.max-600x600.format-webp.webp" alt=""></p><p>使用 Omni 和 Lyria 模型，在 1 月 31 日前於 Google Vids 中最多可免費生成 25 部 AI 影片。看看有哪些新功能，開始創作吧。</p>]]></content:encoded>
     </item>
     <item>
       <title>Micron 與 Apple 擴大採用美國製造記憶體的合作夥伴關係</title>
@@ -663,15 +675,6 @@ The post Meta 的 2026 精選：Muse、AI 眼鏡，以及打造正向的 AI 未�
       <description>OpenAI 說明它打算如何讓 AI 研究仍由人類主導，以及為什麼它不會追求完全的遞迴式自我改進。</description>
     </item>
     <item>
-      <title>MIXI 各團隊如何運用 Codex 開發軟體</title>
-      <link>https://openai.com/business/customer-stories/mixi-codex</link>
-      <guid isPermaLink="false">https://openai.com/business/customer-stories/mixi-codex</guid>
-      <pubDate>Mon, 14 Dec 2026 00:00:00 GMT</pubDate>
-      <source url="https://openai.com/news/rss.xml">OpenAI News</source>
-      <dc:creator>OpenAI News</dc:creator>
-      <description>MIXI 使用 Codex 來測試手機遊戲，並在各團隊之間打造工具。一位從未寫過程式的員工，花了大約一週就把機器人連接到感測器，進行試驗。</description>
-    </item>
-    <item>
       <title>在 CodeRabbit，設計師用 Codex 把想法變成軟體</title>
       <link>https://openai.com/business/customer-stories/coderabbit-design-production-codex</link>
       <guid isPermaLink="false">https://openai.com/business/customer-stories/coderabbit-design-production-codex</guid>
@@ -688,6 +691,15 @@ The post Meta 的 2026 精選：Muse、AI 眼鏡，以及打造正向的 AI 未�
       <source url="https://openai.com/news/rss.xml">OpenAI News</source>
       <dc:creator>OpenAI News</dc:creator>
       <description>Ollive AI 正在打造 AI 責任保險層，使用 Decisions API 標記潛在違規，並以 Codex 測試修正。</description>
+    </item>
+    <item>
+      <title>MIXI 各團隊如何運用 Codex 開發軟體</title>
+      <link>https://openai.com/business/customer-stories/mixi-codex</link>
+      <guid isPermaLink="false">https://openai.com/business/customer-stories/mixi-codex</guid>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 GMT</pubDate>
+      <source url="https://openai.com/news/rss.xml">OpenAI News</source>
+      <dc:creator>OpenAI News</dc:creator>
+      <description>MIXI 使用 Codex 來測試手機遊戲，並在各團隊之間打造工具。一位從未寫過程式的員工，花了大約一週就把機器人連接到感測器，進行試驗。</description>
     </item>
     <item>
       <title>介紹 GPT‑6.3 Astra</title>
@@ -1296,15 +1308,6 @@ The post Meta 的 2026 精選：Muse、AI 眼鏡，以及打造正向的 AI 未�
       <description>看看兩位業餘天文學家如何使用 Codex 和 Astra，在 NASA 的 Kepler 與 TESS 太空望遠鏡公開資料中找出潛在的系外行星。</description>
     </item>
     <item>
-      <title>Clay 幫助銷售團隊運用 Codex 和 ChatGPT 拿下訂單</title>
-      <link>https://openai.com/business/customer-stories/clay-plugins-openai</link>
-      <guid isPermaLink="false">https://openai.com/business/customer-stories/clay-plugins-openai</guid>
-      <pubDate>Tue, 24 Nov 2026 00:00:00 GMT</pubDate>
-      <source url="https://openai.com/news/rss.xml">OpenAI News</source>
-      <dc:creator>OpenAI News</dc:creator>
-      <description>ChatGPT 和 Codex 整合協助 Clay 的使用者研究交易，並將資料轉化為 go-to-market 策略，由 GPT-6 模型負責推理。</description>
-    </item>
-    <item>
       <title>Intentful 如何運用 dots，騰出更多時間投入成長</title>
       <link>https://openai.com/business/customer-stories/intentful-dots</link>
       <guid isPermaLink="false">https://openai.com/business/customer-stories/intentful-dots</guid>
@@ -1321,6 +1324,15 @@ The post Meta 的 2026 精選：Muse、AI 眼鏡，以及打造正向的 AI 未�
       <source url="https://openai.com/news/rss.xml">OpenAI News</source>
       <dc:creator>OpenAI News</dc:creator>
       <description/>
+    </item>
+    <item>
+      <title>Clay 幫助銷售團隊運用 Codex 和 ChatGPT 拿下訂單</title>
+      <link>https://openai.com/business/customer-stories/clay-plugins-openai</link>
+      <guid isPermaLink="false">https://openai.com/business/customer-stories/clay-plugins-openai</guid>
+      <pubDate>Tue, 24 Nov 2026 00:00:00 GMT</pubDate>
+      <source url="https://openai.com/news/rss.xml">OpenAI News</source>
+      <dc:creator>OpenAI News</dc:creator>
+      <description>ChatGPT 和 Codex 整合協助 Clay 的使用者研究交易，並將資料轉化為 go-to-market 策略，由 GPT-6 模型負責推理。</description>
     </item>
     <item>
       <title>OpenAI 與 Cisco 介紹 Shirudo</title>
@@ -1404,15 +1416,6 @@ The post Meta 的 2026 精選：Muse、AI 眼鏡，以及打造正向的 AI 未�
       <description>了解 OpenAI 如何打造 Performance Factory，這是一套由 Codex 驅動的工作流程系統，能找出並修正效能問題，協助維持 ChatGPT 的速度。</description>
     </item>
     <item>
-      <title>開始使用 Daybreak Blue</title>
-      <link>https://openai.com/business/learn/daybreak-blue-onboarding-demo</link>
-      <guid isPermaLink="false">https://openai.com/business/learn/daybreak-blue-onboarding-demo</guid>
-      <pubDate>Thu, 19 Nov 2026 00:00:00 GMT</pubDate>
-      <source url="https://openai.com/news/rss.xml">OpenAI News</source>
-      <dc:creator>OpenAI News</dc:creator>
-      <description>觀看 Daybreak Blue 的入門導覽，深入了解設定體驗以及如何開始使用。</description>
-    </item>
-    <item>
       <title>探索 Codex 安全外掛</title>
       <link>https://openai.com/business/learn/codex-security-plugin-demo</link>
       <guid isPermaLink="false">https://openai.com/business/learn/codex-security-plugin-demo</guid>
@@ -1429,6 +1432,15 @@ The post Meta 的 2026 精選：Muse、AI 眼鏡，以及打造正向的 AI 未�
       <source url="https://openai.com/news/rss.xml">OpenAI News</source>
       <dc:creator>OpenAI News</dc:creator>
       <description>觀看 PR 掃描的導覽，看看簡報者如何在 pull request 工作流程中檢視掃描結果。</description>
+    </item>
+    <item>
+      <title>開始使用 Daybreak Blue</title>
+      <link>https://openai.com/business/learn/daybreak-blue-onboarding-demo</link>
+      <guid isPermaLink="false">https://openai.com/business/learn/daybreak-blue-onboarding-demo</guid>
+      <pubDate>Thu, 19 Nov 2026 00:00:00 GMT</pubDate>
+      <source url="https://openai.com/news/rss.xml">OpenAI News</source>
+      <dc:creator>OpenAI News</dc:creator>
+      <description>觀看 Daybreak Blue 的入門導覽，深入了解設定體驗以及如何開始使用。</description>
     </item>
     <item>
       <title>部署 Daybreak Red</title>
@@ -1449,15 +1461,6 @@ The post Meta 的 2026 精選：Muse、AI 眼鏡，以及打造正向的 AI 未�
       <description>Apple 公布 2026 App Store Awards 的入圍名單，表揚來自世界各地的 45 位開發者，肯定他們推出的優秀 App 與遊戲。</description>
     </item>
     <item>
-      <title>研究加速：崎嶇的前沿</title>
-      <link>https://openai.com/index/research-acceleration-jagged-frontier</link>
-      <guid isPermaLink="false">https://openai.com/index/research-acceleration-jagged-frontier</guid>
-      <pubDate>Wed, 18 Nov 2026 08:00:00 GMT</pubDate>
-      <source url="https://openai.com/news/rss.xml">OpenAI News</source>
-      <dc:creator>OpenAI News</dc:creator>
-      <description>OpenAI 衡量程式編碼代理如何加速 AI 研究、它們的表現在哪些地方仍然不均，以及這對遞迴式自我改進意味著什麼。</description>
-    </item>
-    <item>
       <title>住友生命的領導者如何協助團隊採用 ChatGPT Enterprise</title>
       <link>https://openai.com/business/customer-stories/sumitomo-life</link>
       <guid isPermaLink="false">https://openai.com/business/customer-stories/sumitomo-life</guid>
@@ -1465,6 +1468,15 @@ The post Meta 的 2026 精選：Muse、AI 眼鏡，以及打造正向的 AI 未�
       <source url="https://openai.com/news/rss.xml">OpenAI News</source>
       <dc:creator>OpenAI News</dc:creator>
       <description>住友生命使用 ChatGPT Enterprise 來研究保險公司、準備提案，以及為投資分析起草程式碼。高層的早期使用有助於推動採用。</description>
+    </item>
+    <item>
+      <title>研究加速：崎嶇的前沿</title>
+      <link>https://openai.com/index/research-acceleration-jagged-frontier</link>
+      <guid isPermaLink="false">https://openai.com/index/research-acceleration-jagged-frontier</guid>
+      <pubDate>Wed, 18 Nov 2026 08:00:00 GMT</pubDate>
+      <source url="https://openai.com/news/rss.xml">OpenAI News</source>
+      <dc:creator>OpenAI News</dc:creator>
+      <description>OpenAI 衡量程式編碼代理如何加速 AI 研究、它們的表現在哪些地方仍然不均，以及這對遞迴式自我改進意味著什麼。</description>
     </item>
     <item>
       <title>深入了解 Codex 沙箱</title>
@@ -1865,15 +1877,6 @@ The post Meta 的 2026 精選：Muse、AI 眼鏡，以及打造正向的 AI 未�
       <source url="https://openai.com/news/rss.xml">OpenAI News</source>
       <dc:creator>OpenAI News</dc:creator>
       <description>探索標準模型的一種候選非微擾晶格定義，以及 GPT-6 Astra 如何幫助把這個想法轉化為一份詳細的證明。</description>
-    </item>
-    <item>
-      <title>我們新的科學部落格</title>
-      <link>https://openai.com/index/our-new-blog-for-science</link>
-      <guid isPermaLink="false">https://openai.com/index/our-new-blog-for-science</guid>
-      <pubDate>Sun, 15 Nov 2026 22:00:00 GMT</pubDate>
-      <source url="https://openai.com/news/rss.xml">OpenAI News</source>
-      <dc:creator>OpenAI News</dc:creator>
-      <description>OpenAI 科學部落格分享新發現、實用方法，以及研究人員運用 AI 推動科學發現的第一手經驗。</description>
     </item>
     <item>
       <title>Apple HomeView 今日上市</title>
