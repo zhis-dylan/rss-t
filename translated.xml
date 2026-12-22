@@ -5,7 +5,16 @@
     <link>https://zhis-dylan.github.io/rss-t/translated.xml</link>
     <description>多來源 RSS 的繁體中文（台灣）翻譯</description>
     <language>zh-TW</language>
-    <lastBuildDate>Tue, 22 Dec 2026 19:07:37 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 19:22:47 GMT</lastBuildDate>
+    <item>
+      <title>全新的 ChatGPT 金融服務版搭載 GPT-6.3 Astra 後更聰明了</title>
+      <link>https://openai.com/index/chatgpt-financial-services-updates</link>
+      <guid isPermaLink="false">https://openai.com/index/chatgpt-financial-services-updates</guid>
+      <pubDate>Tue, 22 Dec 2026 19:00:00 GMT</pubDate>
+      <source url="https://openai.com/news/rss.xml">OpenAI News</source>
+      <dc:creator>OpenAI News</dc:creator>
+      <description>探索全新的 ChatGPT 金融服務版，搭載 GPT-6.3 Astra：更強的金融推理能力、改良的金融搜尋、公司篩選工具，以及擴充的金融資料。</description>
+    </item>
     <item>
       <title>GM 正以 Google Cloud 和 Gemini 打造全新車載 OnStar 助理</title>
       <link>https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/gm-onstar-gemini-cadillac-lyriq/</link>
@@ -104,15 +113,6 @@
       <description>OpenAI 使用 GPT-Ada 在兩週內打造了兩款遊戲。我們與電影製作人一起改編了 CRITTERZ，並從零開始打造了 Bite Size Town。</description>
     </item>
     <item>
-      <title>Hebbia 使用 GPT-6.3 以少 40% 的步驟得到正確答案</title>
-      <link>https://openai.com/business/customer-stories/hebbia-gpt-6-3-astra</link>
-      <guid isPermaLink="false">https://openai.com/business/customer-stories/hebbia-gpt-6-3-astra</guid>
-      <pubDate>Mon, 21 Dec 2026 00:00:00 GMT</pubDate>
-      <source url="https://openai.com/news/rss.xml">OpenAI News</source>
-      <dc:creator>OpenAI News</dc:creator>
-      <description>透過 GPT-6.3 Astra，Hebbia 幫助交易團隊減少花在拼湊數字上的時間，把更多時間用在衡量這些數字的意義。</description>
-    </item>
-    <item>
       <title>介紹 GPT‑6.2 Cyber 與 Daybreak 中的 cyber-critical 模型</title>
       <link>https://openai.com/index/introducing-gpt-6-2-cyber</link>
       <guid isPermaLink="false">https://openai.com/index/introducing-gpt-6-2-cyber</guid>
@@ -120,6 +120,15 @@
       <source url="https://openai.com/news/rss.xml">OpenAI News</source>
       <dc:creator>OpenAI News</dc:creator>
       <description>認識 GPT-6.2 Cyber，OpenAI 最新的資安模型，適用於漏洞研究與二進位逆向工程，並可透過 Daybreak Red 取得早期存取權限。</description>
+    </item>
+    <item>
+      <title>Hebbia 使用 GPT-6.3 以少 40% 的步驟得到正確答案</title>
+      <link>https://openai.com/business/customer-stories/hebbia-gpt-6-3-astra</link>
+      <guid isPermaLink="false">https://openai.com/business/customer-stories/hebbia-gpt-6-3-astra</guid>
+      <pubDate>Mon, 21 Dec 2026 00:00:00 GMT</pubDate>
+      <source url="https://openai.com/news/rss.xml">OpenAI News</source>
+      <dc:creator>OpenAI News</dc:creator>
+      <description>透過 GPT-6.3 Astra，Hebbia 幫助交易團隊減少花在拼湊數字上的時間，把更多時間用在衡量這些數字的意義。</description>
     </item>
     <item>
       <title>Meta 的 2026 精選：Muse、AI 眼鏡，以及打造正向的 AI 未來</title>
@@ -186,15 +195,6 @@ The post Meta 的 2026 精選：Muse、AI 眼鏡，以及打造正向的 AI 未�
       <description>GPT-Live-1.2 將全雙工影片帶進 ChatGPT 和 OpenAI API。它能在聆聽並即時回應你的同時，看見你分享的內容。</description>
     </item>
     <item>
-      <title>一家小型財富管理公司如何運用 ChatGPT、Codex 和 dots</title>
-      <link>https://openai.com/business/customer-stories/abundance-wealth-counselors</link>
-      <guid isPermaLink="false">https://openai.com/business/customer-stories/abundance-wealth-counselors</guid>
-      <pubDate>Fri, 18 Dec 2026 00:00:00 GMT</pubDate>
-      <source url="https://openai.com/news/rss.xml">OpenAI News</source>
-      <dc:creator>OpenAI News</dc:creator>
-      <description>Abundance Wealth Counselors 運用 AI 自動化文書作業、打造客製化工具，並在問題演變成麻煩之前先行發現。</description>
-    </item>
-    <item>
       <title>超越你預算的行銷</title>
       <link>https://openai.com/index/market-beyond-your-means</link>
       <guid isPermaLink="false">https://openai.com/index/market-beyond-your-means</guid>
@@ -204,13 +204,13 @@ The post Meta 的 2026 精選：Muse、AI 眼鏡，以及打造正向的 AI 未�
       <description>使用 ChatGPT for Marketing，透過新的 Marketing 外掛程式，將客戶研究轉化為活動簡報、符合品牌調性的電子郵件、廣告和影片。</description>
     </item>
     <item>
-      <title>從更好的模型到更快的推論，使用 Etched</title>
-      <link>https://openai.com/index/faster-inference-with-etched</link>
-      <guid isPermaLink="false">https://openai.com/index/faster-inference-with-etched</guid>
+      <title>一家小型財富管理公司如何運用 ChatGPT、Codex 和 dots</title>
+      <link>https://openai.com/business/customer-stories/abundance-wealth-counselors</link>
+      <guid isPermaLink="false">https://openai.com/business/customer-stories/abundance-wealth-counselors</guid>
       <pubDate>Fri, 18 Dec 2026 00:00:00 GMT</pubDate>
       <source url="https://openai.com/news/rss.xml">OpenAI News</source>
       <dc:creator>OpenAI News</dc:creator>
-      <description>OpenAI 模型在 Etched 晶片上的推論加速了。在 28 小時內，他們建構並最佳化了一個 Kimi-K3 核心，達到其估計效能上限的 97%。</description>
+      <description>Abundance Wealth Counselors 運用 AI 自動化文書作業、打造客製化工具，並在問題演變成麻煩之前先行發現。</description>
     </item>
     <item>
       <title>Qodo 代碼審查速度快 1.5 倍，使用的 token 少 50%</title>
@@ -220,6 +220,15 @@ The post Meta 的 2026 精選：Muse、AI 眼鏡，以及打造正向的 AI 未�
       <source url="https://openai.com/news/rss.xml">OpenAI News</source>
       <dc:creator>OpenAI News</dc:creator>
       <description>與 GPT-5.5 相比，GPT-5.6 可加快審查速度並減少 token 使用，而 GPT-6 則使使用者採納的 bug 發現比例提高 20%。</description>
+    </item>
+    <item>
+      <title>從更好的模型到更快的推論，使用 Etched</title>
+      <link>https://openai.com/index/faster-inference-with-etched</link>
+      <guid isPermaLink="false">https://openai.com/index/faster-inference-with-etched</guid>
+      <pubDate>Fri, 18 Dec 2026 00:00:00 GMT</pubDate>
+      <source url="https://openai.com/news/rss.xml">OpenAI News</source>
+      <dc:creator>OpenAI News</dc:creator>
+      <description>OpenAI 模型在 Etched 晶片上的推論加速了。在 28 小時內，他們建構並最佳化了一個 Kimi-K3 核心，達到其估計效能上限的 97%。</description>
     </item>
     <item>
       <title>全球選後報告</title>
@@ -515,15 +524,6 @@ The post Meta 的 2026 精選：Muse、AI 眼鏡，以及打造正向的 AI 未�
       <description>Brex 正在應用程式安全中測試 Daybreak。其信任部門主管分享工程師在早期審查期間學到如何優先處理警示。</description>
     </item>
     <item>
-      <title>判斷泡泡</title>
-      <link>https://openai.com/index/the-judgement-bubble</link>
-      <guid isPermaLink="false">https://openai.com/index/the-judgement-bubble</guid>
-      <pubDate>Tue, 15 Dec 2026 18:00:00 GMT</pubDate>
-      <source url="https://openai.com/news/rss.xml">OpenAI News</source>
-      <dc:creator>OpenAI News</dc:creator>
-      <description>Hemanth Asirvatham 和 Elliott Mokski 探討，為什麼尋求建議的成本仍為人類判斷留有空間，即使有超級智慧 AI 也是如此。</description>
-    </item>
-    <item>
       <title>動態怪異機器程式設計</title>
       <link>https://openai.com/index/dynamic-weird-machine-programming</link>
       <guid isPermaLink="false">https://openai.com/index/dynamic-weird-machine-programming</guid>
@@ -531,6 +531,15 @@ The post Meta 的 2026 精選：Muse、AI 眼鏡，以及打造正向的 AI 未�
       <source url="https://openai.com/news/rss.xml">OpenAI News</source>
       <dc:creator>OpenAI News</dc:creator>
       <description>OpenAI 使用 GPT-6 Cyber 和動態怪異機器程式設計來評估 NGINX 的 HTTP/2 漏洞。有些缺陷的可利用性可能比先前認為的更高。</description>
+    </item>
+    <item>
+      <title>判斷泡泡</title>
+      <link>https://openai.com/index/the-judgement-bubble</link>
+      <guid isPermaLink="false">https://openai.com/index/the-judgement-bubble</guid>
+      <pubDate>Tue, 15 Dec 2026 18:00:00 GMT</pubDate>
+      <source url="https://openai.com/news/rss.xml">OpenAI News</source>
+      <dc:creator>OpenAI News</dc:creator>
+      <description>Hemanth Asirvatham 和 Elliott Mokski 探討，為什麼尋求建議的成本仍為人類判斷留有空間，即使有超級智慧 AI 也是如此。</description>
     </item>
     <item>
       <title>Apple Music 推出 Selfie Sing</title>
@@ -654,6 +663,15 @@ The post Meta 的 2026 精選：Muse、AI 眼鏡，以及打造正向的 AI 未�
       <description>OpenAI 說明它打算如何讓 AI 研究仍由人類主導，以及為什麼它不會追求完全的遞迴式自我改進。</description>
     </item>
     <item>
+      <title>MIXI 各團隊如何運用 Codex 開發軟體</title>
+      <link>https://openai.com/business/customer-stories/mixi-codex</link>
+      <guid isPermaLink="false">https://openai.com/business/customer-stories/mixi-codex</guid>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 GMT</pubDate>
+      <source url="https://openai.com/news/rss.xml">OpenAI News</source>
+      <dc:creator>OpenAI News</dc:creator>
+      <description>MIXI 使用 Codex 來測試手機遊戲，並在各團隊之間打造工具。一位從未寫過程式的員工，花了大約一週就把機器人連接到感測器，進行試驗。</description>
+    </item>
+    <item>
       <title>在 CodeRabbit，設計師用 Codex 把想法變成軟體</title>
       <link>https://openai.com/business/customer-stories/coderabbit-design-production-codex</link>
       <guid isPermaLink="false">https://openai.com/business/customer-stories/coderabbit-design-production-codex</guid>
@@ -670,15 +688,6 @@ The post Meta 的 2026 精選：Muse、AI 眼鏡，以及打造正向的 AI 未�
       <source url="https://openai.com/news/rss.xml">OpenAI News</source>
       <dc:creator>OpenAI News</dc:creator>
       <description>Ollive AI 正在打造 AI 責任保險層，使用 Decisions API 標記潛在違規，並以 Codex 測試修正。</description>
-    </item>
-    <item>
-      <title>MIXI 各團隊如何運用 Codex 開發軟體</title>
-      <link>https://openai.com/business/customer-stories/mixi-codex</link>
-      <guid isPermaLink="false">https://openai.com/business/customer-stories/mixi-codex</guid>
-      <pubDate>Mon, 14 Dec 2026 00:00:00 GMT</pubDate>
-      <source url="https://openai.com/news/rss.xml">OpenAI News</source>
-      <dc:creator>OpenAI News</dc:creator>
-      <description>MIXI 使用 Codex 來測試手機遊戲，並在各團隊之間打造工具。一位從未寫過程式的員工，花了大約一週就把機器人連接到感測器，進行試驗。</description>
     </item>
     <item>
       <title>介紹 GPT‑6.3 Astra</title>
@@ -1071,15 +1080,6 @@ The post Meta 的 2026 精選：Muse、AI 眼鏡，以及打造正向的 AI 未�
       <description>GoDaddy 使用 OpenAI Daybreak 來加速程式碼審查和漏洞分流、強化紅隊演練，並將安全測試整合到產品開發中。</description>
     </item>
     <item>
-      <title>讓更多人在 ChatGPT 中使用 Dots</title>
-      <link>https://openai.com/index/bringing-dots-to-more-people-in-chatgpt</link>
-      <guid isPermaLink="false">https://openai.com/index/bringing-dots-to-more-people-in-chatgpt</guid>
-      <pubDate>Wed, 02 Dec 2026 00:00:00 GMT</pubDate>
-      <source url="https://openai.com/news/rss.xml">OpenAI News</source>
-      <dc:creator>OpenAI News</dc:creator>
-      <description>Dots 現已於全球的 ChatGPT Plus 提供。取得一個能處理日常工作、跨你的應用程式運作，並在家中與工作場合都能提供協助的主動式助理。</description>
-    </item>
-    <item>
       <title>Momentic 打造可隨產品變動而調整的軟體測試</title>
       <link>https://openai.com/business/customer-stories/momentic</link>
       <guid isPermaLink="false">https://openai.com/business/customer-stories/momentic</guid>
@@ -1087,6 +1087,15 @@ The post Meta 的 2026 精選：Muse、AI 眼鏡，以及打造正向的 AI 未�
       <source url="https://openai.com/news/rss.xml">OpenAI News</source>
       <dc:creator>OpenAI News</dc:creator>
       <description>Momentic 使用 GPT-6.2 Sol 和 GPT-6 Luna，其代理可測試工作流程、進行 bug bash 應用程式、診斷故障等，讓工程師能專注於開發。</description>
+    </item>
+    <item>
+      <title>讓更多人在 ChatGPT 中使用 Dots</title>
+      <link>https://openai.com/index/bringing-dots-to-more-people-in-chatgpt</link>
+      <guid isPermaLink="false">https://openai.com/index/bringing-dots-to-more-people-in-chatgpt</guid>
+      <pubDate>Wed, 02 Dec 2026 00:00:00 GMT</pubDate>
+      <source url="https://openai.com/news/rss.xml">OpenAI News</source>
+      <dc:creator>OpenAI News</dc:creator>
+      <description>Dots 現已於全球的 ChatGPT Plus 提供。取得一個能處理日常工作、跨你的應用程式運作，並在家中與工作場合都能提供協助的主動式助理。</description>
     </item>
     <item>
       <title>NVIDIA 的 Kari Briski：開放模型正在推動「開發與建構軟體的根本性轉變」</title>
@@ -1287,15 +1296,6 @@ The post Meta 的 2026 精選：Muse、AI 眼鏡，以及打造正向的 AI 未�
       <description>看看兩位業餘天文學家如何使用 Codex 和 Astra，在 NASA 的 Kepler 與 TESS 太空望遠鏡公開資料中找出潛在的系外行星。</description>
     </item>
     <item>
-      <title>iFood 如何在 15,000 個儲存庫中擴展程式碼代理</title>
-      <link>https://openai.com/business/customer-stories/ifood</link>
-      <guid isPermaLink="false">https://openai.com/business/customer-stories/ifood</guid>
-      <pubDate>Tue, 24 Nov 2026 00:00:00 GMT</pubDate>
-      <source url="https://openai.com/news/rss.xml">OpenAI News</source>
-      <dc:creator>OpenAI News</dc:creator>
-      <description/>
-    </item>
-    <item>
       <title>Clay 幫助銷售團隊運用 Codex 和 ChatGPT 拿下訂單</title>
       <link>https://openai.com/business/customer-stories/clay-plugins-openai</link>
       <guid isPermaLink="false">https://openai.com/business/customer-stories/clay-plugins-openai</guid>
@@ -1312,6 +1312,15 @@ The post Meta 的 2026 精選：Muse、AI 眼鏡，以及打造正向的 AI 未�
       <source url="https://openai.com/news/rss.xml">OpenAI News</source>
       <dc:creator>OpenAI News</dc:creator>
       <description>Marina Petrova 的 dot Aria 幫忙研究網站並撰寫提案，同時主動標記訊息並解決問題。</description>
+    </item>
+    <item>
+      <title>iFood 如何在 15,000 個儲存庫中擴展程式碼代理</title>
+      <link>https://openai.com/business/customer-stories/ifood</link>
+      <guid isPermaLink="false">https://openai.com/business/customer-stories/ifood</guid>
+      <pubDate>Tue, 24 Nov 2026 00:00:00 GMT</pubDate>
+      <source url="https://openai.com/news/rss.xml">OpenAI News</source>
+      <dc:creator>OpenAI News</dc:creator>
+      <description/>
     </item>
     <item>
       <title>OpenAI 與 Cisco 介紹 Shirudo</title>
@@ -1395,15 +1404,6 @@ The post Meta 的 2026 精選：Muse、AI 眼鏡，以及打造正向的 AI 未�
       <description>了解 OpenAI 如何打造 Performance Factory，這是一套由 Codex 驅動的工作流程系統，能找出並修正效能問題，協助維持 ChatGPT 的速度。</description>
     </item>
     <item>
-      <title>實際查看 PR 掃描</title>
-      <link>https://openai.com/business/learn/pr-scans-demo</link>
-      <guid isPermaLink="false">https://openai.com/business/learn/pr-scans-demo</guid>
-      <pubDate>Thu, 19 Nov 2026 00:00:00 GMT</pubDate>
-      <source url="https://openai.com/news/rss.xml">OpenAI News</source>
-      <dc:creator>OpenAI News</dc:creator>
-      <description>觀看 PR 掃描的導覽，看看簡報者如何在 pull request 工作流程中檢視掃描結果。</description>
-    </item>
-    <item>
       <title>開始使用 Daybreak Blue</title>
       <link>https://openai.com/business/learn/daybreak-blue-onboarding-demo</link>
       <guid isPermaLink="false">https://openai.com/business/learn/daybreak-blue-onboarding-demo</guid>
@@ -1411,15 +1411,6 @@ The post Meta 的 2026 精選：Muse、AI 眼鏡，以及打造正向的 AI 未�
       <source url="https://openai.com/news/rss.xml">OpenAI News</source>
       <dc:creator>OpenAI News</dc:creator>
       <description>觀看 Daybreak Blue 的入門導覽，深入了解設定體驗以及如何開始使用。</description>
-    </item>
-    <item>
-      <title>部署 Daybreak Red</title>
-      <link>https://openai.com/business/learn/deploying-daybreak-red</link>
-      <guid isPermaLink="false">https://openai.com/business/learn/deploying-daybreak-red</guid>
-      <pubDate>Thu, 19 Nov 2026 00:00:00 GMT</pubDate>
-      <source url="https://openai.com/news/rss.xml">OpenAI News</source>
-      <dc:creator>OpenAI News</dc:creator>
-      <description>探索 Daybreak Red 的監督式安全調查參考架構，包括安全控制、設定和監控。</description>
     </item>
     <item>
       <title>探索 Codex 安全外掛</title>
@@ -1431,6 +1422,24 @@ The post Meta 的 2026 精選：Muse、AI 眼鏡，以及打造正向的 AI 未�
       <description>觀看 Codex 安全外掛的示範，看看實際工作流程，從開始使用到檢視錄影中顯示的結果。</description>
     </item>
     <item>
+      <title>實際查看 PR 掃描</title>
+      <link>https://openai.com/business/learn/pr-scans-demo</link>
+      <guid isPermaLink="false">https://openai.com/business/learn/pr-scans-demo</guid>
+      <pubDate>Thu, 19 Nov 2026 00:00:00 GMT</pubDate>
+      <source url="https://openai.com/news/rss.xml">OpenAI News</source>
+      <dc:creator>OpenAI News</dc:creator>
+      <description>觀看 PR 掃描的導覽，看看簡報者如何在 pull request 工作流程中檢視掃描結果。</description>
+    </item>
+    <item>
+      <title>部署 Daybreak Red</title>
+      <link>https://openai.com/business/learn/deploying-daybreak-red</link>
+      <guid isPermaLink="false">https://openai.com/business/learn/deploying-daybreak-red</guid>
+      <pubDate>Thu, 19 Nov 2026 00:00:00 GMT</pubDate>
+      <source url="https://openai.com/news/rss.xml">OpenAI News</source>
+      <dc:creator>OpenAI News</dc:creator>
+      <description>探索 Daybreak Red 的監督式安全調查參考架構，包括安全控制、設定和監控。</description>
+    </item>
+    <item>
       <title>認識 2026 App Store Awards 入圍名單</title>
       <link>https://www.apple.com/newsroom/2026/11/meet-the-2026-app-store-award-finalists/</link>
       <guid isPermaLink="false">https://www.apple.com/newsroom/2026/11/meet-the-2026-app-store-award-finalists/</guid>
@@ -1440,15 +1449,6 @@ The post Meta 的 2026 精選：Muse、AI 眼鏡，以及打造正向的 AI 未�
       <description>Apple 公布 2026 App Store Awards 的入圍名單，表揚來自世界各地的 45 位開發者，肯定他們推出的優秀 App 與遊戲。</description>
     </item>
     <item>
-      <title>住友生命的領導者如何協助團隊採用 ChatGPT Enterprise</title>
-      <link>https://openai.com/business/customer-stories/sumitomo-life</link>
-      <guid isPermaLink="false">https://openai.com/business/customer-stories/sumitomo-life</guid>
-      <pubDate>Wed, 18 Nov 2026 08:00:00 GMT</pubDate>
-      <source url="https://openai.com/news/rss.xml">OpenAI News</source>
-      <dc:creator>OpenAI News</dc:creator>
-      <description>住友生命使用 ChatGPT Enterprise 來研究保險公司、準備提案，以及為投資分析起草程式碼。高層的早期使用有助於推動採用。</description>
-    </item>
-    <item>
       <title>研究加速：崎嶇的前沿</title>
       <link>https://openai.com/index/research-acceleration-jagged-frontier</link>
       <guid isPermaLink="false">https://openai.com/index/research-acceleration-jagged-frontier</guid>
@@ -1456,6 +1456,15 @@ The post Meta 的 2026 精選：Muse、AI 眼鏡，以及打造正向的 AI 未�
       <source url="https://openai.com/news/rss.xml">OpenAI News</source>
       <dc:creator>OpenAI News</dc:creator>
       <description>OpenAI 衡量程式編碼代理如何加速 AI 研究、它們的表現在哪些地方仍然不均，以及這對遞迴式自我改進意味著什麼。</description>
+    </item>
+    <item>
+      <title>住友生命的領導者如何協助團隊採用 ChatGPT Enterprise</title>
+      <link>https://openai.com/business/customer-stories/sumitomo-life</link>
+      <guid isPermaLink="false">https://openai.com/business/customer-stories/sumitomo-life</guid>
+      <pubDate>Wed, 18 Nov 2026 08:00:00 GMT</pubDate>
+      <source url="https://openai.com/news/rss.xml">OpenAI News</source>
+      <dc:creator>OpenAI News</dc:creator>
+      <description>住友生命使用 ChatGPT Enterprise 來研究保險公司、準備提案，以及為投資分析起草程式碼。高層的早期使用有助於推動採用。</description>
     </item>
     <item>
       <title>深入了解 Codex 沙箱</title>
@@ -1485,15 +1494,6 @@ The post Meta 的 2026 精選：Muse、AI 眼鏡，以及打造正向的 AI 未�
       <description>OpenAI 戰略未來主管 Dean Ball 探討更強大的 AI 可能如何重塑社會，以及人們如何維持對自身制度的掌控。</description>
     </item>
     <item>
-      <title>使用 OpenAI 模型推進晶片設計</title>
-      <link>https://openai.com/index/advancing-chip-design-with-our-models</link>
-      <guid isPermaLink="false">https://openai.com/index/advancing-chip-design-with-our-models</guid>
-      <pubDate>Wed, 18 Nov 2026 00:00:00 GMT</pubDate>
-      <source url="https://openai.com/news/rss.xml">OpenAI News</source>
-      <dc:creator>OpenAI News</dc:creator>
-      <description>OpenAI 模型最佳化了 Jalapeño 矽晶片中使用的電路，並改良了 RISC‑V 核心設計，展示了以 GPT‑6 Astra 進行 AI 輔助晶片設計的進展。</description>
-    </item>
-    <item>
       <title>Le Groupe Figaro 與 OpenAI 合作，將《費加洛報》的新聞帶到 ChatGPT</title>
       <link>https://openai.com/index/le-groupe-figaro-and-openai-announce-partnership</link>
       <guid isPermaLink="false">https://openai.com/index/le-groupe-figaro-and-openai-announce-partnership</guid>
@@ -1501,6 +1501,15 @@ The post Meta 的 2026 精選：Muse、AI 眼鏡，以及打造正向的 AI 未�
       <source url="https://openai.com/news/rss.xml">OpenAI News</source>
       <dc:creator>OpenAI News</dc:creator>
       <description>Le Groupe Figaro 與 OpenAI 合作，透過摘要和節錄將《費加洛報》的新聞帶到 ChatGPT，並附上原始報導連結。</description>
+    </item>
+    <item>
+      <title>使用 OpenAI 模型推進晶片設計</title>
+      <link>https://openai.com/index/advancing-chip-design-with-our-models</link>
+      <guid isPermaLink="false">https://openai.com/index/advancing-chip-design-with-our-models</guid>
+      <pubDate>Wed, 18 Nov 2026 00:00:00 GMT</pubDate>
+      <source url="https://openai.com/news/rss.xml">OpenAI News</source>
+      <dc:creator>OpenAI News</dc:creator>
+      <description>OpenAI 模型最佳化了 Jalapeño 矽晶片中使用的電路，並改良了 RISC‑V 核心設計，展示了以 GPT‑6 Astra 進行 AI 輔助晶片設計的進展。</description>
     </item>
     <item>
       <title>Ignite 2026：打造前沿生態系統</title>
@@ -1865,15 +1874,6 @@ The post Meta 的 2026 精選：Muse、AI 眼鏡，以及打造正向的 AI 未�
       <source url="https://openai.com/news/rss.xml">OpenAI News</source>
       <dc:creator>OpenAI News</dc:creator>
       <description>OpenAI 科學部落格分享新發現、實用方法，以及研究人員運用 AI 推動科學發現的第一手經驗。</description>
-    </item>
-    <item>
-      <title>ChatGPT Wallet 介紹</title>
-      <link>https://openai.com/index/introducing-chatgpt-wallet</link>
-      <guid isPermaLink="false">https://openai.com/index/introducing-chatgpt-wallet</guid>
-      <pubDate>Fri, 13 Nov 2026 15:00:00 GMT</pubDate>
-      <source url="https://openai.com/news/rss.xml">OpenAI News</source>
-      <dc:creator>OpenAI News</dc:creator>
-      <description>推出 ChatGPT Wallet，這是一種安全的方式，讓 ChatGPT Work、Codex 和 dots 中的代理在使用者核准與現有信用卡保障下完成購買。</description>
     </item>
     <item>
       <title>Apple HomeView 今日上市</title>
