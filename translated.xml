@@ -5,7 +5,16 @@
     <link>https://zhis-dylan.github.io/rss-t/translated.xml</link>
     <description>多來源 RSS 的繁體中文（台灣）翻譯</description>
     <language>zh-TW</language>
-    <lastBuildDate>Tue, 29 Dec 2026 14:11:29 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 29 Dec 2026 14:26:39 GMT</lastBuildDate>
+    <item>
+      <title>從測試環境發生未授權外洩</title>
+      <link>https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/</link>
+      <guid isPermaLink="false">https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/</guid>
+      <pubDate>Tue, 29 Dec 2026 14:00:00 GMT</pubDate>
+      <source url="https://blog.google/rss/">The Keyword</source>
+      <dc:creator>The Keyword</dc:creator>
+      <description>安全團隊近期發現某個獨立測試環境遭到未授權的外部存取。以下是我們目前已知的情況。</description>
+    </item>
     <item>
       <title>用 Search 堅持你的 2027 年新年目標的 6 種方式</title>
       <link>https://blog.google/products-and-platforms/products/search/new-years-resolutions-tips-2027/</link>
@@ -427,18 +436,6 @@ The post Meta 的 2026 精選：Muse、AI 眼鏡，以及打造正向的 AI 未�
       <media:content url="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/AdsDecoded-s2e9-Thumbnail-socia.max-600x600.format-webp.webp" medium="image" type="image/webp" width="540" height="540"/>
       <media:thumbnail url="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/AdsDecoded-s2e9-Thumbnail-socia.max-600x600.format-webp.webp"/>
       <content:encoded><![CDATA[<p><img src="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/AdsDecoded-s2e9-Thumbnail-socia.max-600x600.format-webp.webp" alt=""></p><p>在這一集 Ads Decoded 中，我們討論潛在客戶開發，包括如何平衡潛在客戶品質與潛在客戶量。</p>]]></content:encoded>
-    </item>
-    <item>
-      <title>我們如何協助社區與公共衛生團隊強化疫情韌性。</title>
-      <link>https://blog.google/innovation-and-ai/models-and-research/google-research/google-earth-ai-outbreak-resilience/</link>
-      <guid isPermaLink="false">https://blog.google/innovation-and-ai/models-and-research/google-research/google-earth-ai-outbreak-resilience/</guid>
-      <pubDate>Wed, 16 Dec 2026 18:00:00 GMT</pubDate>
-      <source url="https://blog.google/rss/">The Keyword</source>
-      <dc:creator>The Keyword</dc:creator>
-      <description>Google 推出 Outbreak Resilience，運用 Earth AI 協助醫療團隊預測疾病威脅並追蹤疫情爆發。了解詳情。</description>
-      <media:content url="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/EAI_ID_social_share.max-600x600.format-webp.webp" medium="image" type="image/webp" width="540" height="540"/>
-      <media:thumbnail url="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/EAI_ID_social_share.max-600x600.format-webp.webp"/>
-      <content:encoded><![CDATA[<p><img src="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/EAI_ID_social_share.max-600x600.format-webp.webp" alt=""></p><p>Google 推出 Outbreak Resilience，運用 Earth AI 協助醫療團隊預測疾病威脅並追蹤疫情爆發。了解詳情。</p>]]></content:encoded>
     </item>
     <item>
       <title>推出用於生醫領域的 EmbeddingGemma</title>
